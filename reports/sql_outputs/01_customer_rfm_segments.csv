@@ -1,0 +1,997 @@
+customer_id,customer_name,country,recency_days,frequency,monetary,r_score,f_score,m_score,rfm_code,segment
+CUST0098,Sophia Walker,United Kingdom,31,15,10306.8,3,4,4,344,Loyal Customers
+CUST0008,Grace Green,France,29,14,9755.8,3,4,4,344,Loyal Customers
+CUST0479,Ethan Johnson,United States,21,16,9512.5,4,4,4,444,Champions
+CUST0634,Charlotte Garcia,United Kingdom,12,15,9498.5,4,4,4,444,Champions
+CUST0741,Samuel King,United Kingdom,26,15,9141.0,3,4,4,344,Loyal Customers
+CUST0466,Sophia Smith,United States,17,15,9026.7,4,4,4,444,Champions
+CUST0038,Lucas Wright,United Kingdom,2,15,8913.5,4,4,4,444,Champions
+CUST0222,Isla Thomas,United Kingdom,4,16,8890.5,4,4,4,444,Champions
+CUST0861,Julian Davies,Germany,14,15,8785.5,4,4,4,444,Champions
+CUST0559,Oliver King,United States,10,14,8777.0,4,4,4,444,Champions
+CUST0542,Lily Davies,United Kingdom,1,14,8757.5,4,4,4,444,Champions
+CUST0674,Henry Roberts,Germany,31,15,8584.0,3,4,4,344,Loyal Customers
+CUST0309,Hugo Bernard,United Kingdom,3,16,8556.0,4,4,4,444,Champions
+CUST0646,Noah Bernard,Ireland,10,15,8528.0,4,4,4,444,Champions
+CUST0636,Mason Schmidt,United Kingdom,16,14,8499.5,4,4,4,444,Champions
+CUST0130,Leo Kelly,United States,27,13,8448.1,3,4,4,344,Loyal Customers
+CUST0637,Lily Lewis,United States,10,16,8433.45,4,4,4,444,Champions
+CUST0558,Isla Kelly,United Kingdom,14,15,8378.0,4,4,4,444,Champions
+CUST0788,George Jansen,United Kingdom,23,13,8346.0,4,4,4,444,Champions
+CUST0287,Mia Bernard,United Kingdom,3,15,8290.75,4,4,4,444,Champions
+CUST0378,Felix Taylor,United Kingdom,33,15,8164.0,3,4,4,344,Loyal Customers
+CUST0195,Lucas Thompson,United Kingdom,2,16,8029.1,4,4,4,444,Champions
+CUST0805,Ella Lopez,United Kingdom,1,16,8014.4,4,4,4,444,Champions
+CUST0856,Hugo Lewis,United Kingdom,4,14,7956.5,4,4,4,444,Champions
+CUST0122,Ethan Brown,United States,34,15,7881.0,3,4,4,344,Loyal Customers
+CUST0213,Arthur Schmidt,United Kingdom,7,15,7857.0,4,4,4,444,Champions
+CUST0698,Oliver Evans,United States,9,14,7839.6,4,4,4,444,Champions
+CUST0286,George Schmidt,United Kingdom,25,16,7791.0,4,4,4,444,Champions
+CUST0852,Liam Thomas,United Kingdom,7,16,7789.9,4,4,4,444,Champions
+CUST0941,Nora Wright,United Kingdom,27,13,7744.7,3,4,4,344,Loyal Customers
+CUST0311,Ella Kelly,United Kingdom,29,13,7731.5,3,4,4,344,Loyal Customers
+CUST0188,Noah Taylor,United Kingdom,13,13,7715.2,4,4,4,444,Champions
+CUST0515,Ethan Garcia,United Kingdom,8,12,7677.8,4,4,4,444,Champions
+CUST0614,Liam Visser,Australia,25,16,7556.0,4,4,4,444,Champions
+CUST0175,Harper Muller,United Kingdom,9,11,7549.7,4,4,4,444,Champions
+CUST0578,Arthur Green,United States,33,15,7531.8,3,4,4,344,Loyal Customers
+CUST0146,George Taylor,United Kingdom,9,14,7528.5,4,4,4,444,Champions
+CUST0411,Hugo Green,United States,7,13,7522.5,4,4,4,444,Champions
+CUST0701,Hugo Jansen,United Kingdom,3,14,7521.5,4,4,4,444,Champions
+CUST0167,Isla Taylor,France,18,16,7483.0,4,4,4,444,Champions
+CUST0111,Leo Dubois,United Kingdom,31,16,7445.0,3,4,4,344,Loyal Customers
+CUST0975,Isla Murphy,United Kingdom,8,14,7401.8,4,4,4,444,Champions
+CUST0769,Mia Dubois,United Kingdom,30,11,7300.5,3,4,4,344,Loyal Customers
+CUST0848,Chloe Thomas,United States,33,16,7256.2,3,4,4,344,Loyal Customers
+CUST0965,Mason Kelly,Spain,17,13,7229.5,4,4,4,444,Champions
+CUST0265,Charlotte Murphy,Netherlands,19,16,7223.0,4,4,4,444,Champions
+CUST0142,Lucas Hall,United Kingdom,1,11,7187.0,4,4,4,444,Champions
+CUST0395,Samuel Schmidt,United Kingdom,34,13,7173.5,3,4,4,344,Loyal Customers
+CUST0152,Sophia Green,Ireland,24,12,7144.0,4,4,4,444,Champions
+CUST0956,Sophia Bernard,Ireland,3,10,7061.3,4,4,4,444,Champions
+CUST0427,Henry Dubois,United Kingdom,28,12,7020.5,3,4,4,344,Loyal Customers
+CUST0494,Julian Dubois,United Kingdom,33,13,7018.0,3,4,4,344,Loyal Customers
+CUST0348,Ella Brown,United Kingdom,24,16,7002.95,4,4,4,444,Champions
+CUST0932,Harper Brown,United Kingdom,3,16,6988.5,4,4,4,444,Champions
+CUST0490,Ava Taylor,United Kingdom,1,15,6987.0,4,4,4,444,Champions
+CUST0405,Samuel Baker,Australia,22,12,6974.5,4,4,4,444,Champions
+CUST0404,Oscar Clark,United Kingdom,19,13,6906.5,4,4,4,444,Champions
+CUST0718,Nora Smith,United Kingdom,15,12,6864.0,4,4,4,444,Champions
+CUST0023,Ethan Smith,Australia,12,15,6848.35,4,4,4,444,Champions
+CUST0832,Oscar Wilson,United Kingdom,16,13,6841.0,4,4,4,444,Champions
+CUST0797,George Muller,United Kingdom,14,15,6834.0,4,4,4,444,Champions
+CUST0952,Sophia Muller,United Kingdom,34,13,6829.5,3,4,4,344,Loyal Customers
+CUST0426,Grace Green,France,6,13,6793.0,4,4,4,444,Champions
+CUST0943,Julian Thompson,United Kingdom,28,14,6677.0,3,4,4,344,Loyal Customers
+CUST0529,George Hall,Germany,18,14,6641.5,4,4,4,444,Champions
+CUST0689,Lucas Kelly,Germany,1,10,6630.0,4,4,4,444,Champions
+CUST0456,Charlotte Baker,United Kingdom,1,13,6587.35,4,4,4,444,Champions
+CUST0961,Hannah Visser,United Kingdom,7,13,6554.0,4,4,4,444,Champions
+CUST0447,Charlotte Thomas,Australia,26,14,6529.0,3,4,4,344,Loyal Customers
+CUST0993,Leo Brown,France,34,8,6482.0,3,4,4,344,Loyal Customers
+CUST0808,Hugo Taylor,United Kingdom,32,13,6469.0,3,4,4,344,Loyal Customers
+CUST0927,Oscar Muller,United Kingdom,27,16,6464.5,3,4,4,344,Loyal Customers
+CUST0419,Lily Clark,United Kingdom,9,13,6462.85,4,4,4,444,Champions
+CUST0561,Julian White,United Kingdom,22,13,6449.05,4,4,4,444,Champions
+CUST0050,Noah Dubois,United Kingdom,5,13,6440.0,4,4,4,444,Champions
+CUST0134,Samuel Thomas,United Kingdom,33,12,6393.0,3,4,4,344,Loyal Customers
+CUST0349,Oliver Schmidt,United States,19,13,6371.0,4,4,4,444,Champions
+CUST0984,Chloe Baker,United Kingdom,12,13,6366.5,4,4,4,444,Champions
+CUST0258,Oscar Green,United Kingdom,3,11,6358.5,4,4,4,444,Champions
+CUST0640,Henry Davies,Ireland,16,12,6349.5,4,4,4,444,Champions
+CUST0706,Nora Brown,United Kingdom,13,13,6342.5,4,4,4,444,Champions
+CUST0914,Amelia Clark,Australia,4,15,6312.0,4,4,4,444,Champions
+CUST0656,Clara Davies,United Kingdom,21,13,6308.0,4,4,4,444,Champions
+CUST0817,Harper Evans,Ireland,1,12,6305.0,4,4,4,444,Champions
+CUST0186,Grace Kelly,United States,1,11,6260.0,4,4,4,444,Champions
+CUST0200,Harper Garcia,United Kingdom,8,10,6244.0,4,4,4,444,Champions
+CUST0499,George Johnson,United Kingdom,9,12,6232.5,4,4,4,444,Champions
+CUST0705,George Jansen,United Kingdom,23,12,6232.5,4,4,4,444,Champions
+CUST0093,Harper Schmidt,United Kingdom,7,9,6183.5,4,4,4,444,Champions
+CUST0075,Isla Brown,United Kingdom,33,10,6148.5,3,4,4,344,Loyal Customers
+CUST0859,Evelyn Thomas,United Kingdom,2,12,6097.85,4,4,4,444,Champions
+CUST0799,Chloe Murphy,Germany,29,14,6087.0,3,4,4,344,Loyal Customers
+CUST0896,Amelia Visser,Ireland,17,11,6028.5,4,4,4,444,Champions
+CUST0699,Julian Murphy,United States,22,10,5980.0,4,4,4,444,Champions
+CUST0442,Liam Bernard,United Kingdom,13,12,5959.0,4,4,4,444,Champions
+CUST0010,Mia Muller,United Kingdom,24,11,5908.0,4,4,4,444,Champions
+CUST0562,Lily Kelly,United Kingdom,1,12,5902.5,4,4,4,444,Champions
+CUST0034,Grace Jansen,United Kingdom,8,13,5896.35,4,4,4,444,Champions
+CUST0488,Nora Bernard,United Kingdom,8,13,5813.0,4,4,4,444,Champions
+CUST0868,Hannah Baker,France,20,13,5785.35,4,4,4,444,Champions
+CUST0471,Henry Johnson,United Kingdom,3,13,5783.0,4,4,4,444,Champions
+CUST0509,Oliver Brown,United Kingdom,20,10,5672.15,4,4,4,444,Champions
+CUST0715,Felix Green,France,13,9,5669.5,4,4,4,444,Champions
+CUST0261,Hannah Taylor,United Kingdom,11,10,5637.5,4,4,4,444,Champions
+CUST0478,George Baker,United States,1,12,5581.2,4,4,4,444,Champions
+CUST0112,Leo Garcia,United Kingdom,21,10,5566.95,4,4,4,444,Champions
+CUST0809,Samuel Walker,United Kingdom,23,11,5558.85,4,4,4,444,Champions
+CUST0468,Arthur Dubois,Spain,23,12,5551.0,4,4,4,444,Champions
+CUST0389,Grace Roberts,United Kingdom,6,10,5532.5,4,4,4,444,Champions
+CUST0334,Isla Roberts,Ireland,11,10,5524.5,4,4,4,444,Champions
+CUST0054,Sophia Johnson,United States,32,13,5505.7,3,4,4,344,Loyal Customers
+CUST0629,Evelyn Thompson,United Kingdom,23,10,5497.5,4,4,4,444,Champions
+CUST0480,Ethan Johnson,United Kingdom,13,10,5486.0,4,4,4,444,Champions
+CUST0060,Liam Kelly,United Kingdom,1,14,5479.0,4,4,4,444,Champions
+CUST0989,Oliver Smith,United Kingdom,11,11,5460.5,4,4,4,444,Champions
+CUST0825,Hugo Walker,France,11,12,5401.8,4,4,4,444,Champions
+CUST0881,Nora Baker,United Kingdom,9,10,5379.5,4,4,4,444,Champions
+CUST0039,Sophia Clark,United Kingdom,30,10,5305.0,3,4,4,344,Loyal Customers
+CUST0280,Oscar Lopez,Ireland,22,8,5259.75,4,3,4,434,Champions
+CUST0256,Chloe White,Germany,13,10,5235.0,4,4,4,444,Champions
+CUST0889,Isla Smith,United Kingdom,9,10,5219.0,4,4,4,444,Champions
+CUST0255,Evelyn Lopez,United Kingdom,27,11,5138.0,3,4,4,344,Loyal Customers
+CUST0141,Lucas Williams,United Kingdom,11,14,5117.5,4,4,4,444,Champions
+CUST0713,Clara Clark,France,8,13,5113.0,4,4,4,444,Champions
+CUST0895,Clara Clark,Germany,2,11,5107.5,4,4,4,444,Champions
+CUST0909,Lucas Green,United Kingdom,33,10,5086.5,3,4,4,344,Loyal Customers
+CUST0337,Sophia King,United Kingdom,34,10,5085.25,3,4,4,344,Loyal Customers
+CUST0266,Ava Walker,United Kingdom,15,8,5029.0,4,3,4,434,Champions
+CUST0477,Clara Wilson,United Kingdom,30,11,5027.15,3,4,4,344,Loyal Customers
+CUST0370,Hannah Garcia,Ireland,18,12,5020.0,4,4,4,444,Champions
+CUST0199,Oliver Green,United Kingdom,14,8,5014.5,4,3,4,434,Champions
+CUST0001,Julian Johnson,Germany,22,12,4979.5,4,4,4,444,Champions
+CUST0119,George Lewis,United Kingdom,3,9,4959.85,4,4,4,444,Champions
+CUST0784,Mason Muller,United States,8,8,4951.25,4,4,4,444,Champions
+CUST0623,Hannah Clark,Australia,8,13,4913.0,4,4,4,444,Champions
+CUST0243,Sophia Thomas,United Kingdom,24,8,4881.5,4,3,4,434,Champions
+CUST0851,George Muller,United Kingdom,14,8,4846.5,4,4,4,444,Champions
+CUST0870,Amelia Murphy,United Kingdom,20,8,4744.1,4,4,4,444,Champions
+CUST0184,Samuel Thompson,United Kingdom,23,8,4736.0,4,3,4,434,Champions
+CUST0182,Evelyn Brown,Ireland,22,9,4728.5,4,4,4,444,Champions
+CUST0147,Hannah King,United Kingdom,16,8,4724.55,4,3,4,434,Champions
+CUST0192,Samuel White,United Kingdom,22,9,4724.5,4,4,4,444,Champions
+CUST0876,Oliver Garcia,Ireland,4,8,4679.0,4,4,4,444,Champions
+CUST0118,Clara Clark,Germany,4,9,4670.5,4,4,4,444,Champions
+CUST0013,Liam Thomas,United States,25,10,4651.5,3,4,4,344,Loyal Customers
+CUST0775,Evelyn Lewis,United Kingdom,14,10,4544.5,4,4,4,444,Champions
+CUST0249,Charlotte Walker,United Kingdom,19,8,4433.5,4,3,4,434,Champions
+CUST0406,Charlotte Davies,Ireland,28,10,4423.5,3,4,4,344,Loyal Customers
+CUST0581,Samuel Hall,United Kingdom,24,11,4404.5,4,4,4,444,Champions
+CUST0443,Mia Williams,Germany,2,8,4367.0,4,3,4,434,Champions
+CUST0770,Julian Lopez,United States,1,9,4329.3,4,4,4,444,Champions
+CUST0044,Mason Baker,United Kingdom,8,8,4228.5,4,3,4,434,Champions
+CUST0969,Noah Clark,United Kingdom,25,8,4226.5,4,4,4,444,Champions
+CUST0658,Chloe Johnson,United Kingdom,1,8,4145.5,4,4,4,444,Champions
+CUST0610,Lucas Dubois,United Kingdom,28,11,4144.5,3,4,4,344,Loyal Customers
+CUST0300,Liam Hall,United States,2,9,4125.0,4,4,4,444,Champions
+CUST0359,Lucas Johnson,United Kingdom,3,10,4106.35,4,4,4,444,Champions
+CUST0821,Arthur Bernard,United Kingdom,19,8,4086.1,4,4,4,444,Champions
+CUST0923,Chloe Evans,United States,24,10,3996.5,4,4,4,444,Champions
+CUST0577,Grace Muller,Netherlands,22,10,3991.5,4,4,4,444,Champions
+CUST0589,Isla Jansen,United Kingdom,19,9,3857.5,4,4,4,444,Champions
+CUST0315,George Evans,United Kingdom,37,8,3854.0,3,3,4,334,Loyal Customers
+CUST0454,Mason Lopez,United Kingdom,23,8,3831.25,4,3,4,434,Champions
+CUST0863,Noah White,France,27,9,3778.0,3,4,4,344,Loyal Customers
+CUST0632,Oliver Wilson,France,17,8,3775.0,4,4,4,444,Champions
+CUST0711,Henry Jansen,Australia,8,8,3763.5,4,4,4,444,Champions
+CUST0994,Julian Hall,United Kingdom,4,8,3758.5,4,4,4,444,Champions
+CUST0844,Liam Kelly,United Kingdom,34,8,3691.0,3,4,4,344,Loyal Customers
+CUST0779,Henry King,Germany,10,8,3670.0,4,4,4,444,Champions
+CUST0612,Mason Dubois,United States,2,9,3653.5,4,4,4,444,Champions
+CUST0164,Sophia Walker,United Kingdom,28,10,3590.5,3,4,4,344,Loyal Customers
+CUST0205,Mia White,United Kingdom,32,10,3576.0,3,4,4,344,Loyal Customers
+CUST0402,Liam Jansen,Netherlands,28,8,3568.8,3,3,4,334,Loyal Customers
+CUST0022,Ethan Thompson,United Kingdom,24,8,3545.0,4,3,4,434,Champions
+CUST0438,George Bernard,United Kingdom,65,9,3536.5,2,4,4,244,At Risk
+CUST0498,Oliver Williams,United States,56,9,3530.5,2,4,4,244,At Risk
+CUST0015,Leo Johnson,United Kingdom,25,9,3513.0,4,4,4,444,Champions
+CUST0403,Sophia Wilson,France,7,12,3488.5,4,4,4,444,Champions
+CUST0874,Clara Johnson,United Kingdom,60,9,3280.0,2,4,4,244,At Risk
+CUST0866,Ava Walker,Netherlands,53,9,3209.0,3,4,4,344,Loyal Customers
+CUST0107,Lucas Bernard,United Kingdom,42,9,3201.5,3,4,4,344,Loyal Customers
+CUST0084,Ethan Johnson,United Kingdom,63,9,3196.0,2,4,4,244,At Risk
+CUST0214,Henry Roberts,France,13,10,3127.5,4,4,4,444,Champions
+CUST0465,Oliver Murphy,United Kingdom,7,8,3115.25,4,3,4,434,Champions
+CUST0204,Noah Brown,United Kingdom,10,9,3090.5,4,4,4,444,Champions
+CUST0390,Amelia Lopez,Ireland,77,7,3078.5,2,3,4,234,At Risk
+CUST0162,Amelia Green,Netherlands,6,8,3071.0,4,3,4,434,Champions
+CUST0967,Noah Garcia,Spain,75,9,3065.0,2,4,4,244,At Risk
+CUST0387,Grace Jansen,Germany,7,8,2992.0,4,3,4,434,Champions
+CUST0052,Mia Muller,United Kingdom,40,9,2971.0,3,4,4,344,Loyal Customers
+CUST0648,Mason Thomas,United Kingdom,28,9,2970.0,3,4,4,344,Loyal Customers
+CUST0691,Leo Taylor,United Kingdom,79,8,2945.75,2,4,4,244,At Risk
+CUST0860,Mason King,United Kingdom,64,8,2941.0,2,4,4,244,At Risk
+CUST0458,Clara Baker,United Kingdom,79,7,2926.0,2,3,4,234,At Risk
+CUST0047,Mason Evans,United Kingdom,39,9,2916.5,3,4,4,344,Loyal Customers
+CUST0201,Oliver Walker,Germany,81,9,2893.0,2,4,4,244,At Risk
+CUST0891,Samuel Bernard,United Kingdom,61,9,2845.5,2,4,4,244,At Risk
+CUST0560,Felix Taylor,United Kingdom,56,7,2804.0,2,3,4,234,At Risk
+CUST0446,Sophia Lewis,Germany,47,9,2797.5,3,4,4,344,Loyal Customers
+CUST0659,Harper Wilson,United States,47,9,2754.0,3,4,4,344,Loyal Customers
+CUST0950,Ethan Walker,United Kingdom,163,7,2750.65,2,3,4,234,At Risk
+CUST0144,Felix Brown,United Kingdom,107,7,2745.0,2,3,4,234,At Risk
+CUST0792,Ava Jansen,United Kingdom,44,9,2743.5,3,4,4,344,Loyal Customers
+CUST0753,Amelia King,United Kingdom,65,9,2683.0,2,4,4,244,At Risk
+CUST0090,Ava Davies,United Kingdom,34,9,2665.05,3,4,4,344,Loyal Customers
+CUST0744,Lucas Green,United Kingdom,21,8,2663.5,4,4,4,444,Champions
+CUST0995,Chloe Clark,Netherlands,22,9,2644.0,4,4,4,444,Champions
+CUST0831,Evelyn Taylor,United States,188,8,2637.65,2,4,4,244,At Risk
+CUST0067,Oscar Bernard,United Kingdom,202,8,2637.0,1,3,4,134,Lost
+CUST0501,Grace Schmidt,Germany,112,8,2622.5,2,4,4,244,At Risk
+CUST0242,Ella Clark,France,70,7,2616.0,2,3,4,234,At Risk
+CUST0982,Amelia Smith,France,57,7,2605.0,2,3,4,234,At Risk
+CUST0281,Grace Lopez,United Kingdom,68,7,2600.0,2,3,4,234,At Risk
+CUST0176,Liam Walker,United Kingdom,150,7,2577.5,2,3,4,234,At Risk
+CUST0746,Oliver Thomas,United Kingdom,48,8,2576.0,3,4,4,344,Loyal Customers
+CUST0497,Amelia Garcia,United Kingdom,158,8,2571.4,2,4,4,244,At Risk
+CUST0693,Amelia Wright,United Kingdom,121,6,2566.0,2,3,4,234,At Risk
+CUST0598,Ava Bernard,United States,155,8,2564.0,2,4,4,244,At Risk
+CUST0375,Oliver Lopez,United Kingdom,80,9,2550.85,2,4,4,244,At Risk
+CUST0367,Charlotte Davies,Germany,63,8,2524.0,2,3,4,234,At Risk
+CUST0737,Oliver Brown,United Kingdom,43,9,2511.5,3,4,4,344,Loyal Customers
+CUST0307,Henry Smith,United Kingdom,59,8,2476.5,2,3,4,234,At Risk
+CUST0593,Leo King,United Kingdom,80,8,2475.5,2,4,4,244,At Risk
+CUST0312,Henry Wright,United Kingdom,195,8,2471.0,1,3,4,134,Lost
+CUST0016,Henry Smith,United Kingdom,79,8,2446.0,2,3,4,234,At Risk
+CUST0071,Noah White,United Kingdom,58,9,2433.1,2,4,4,244,At Risk
+CUST0159,Samuel Garcia,Germany,84,8,2399.5,2,3,4,234,At Risk
+CUST0433,Ella Visser,United States,73,8,2383.0,2,3,4,234,At Risk
+CUST0540,Hugo Bernard,France,233,8,2382.2,1,4,4,144,Lost
+CUST0635,Arthur Murphy,United Kingdom,64,8,2370.0,2,4,4,244,At Risk
+CUST0791,Nora Clark,United Kingdom,156,8,2366.5,2,4,4,244,At Risk
+CUST0250,Oliver Lewis,United Kingdom,50,8,2365.5,3,3,4,334,Loyal Customers
+CUST0394,Sophia Muller,United States,60,9,2356.65,2,4,4,244,At Risk
+CUST0520,Nora Roberts,France,60,8,2333.0,2,4,4,244,At Risk
+CUST0679,Amelia Taylor,United Kingdom,80,8,2318.0,2,4,4,244,At Risk
+CUST0697,Harper Baker,Germany,45,9,2309.0,3,4,4,344,Loyal Customers
+CUST0381,Ava Roberts,United Kingdom,40,8,2306.5,3,3,4,334,Loyal Customers
+CUST0113,Oscar Lewis,United Kingdom,27,7,2302.0,3,3,4,334,Loyal Customers
+CUST0100,Nora King,Spain,101,7,2277.0,2,3,4,234,At Risk
+CUST0882,Lily Walker,United States,77,8,2273.5,2,4,4,244,At Risk
+CUST0503,Amelia Thomas,Netherlands,58,6,2247.5,2,3,4,234,At Risk
+CUST0802,Mia Murphy,United Kingdom,24,8,2245.0,4,4,4,444,Champions
+CUST0983,Oscar King,Germany,32,9,2240.0,3,4,4,344,Loyal Customers
+CUST0385,Ava Hall,United Kingdom,34,8,2231.05,3,3,4,334,Loyal Customers
+CUST0795,Leo Wright,United Kingdom,127,8,2227.2,2,4,4,244,At Risk
+CUST0829,Ethan Wilson,Ireland,57,7,2225.5,2,3,4,234,At Risk
+CUST0138,Arthur Wright,United Kingdom,76,8,2220.0,2,3,4,234,At Risk
+CUST0248,Liam Walker,United Kingdom,206,8,2216.0,1,3,4,134,Lost
+CUST0459,Sophia Wilson,France,24,8,2211.5,4,3,4,434,Champions
+CUST0271,Clara Lewis,United Kingdom,79,6,2199.0,2,3,3,233,At Risk
+CUST0046,Evelyn Johnson,France,57,7,2182.1,2,3,3,233,At Risk
+CUST0114,Ava Wilson,United Kingdom,56,8,2181.0,2,3,3,233,At Risk
+CUST0031,Ava Thompson,Germany,43,8,2161.5,3,3,3,333,Loyal Customers
+CUST0682,Grace Lopez,United Kingdom,57,6,2158.5,2,3,3,233,At Risk
+CUST0496,Lucas Thomas,United Kingdom,56,5,2154.15,2,2,3,223,At Risk
+CUST0613,Clara Garcia,Spain,35,7,2151.0,3,3,3,333,Loyal Customers
+CUST0760,Ella White,United Kingdom,206,8,2146.0,1,4,3,143,Lost
+CUST0354,Isla Taylor,United Kingdom,23,7,2137.5,4,3,3,433,Champions
+CUST0962,Grace Thomas,United Kingdom,80,5,2135.5,2,3,3,233,At Risk
+CUST0884,Harper Lopez,United Kingdom,28,7,2126.5,3,3,3,333,Loyal Customers
+CUST0615,Evelyn Green,United Kingdom,124,6,2124.0,2,3,3,233,At Risk
+CUST0422,Evelyn Clark,United Kingdom,108,8,2121.5,2,3,3,233,At Risk
+CUST0452,Harper Dubois,Ireland,41,8,2120.5,3,3,3,333,Loyal Customers
+CUST0148,Nora Jansen,United Kingdom,81,8,2110.5,2,3,3,233,At Risk
+CUST0259,Sophia Dubois,United Kingdom,202,6,2108.5,1,3,3,133,Lost
+CUST0308,Lily Green,United States,95,8,2108.0,2,3,3,233,At Risk
+CUST0777,George Visser,United States,197,8,2097.0,1,4,3,143,Lost
+CUST0340,Evelyn Garcia,Netherlands,30,7,2087.0,3,3,3,333,Loyal Customers
+CUST0751,Oliver Visser,United Kingdom,73,9,2081.0,2,4,3,243,At Risk
+CUST0824,Julian Visser,United States,104,8,2069.0,2,4,3,243,At Risk
+CUST0298,Hannah Thompson,France,43,7,2051.0,3,3,3,333,Loyal Customers
+CUST0500,Oscar Murphy,United Kingdom,122,6,2046.5,2,3,3,233,At Risk
+CUST0155,Arthur Kelly,United Kingdom,187,6,2034.0,2,3,3,233,At Risk
+CUST0991,Mia Lopez,United States,210,8,2031.0,1,4,3,143,Lost
+CUST0551,Isla Bernard,United Kingdom,57,7,2025.5,2,3,3,233,At Risk
+CUST0573,Mia Murphy,United Kingdom,37,9,2024.5,3,4,3,343,Loyal Customers
+CUST0935,Clara Wright,Germany,20,8,2022.55,4,4,3,443,Champions
+CUST0619,Amelia Taylor,United Kingdom,53,8,2022.5,3,4,3,343,Loyal Customers
+CUST0864,Samuel Wright,United Kingdom,53,7,2015.5,3,3,3,333,Loyal Customers
+CUST0291,Nora Smith,France,204,6,2015.5,1,3,3,133,Lost
+CUST0396,George Lewis,United Kingdom,233,7,2008.5,1,3,3,133,Lost
+CUST0485,Mia Visser,United Kingdom,76,8,2004.0,2,4,3,243,At Risk
+CUST0929,Oscar Williams,United States,41,8,2003.0,3,4,3,343,Loyal Customers
+CUST0756,Grace Taylor,United Kingdom,37,7,2000.5,3,3,3,333,Loyal Customers
+CUST0675,Lucas Garcia,United States,154,6,1998.55,2,3,3,233,At Risk
+CUST0677,Felix Visser,Netherlands,237,7,1998.5,1,3,3,133,Lost
+CUST0156,Chloe Wilson,United States,57,9,1986.5,2,4,3,243,At Risk
+CUST0850,Hannah Williams,Spain,80,6,1978.5,2,3,3,233,At Risk
+CUST0434,Ethan Roberts,France,176,6,1978.5,2,3,3,233,At Risk
+CUST0765,Lily Kelly,Netherlands,234,8,1974.0,1,4,3,143,Lost
+CUST0796,Julian Wilson,United Kingdom,56,7,1973.5,2,3,3,233,At Risk
+CUST0423,Harper Evans,United Kingdom,59,9,1973.0,2,4,3,243,At Risk
+CUST0327,Amelia Garcia,France,54,8,1970.5,2,3,3,233,At Risk
+CUST0168,Ella Garcia,France,51,6,1967.5,3,3,3,333,Loyal Customers
+CUST0293,Felix Lewis,Netherlands,95,6,1967.0,2,3,3,233,At Risk
+CUST0185,Oliver Clark,Germany,79,9,1963.0,2,4,3,243,At Risk
+CUST0106,George Hall,Germany,73,7,1957.5,2,3,3,233,At Risk
+CUST0811,Amelia Brown,United Kingdom,58,7,1945.0,2,3,3,233,At Risk
+CUST0317,Samuel Thompson,United Kingdom,39,9,1937.5,3,4,3,343,Loyal Customers
+CUST0269,Ella Roberts,United Kingdom,82,9,1935.5,2,4,3,243,At Risk
+CUST0590,Ella Dubois,United Kingdom,80,8,1934.0,2,4,3,243,At Risk
+CUST0345,Hugo King,France,201,7,1928.8,1,3,3,133,Lost
+CUST0908,Samuel Davies,United Kingdom,21,8,1925.0,4,4,3,443,Champions
+CUST0190,Sophia Smith,United Kingdom,26,7,1923.85,3,3,3,333,Loyal Customers
+CUST0437,Ava King,United Kingdom,39,6,1910.5,3,3,3,333,Loyal Customers
+CUST0742,Julian Kelly,United Kingdom,206,7,1910.5,1,3,3,133,Lost
+CUST0230,Liam Thomas,United Kingdom,173,7,1908.5,2,3,3,233,At Risk
+CUST0180,Sophia Johnson,Germany,55,8,1902.5,2,3,3,233,At Risk
+CUST0417,Oliver Schmidt,United Kingdom,147,7,1901.5,2,3,3,233,At Risk
+CUST0664,Sophia King,United Kingdom,126,8,1898.0,2,4,3,243,At Risk
+CUST0463,Charlotte Murphy,Spain,35,5,1897.5,3,2,3,323,Potential Loyalists
+CUST0692,Evelyn Davies,Ireland,195,5,1895.5,2,3,3,233,At Risk
+CUST0957,Arthur Roberts,Germany,130,8,1895.0,2,4,3,243,At Risk
+CUST0086,Mia Murphy,United Kingdom,152,7,1892.0,2,3,3,233,At Risk
+CUST0568,Grace Wright,United Kingdom,230,6,1891.5,1,3,3,133,Lost
+CUST0728,Ava Kelly,United Kingdom,35,8,1885.0,3,4,3,343,Loyal Customers
+CUST0217,Charlotte Lewis,United Kingdom,62,8,1883.65,2,3,3,233,At Risk
+CUST0181,Clara Visser,Ireland,170,8,1874.7,2,3,3,233,At Risk
+CUST0101,Samuel Hall,Netherlands,31,8,1873.0,3,3,3,333,Loyal Customers
+CUST0135,Sophia Muller,United States,109,6,1872.5,2,3,3,233,At Risk
+CUST0948,Oscar Baker,Ireland,70,7,1862.0,2,3,3,233,At Risk
+CUST0880,Leo Evans,United States,37,6,1859.5,3,3,3,333,Loyal Customers
+CUST0027,Mason Jansen,United Kingdom,33,9,1853.5,3,4,3,343,Loyal Customers
+CUST0938,Isla Baker,United Kingdom,20,7,1846.5,4,3,3,433,Champions
+CUST0062,Isla Lewis,United Kingdom,68,8,1837.5,2,3,3,233,At Risk
+CUST0482,Arthur Taylor,United Kingdom,195,7,1826.0,1,3,3,133,Lost
+CUST0534,Liam Baker,United States,201,7,1819.25,1,3,3,133,Lost
+CUST0240,Lucas Walker,United Kingdom,224,8,1814.0,1,3,3,133,Lost
+CUST0973,Oscar Wilson,United Kingdom,118,7,1808.5,2,3,3,233,At Risk
+CUST0652,Clara Johnson,Ireland,174,7,1804.0,2,3,3,233,At Risk
+CUST0355,Noah Roberts,United Kingdom,31,6,1802.0,3,3,3,333,Loyal Customers
+CUST0678,Lily Davies,United Kingdom,80,9,1799.5,2,4,3,243,At Risk
+CUST0552,Lily Lewis,United Kingdom,117,7,1794.0,2,3,3,233,At Risk
+CUST0643,Liam Wright,United Kingdom,49,9,1781.0,3,4,3,343,Loyal Customers
+CUST0029,Hannah Baker,United Kingdom,61,5,1779.0,2,2,3,223,At Risk
+CUST0150,Amelia Jansen,United Kingdom,67,7,1778.25,2,3,3,233,At Risk
+CUST0011,Chloe Jansen,United Kingdom,60,8,1773.0,2,3,3,233,At Risk
+CUST0241,Harper Johnson,France,80,6,1757.0,2,3,3,233,At Risk
+CUST0959,Charlotte Williams,United Kingdom,106,8,1756.5,2,4,3,243,At Risk
+CUST0455,Arthur Evans,United Kingdom,53,5,1756.0,2,2,3,223,At Risk
+CUST0926,Hugo White,United Kingdom,30,9,1755.5,3,4,3,343,Loyal Customers
+CUST0616,Hugo Roberts,Germany,38,6,1754.0,3,3,3,333,Loyal Customers
+CUST0827,George Green,United States,41,7,1753.0,3,3,3,333,Loyal Customers
+CUST0669,Ella Dubois,United Kingdom,71,7,1752.5,2,3,3,233,At Risk
+CUST0083,Lily Kelly,France,225,7,1750.0,1,3,3,133,Lost
+CUST0082,Ava Thompson,United Kingdom,53,5,1749.5,2,2,3,223,At Risk
+CUST0835,Ella Visser,Germany,24,7,1748.0,4,3,3,433,Champions
+CUST0522,Charlotte White,United Kingdom,46,5,1746.0,3,2,3,323,Potential Loyalists
+CUST0523,Amelia Walker,United Kingdom,194,7,1745.0,2,3,3,233,At Risk
+CUST0318,Oliver Wilson,United States,41,7,1743.05,3,3,3,333,Loyal Customers
+CUST0776,Leo Bernard,Ireland,190,5,1741.5,2,3,3,233,At Risk
+CUST0336,Liam Visser,United States,81,8,1739.5,2,3,3,233,At Risk
+CUST0493,Sophia Walker,United States,96,8,1737.0,2,4,3,243,At Risk
+CUST0946,Isla Lopez,United Kingdom,150,7,1733.0,2,3,3,233,At Risk
+CUST0901,Nora Visser,United Kingdom,61,6,1729.0,2,3,3,233,At Risk
+CUST0014,Henry Schmidt,France,108,8,1728.0,2,3,3,233,At Risk
+CUST0787,Arthur Wilson,France,68,9,1726.5,2,4,3,243,At Risk
+CUST0626,Clara Muller,United Kingdom,50,8,1725.6,3,4,3,343,Loyal Customers
+CUST0595,Grace Johnson,United Kingdom,202,8,1722.0,1,4,3,143,Lost
+CUST0025,Charlotte Murphy,Germany,176,6,1721.5,2,3,3,233,At Risk
+CUST0627,Nora Baker,France,46,9,1716.0,3,4,3,343,Loyal Customers
+CUST0735,Ella Roberts,United Kingdom,71,5,1714.5,2,3,3,233,At Risk
+CUST0865,Lily Wright,United Kingdom,77,7,1711.0,2,3,3,233,At Risk
+CUST0179,Mia White,Ireland,29,9,1695.5,3,4,3,343,Loyal Customers
+CUST0524,Chloe Visser,United States,165,5,1692.5,2,2,3,223,At Risk
+CUST0358,Grace Visser,France,74,9,1690.0,2,4,3,243,At Risk
+CUST0239,Charlotte White,United Kingdom,108,4,1689.5,2,2,3,223,At Risk
+CUST0841,Ava Green,United Kingdom,151,8,1688.5,2,4,3,243,At Risk
+CUST0140,Oscar Muller,United Kingdom,24,6,1686.7,4,3,3,433,Champions
+CUST0097,Chloe Murphy,United Kingdom,73,8,1681.5,2,3,3,233,At Risk
+CUST0236,Evelyn Jansen,France,95,6,1681.5,2,3,3,233,At Risk
+CUST0246,Leo Williams,Ireland,45,5,1677.5,3,2,3,323,Potential Loyalists
+CUST0771,Isla Kelly,United Kingdom,77,8,1673.5,2,4,3,243,At Risk
+CUST0915,Ella Williams,Australia,51,7,1673.0,3,3,3,333,Loyal Customers
+CUST0254,Liam Baker,United Kingdom,70,7,1671.5,2,3,3,233,At Risk
+CUST0154,Hugo Walker,United Kingdom,164,7,1668.5,2,3,3,233,At Risk
+CUST0833,Chloe Smith,United Kingdom,47,5,1665.5,3,3,3,333,Loyal Customers
+CUST0605,Noah Garcia,Spain,214,8,1656.0,1,4,3,143,Lost
+CUST0353,Samuel Green,United Kingdom,154,5,1654.5,2,2,3,223,At Risk
+CUST0415,Henry Smith,United Kingdom,23,7,1654.0,4,3,3,433,Champions
+CUST0661,Mia Muller,United Kingdom,52,8,1640.65,3,4,3,343,Loyal Customers
+CUST0331,Leo Muller,Germany,233,4,1638.0,1,2,3,123,Lost
+CUST0289,Leo Kelly,United Kingdom,172,6,1635.5,2,3,3,233,At Risk
+CUST0603,Ella Visser,Netherlands,26,8,1635.1,3,4,3,343,Loyal Customers
+CUST0475,Isla Johnson,United Kingdom,36,7,1627.55,3,3,3,333,Loyal Customers
+CUST0198,Oliver Johnson,Ireland,73,7,1624.0,2,3,3,233,At Risk
+CUST0373,Sophia Wright,United Kingdom,99,7,1624.0,2,3,3,233,At Risk
+CUST0976,Oscar Dubois,United States,187,7,1622.5,2,3,3,233,At Risk
+CUST0472,Charlotte White,United Kingdom,36,7,1622.0,3,3,3,333,Loyal Customers
+CUST0051,Nora Murphy,United Kingdom,207,6,1609.0,1,3,3,133,Lost
+CUST0518,Charlotte Green,Germany,75,5,1591.5,2,2,3,223,At Risk
+CUST0193,Lily Murphy,United Kingdom,141,8,1591.5,2,3,3,233,At Risk
+CUST0722,George Wilson,United Kingdom,216,5,1583.0,1,3,3,133,Lost
+CUST0964,Julian Wright,United Kingdom,120,5,1574.5,2,3,3,233,At Risk
+CUST0834,George Bernard,United States,155,7,1569.85,2,3,3,233,At Risk
+CUST0826,Harper Dubois,United Kingdom,209,4,1567.0,1,2,3,123,Lost
+CUST0731,Felix White,United Kingdom,168,5,1566.5,2,3,3,233,At Risk
+CUST0005,Hugo Kelly,United Kingdom,212,5,1561.5,1,2,3,123,Lost
+CUST0088,Henry Schmidt,United Kingdom,188,7,1560.0,2,3,3,233,At Risk
+CUST0836,Lily Schmidt,United Kingdom,139,7,1559.0,2,3,3,233,At Risk
+CUST0937,Sophia Johnson,Spain,70,7,1555.0,2,3,3,233,At Risk
+CUST0879,Sophia Roberts,United States,207,5,1551.5,1,3,3,133,Lost
+CUST0550,Samuel Lopez,United Kingdom,52,6,1547.0,3,3,3,333,Loyal Customers
+CUST0109,Julian Garcia,United Kingdom,49,5,1531.5,3,2,3,323,Potential Loyalists
+CUST0409,Mia Garcia,United Kingdom,113,7,1530.0,2,3,3,233,At Risk
+CUST0439,Henry King,Germany,53,5,1528.5,2,2,3,223,At Risk
+CUST0591,Mia Jansen,Netherlands,178,5,1526.9,2,3,3,233,At Risk
+CUST0939,Grace Jansen,Ireland,61,5,1526.0,2,3,3,233,At Risk
+CUST0418,Lily Clark,Germany,238,7,1516.5,1,3,3,133,Lost
+CUST0586,Mia Jansen,United States,35,5,1501.3,3,3,3,333,Loyal Customers
+CUST0667,Noah Thompson,France,114,7,1500.0,2,3,3,233,At Risk
+CUST0793,Mason Thompson,United Kingdom,66,7,1499.0,2,3,3,233,At Risk
+CUST0115,Felix Taylor,United Kingdom,142,7,1497.5,2,3,3,233,At Risk
+CUST0912,Mia Hall,Ireland,53,6,1496.75,3,3,3,333,Loyal Customers
+CUST0187,Mia Thompson,United Kingdom,28,4,1495.5,3,2,3,323,Potential Loyalists
+CUST0600,Arthur Baker,United States,209,4,1493.5,1,2,3,123,Lost
+CUST0949,George King,Ireland,33,6,1490.5,3,3,3,333,Loyal Customers
+CUST0302,Lucas Roberts,United Kingdom,45,6,1487.0,3,3,3,333,Loyal Customers
+CUST0723,Grace Schmidt,United Kingdom,53,5,1484.0,3,3,3,333,Loyal Customers
+CUST0877,Lucas Thompson,United Kingdom,77,5,1479.5,2,3,3,233,At Risk
+CUST0869,Evelyn Davies,United Kingdom,47,6,1471.0,3,3,3,333,Loyal Customers
+CUST0021,Mason King,Germany,80,9,1466.5,2,4,3,243,At Risk
+CUST0887,Charlotte Lopez,United Kingdom,220,6,1461.0,1,3,3,133,Lost
+CUST0917,Ethan Smith,United Kingdom,41,8,1458.35,3,4,3,343,Loyal Customers
+CUST0755,Mia Evans,United States,153,7,1451.0,2,3,3,233,At Risk
+CUST0125,Leo Green,United Kingdom,63,6,1449.0,2,3,3,233,At Risk
+CUST0012,Hannah Visser,Netherlands,67,5,1444.0,2,2,3,223,At Risk
+CUST0564,Liam Clark,United States,172,4,1442.5,2,2,3,223,At Risk
+CUST0273,Oscar Lopez,United Kingdom,199,6,1430.0,1,3,3,133,Lost
+CUST0430,Oliver Murphy,France,72,5,1429.0,2,2,3,223,At Risk
+CUST0925,Noah Muller,United Kingdom,142,6,1426.5,2,3,3,233,At Risk
+CUST0622,Arthur Muller,United Kingdom,200,7,1426.0,1,3,3,133,Lost
+CUST0420,Lucas Kelly,Netherlands,197,7,1420.0,1,3,3,133,Lost
+CUST0546,Hugo Thompson,United Kingdom,54,7,1417.0,2,3,3,233,At Risk
+CUST0347,Henry Wright,Spain,171,7,1414.0,2,3,3,233,At Risk
+CUST0361,Evelyn King,Netherlands,176,7,1409.0,2,3,3,233,At Risk
+CUST0892,Arthur Thompson,Spain,108,7,1408.5,2,3,3,233,At Risk
+CUST0216,George Wilson,Germany,207,5,1398.5,1,2,3,123,Lost
+CUST0508,Sophia Walker,France,166,8,1393.95,2,4,3,243,At Risk
+CUST0202,Noah Davies,Australia,144,7,1391.5,2,3,3,233,At Risk
+CUST0333,Julian White,United States,78,8,1390.0,2,3,3,233,At Risk
+CUST0533,Noah Schmidt,United Kingdom,70,6,1379.5,2,3,3,233,At Risk
+CUST0174,Mia Jansen,Netherlands,54,6,1373.5,2,3,3,233,At Risk
+CUST0971,George Johnson,United Kingdom,196,7,1371.5,1,3,3,133,Lost
+CUST0393,Arthur Williams,United States,228,6,1371.5,1,3,3,133,Lost
+CUST0649,Ella Davies,United States,101,4,1362.0,2,2,3,223,At Risk
+CUST0089,Ava Kelly,United Kingdom,35,8,1360.75,3,3,3,333,Loyal Customers
+CUST0158,Lily Evans,United States,70,5,1360.5,2,2,3,223,At Risk
+CUST0424,Clara Jansen,United Kingdom,41,8,1359.0,3,3,3,333,Loyal Customers
+CUST0320,Leo Schmidt,Spain,162,5,1350.0,2,2,3,223,At Risk
+CUST0621,Henry Schmidt,Germany,45,6,1346.35,3,3,3,333,Loyal Customers
+CUST0789,Mia Garcia,France,212,6,1346.1,1,3,3,133,Lost
+CUST0618,Lucas Thomas,United Kingdom,34,7,1336.5,3,3,3,333,Loyal Customers
+CUST0228,Ethan Williams,United Kingdom,134,6,1335.0,2,3,3,233,At Risk
+CUST0566,Ava Dubois,United States,97,6,1331.0,2,3,3,233,At Risk
+CUST0953,George Visser,United Kingdom,188,5,1331.0,2,3,3,233,At Risk
+CUST0535,Arthur Jansen,United Kingdom,70,7,1328.0,2,3,3,233,At Risk
+CUST0758,Felix Garcia,Netherlands,190,6,1326.5,2,3,3,233,At Risk
+CUST0538,Grace Lewis,United Kingdom,22,6,1323.5,4,3,3,433,Champions
+CUST0842,Evelyn Smith,France,68,6,1316.0,2,3,3,233,At Risk
+CUST0226,Sophia Bernard,Netherlands,139,5,1309.5,2,2,3,223,At Risk
+CUST0035,Evelyn Johnson,United Kingdom,100,5,1304.0,2,2,3,223,At Risk
+CUST0668,Hugo Baker,Australia,96,5,1302.0,2,3,3,233,At Risk
+CUST0058,Noah Thompson,United Kingdom,156,5,1301.0,2,2,3,223,At Risk
+CUST0004,Grace Green,United States,36,6,1297.5,3,3,3,333,Loyal Customers
+CUST0364,George Kelly,United Kingdom,124,5,1290.5,2,2,3,223,At Risk
+CUST0733,Henry Garcia,United Kingdom,195,5,1290.0,2,3,3,233,At Risk
+CUST0572,Mason Williams,France,102,8,1287.5,2,4,3,243,At Risk
+CUST0292,Charlotte Kelly,United Kingdom,108,7,1287.5,2,3,3,233,At Risk
+CUST0794,Ella Roberts,United Kingdom,97,6,1285.5,2,3,3,233,At Risk
+CUST0729,Oliver Davies,United Kingdom,64,6,1284.0,2,3,3,233,At Risk
+CUST0444,Liam White,United Kingdom,117,7,1284.0,2,3,3,233,At Risk
+CUST0855,Liam Clark,United Kingdom,229,5,1282.5,1,3,3,133,Lost
+CUST0641,Isla Wright,Germany,229,5,1276.0,1,3,3,133,Lost
+CUST0209,Ella Green,United Kingdom,168,8,1260.0,2,3,3,233,At Risk
+CUST0981,Oscar Evans,Australia,200,5,1259.5,1,3,3,133,Lost
+CUST0007,Mia Bernard,Germany,54,7,1258.5,2,3,3,233,At Risk
+CUST0055,Sophia Garcia,Germany,131,5,1254.0,2,2,3,223,At Risk
+CUST0516,Charlotte Taylor,United Kingdom,73,5,1251.0,2,2,3,223,At Risk
+CUST0368,Oscar Lewis,United States,36,7,1249.0,3,3,3,333,Loyal Customers
+CUST0139,Charlotte Clark,France,58,6,1248.5,2,3,3,233,At Risk
+CUST0425,Ava Lewis,United States,215,4,1246.5,1,2,3,123,Lost
+CUST0244,Lucas Schmidt,United Kingdom,165,4,1243.5,2,2,3,223,At Risk
+CUST0604,Samuel Dubois,Germany,153,5,1240.55,2,3,3,233,At Risk
+CUST0867,Evelyn Bernard,Ireland,40,5,1239.5,3,3,3,333,Loyal Customers
+CUST0642,Felix Muller,France,115,4,1237.2,2,2,3,223,At Risk
+CUST0264,Grace Green,United Kingdom,126,4,1236.0,2,2,3,223,At Risk
+CUST0314,Arthur Visser,United Kingdom,78,5,1230.5,2,2,3,223,At Risk
+CUST0462,Nora Visser,United Kingdom,113,4,1223.75,2,2,3,223,At Risk
+CUST0786,Oliver Thomas,United Kingdom,138,6,1222.0,2,3,3,233,At Risk
+CUST0893,Lily Taylor,United Kingdom,66,5,1213.0,2,3,3,233,At Risk
+CUST0704,George King,Ireland,68,6,1212.5,2,3,3,233,At Risk
+CUST0323,Grace Jansen,United Kingdom,55,6,1205.0,2,3,3,233,At Risk
+CUST0563,Liam Walker,France,138,7,1196.0,2,3,3,233,At Risk
+CUST0380,Sophia Walker,Germany,35,5,1193.5,3,2,3,323,Potential Loyalists
+CUST0798,Mia Hall,United Kingdom,224,4,1193.5,1,2,3,123,Lost
+CUST0708,Sophia Walker,France,239,4,1186.0,1,2,3,123,Lost
+CUST0151,Oscar King,France,150,5,1175.5,2,2,3,223,At Risk
+CUST0587,Noah Wilson,United Kingdom,23,7,1175.0,4,3,2,432,Loyal Customers
+CUST0584,Sophia Wright,United Kingdom,40,5,1173.0,3,2,2,322,Potential Loyalists
+CUST0330,Evelyn Bernard,United Kingdom,128,7,1170.0,2,3,2,232,At Risk
+CUST0681,Oliver King,United Kingdom,149,5,1168.5,2,3,2,232,At Risk
+CUST0069,Samuel Visser,United Kingdom,208,4,1161.0,1,2,2,122,Lost
+CUST0296,Oliver Schmidt,Netherlands,237,6,1156.0,1,3,2,132,Lost
+CUST0469,Ava King,United Kingdom,25,5,1150.0,4,2,2,422,Potential Loyalists
+CUST0102,Mia Dubois,United States,158,6,1148.0,2,3,2,232,At Risk
+CUST0541,Felix Baker,Australia,228,4,1140.5,1,2,2,122,Lost
+CUST0263,Ella Wright,United Kingdom,124,4,1140.0,2,2,2,222,At Risk
+CUST0686,Ella King,United Kingdom,175,5,1138.0,2,3,2,232,At Risk
+CUST0819,Hannah White,United States,69,5,1137.5,2,3,2,232,At Risk
+CUST0555,Julian Bernard,United Kingdom,70,5,1137.0,2,2,2,222,At Risk
+CUST0224,Harper Thomas,Spain,148,5,1132.5,2,2,2,222,At Risk
+CUST0328,Hannah Visser,United Kingdom,173,4,1127.5,2,2,2,222,At Risk
+CUST0695,Mason Clark,Netherlands,221,7,1127.0,1,3,2,132,Lost
+CUST0945,Samuel Davies,United Kingdom,40,8,1125.0,3,4,2,342,Loyal Customers
+CUST0413,Oscar King,United Kingdom,115,5,1124.85,2,2,2,222,At Risk
+CUST0853,Grace Thomas,Ireland,194,5,1123.5,2,3,2,232,At Risk
+CUST0476,Ella Brown,United Kingdom,227,6,1121.0,1,3,2,132,Lost
+CUST0911,Harper Green,Germany,209,5,1120.0,1,3,2,132,Lost
+CUST0123,Mia Clark,United Kingdom,152,5,1109.0,2,2,2,222,At Risk
+CUST0628,Leo Wright,United Kingdom,162,5,1109.0,2,3,2,232,At Risk
+CUST0028,Isla Taylor,United Kingdom,32,8,1105.0,3,3,2,332,Loyal Customers
+CUST0599,Oscar Wright,Australia,44,5,1102.5,3,3,2,332,Loyal Customers
+CUST0276,Hugo Clark,United Kingdom,150,7,1100.0,2,3,2,232,At Risk
+CUST0018,Clara Hall,United Kingdom,31,7,1098.0,3,3,2,332,Loyal Customers
+CUST0457,Evelyn Murphy,Australia,202,4,1095.5,1,2,2,122,Lost
+CUST0732,Oscar Wright,United Kingdom,202,4,1094.0,1,2,2,122,Lost
+CUST0505,Clara Lewis,United Kingdom,179,4,1090.5,2,2,2,222,At Risk
+CUST0822,Hannah Walker,United States,64,5,1089.0,2,3,2,232,At Risk
+CUST0958,Julian Walker,United Kingdom,69,5,1083.5,2,3,2,232,At Risk
+CUST0690,Evelyn Visser,United Kingdom,232,5,1056.5,1,3,2,132,Lost
+CUST0166,Harper Smith,United Kingdom,29,5,1052.0,3,2,2,322,Potential Loyalists
+CUST0121,Ava Schmidt,United States,39,8,1048.5,3,3,2,332,Loyal Customers
+CUST0903,Harper Walker,United Kingdom,182,5,1045.5,2,3,2,232,At Risk
+CUST0837,Hugo Bernard,Germany,65,6,1042.0,2,3,2,232,At Risk
+CUST0360,Felix Jansen,United States,100,5,1037.5,2,2,2,222,At Risk
+CUST0575,Evelyn Taylor,Ireland,23,5,1031.5,4,2,2,422,Potential Loyalists
+CUST0384,Lily Williams,United Kingdom,24,6,1027.5,4,3,2,432,Loyal Customers
+CUST0709,Isla Williams,United Kingdom,29,5,1017.5,3,3,2,332,Loyal Customers
+CUST0252,Oscar Davies,Ireland,144,6,1012.0,2,3,2,232,At Risk
+CUST0602,Isla Bernard,Germany,173,5,1007.0,2,3,2,232,At Risk
+CUST0026,Liam Kelly,United Kingdom,124,5,1003.6,2,2,2,222,At Risk
+CUST0654,Isla Visser,United Kingdom,150,6,998.5,2,3,2,232,At Risk
+CUST0759,Liam Thomas,United Kingdom,119,5,991.0,2,3,2,232,At Risk
+CUST0137,Julian Johnson,Spain,171,5,988.0,2,2,2,222,At Risk
+CUST0688,Nora Schmidt,Spain,37,6,984.5,3,3,2,332,Loyal Customers
+CUST0429,Noah Baker,United Kingdom,210,5,981.0,1,2,2,122,Lost
+CUST0592,Clara Hall,United Kingdom,113,4,977.0,2,2,2,222,At Risk
+CUST0815,Clara Wright,United Kingdom,28,5,974.5,3,3,2,332,Loyal Customers
+CUST0947,Henry Lopez,Germany,126,4,972.55,2,2,2,222,At Risk
+CUST0694,Sophia Williams,United Kingdom,53,7,972.5,3,3,2,332,Loyal Customers
+CUST0763,Arthur Schmidt,United Kingdom,131,7,969.0,2,3,2,232,At Risk
+CUST0237,Lucas Lopez,United Kingdom,104,5,952.5,2,2,2,222,At Risk
+CUST0839,Nora Taylor,United Kingdom,35,5,944.5,3,3,2,332,Loyal Customers
+CUST0095,George Davies,United Kingdom,207,4,942.0,1,2,2,122,Lost
+CUST0812,Samuel Johnson,United Kingdom,230,5,939.0,1,3,2,132,Lost
+CUST0416,Mason Clark,United Kingdom,119,5,928.3,2,2,2,222,At Risk
+CUST0104,Ella Davies,Spain,116,5,927.0,2,2,2,222,At Risk
+CUST0594,Amelia Dubois,United States,622,3,919.5,1,2,2,122,Lost
+CUST0888,Leo Dubois,United Kingdom,302,4,918.0,1,2,2,122,Lost
+CUST0428,Chloe Smith,France,231,6,899.5,1,3,2,132,Lost
+CUST0285,Liam Lewis,United Kingdom,30,5,897.5,3,2,2,322,Potential Loyalists
+CUST0553,Oscar Hall,United Kingdom,227,4,891.5,1,2,2,122,Lost
+CUST0531,Julian Green,United States,33,5,876.5,3,2,2,322,Potential Loyalists
+CUST0197,Lily Roberts,United States,8,3,863.0,4,2,2,422,Potential Loyalists
+CUST0582,Felix Green,United Kingdom,30,5,861.0,3,2,2,322,Potential Loyalists
+CUST0392,Henry Green,United Kingdom,115,5,861.0,2,2,2,222,At Risk
+CUST0818,Harper Davies,United Kingdom,39,6,858.5,3,3,2,332,Loyal Customers
+CUST0492,Ethan Williams,United States,225,4,852.0,1,2,2,122,Lost
+CUST0854,Harper Green,Netherlands,213,5,849.5,1,3,2,132,Lost
+CUST0003,Clara White,Ireland,190,5,841.5,2,2,2,222,At Risk
+CUST0527,Harper Wright,Spain,57,5,840.75,2,2,2,222,At Risk
+CUST0696,Mason Thompson,United Kingdom,208,4,836.5,1,2,2,122,Lost
+CUST0838,Lily Davies,Australia,222,5,804.0,1,3,2,132,Lost
+CUST0530,Nora Johnson,United Kingdom,67,5,798.5,2,2,2,222,At Risk
+CUST0511,Hannah Roberts,United Kingdom,175,4,786.5,2,2,2,222,At Risk
+CUST0700,Lily Brown,United Kingdom,132,6,783.0,2,3,2,232,At Risk
+CUST0278,Clara Thompson,United Kingdom,24,5,772.5,4,2,2,422,Potential Loyalists
+CUST0571,Charlotte Wright,United Kingdom,153,4,766.0,2,2,2,222,At Risk
+CUST0997,Arthur Thomas,United States,52,3,731.5,3,2,2,322,Potential Loyalists
+CUST0445,Sophia Williams,United Kingdom,225,4,719.8,1,2,2,122,Lost
+CUST0304,Lily Lopez,United Kingdom,203,4,716.5,1,2,2,122,Lost
+CUST0037,Ava Thomas,United Kingdom,227,5,716.0,1,2,2,122,Lost
+CUST0878,Noah Brown,United Kingdom,20,3,709.5,4,2,2,422,Potential Loyalists
+CUST0506,Mason Murphy,France,275,3,705.0,1,2,2,122,Lost
+CUST0710,Lily Roberts,United Kingdom,97,4,695.0,2,2,2,222,At Risk
+CUST0024,Hannah Muller,Ireland,172,4,688.0,2,2,2,222,At Risk
+CUST0752,Oscar Taylor,United Kingdom,170,4,684.5,2,2,2,222,At Risk
+CUST0277,Charlotte Thomas,United Kingdom,234,4,679.1,1,2,2,122,Lost
+CUST0576,Ava Wright,United Kingdom,226,5,677.0,1,2,2,122,Lost
+CUST0120,Liam Evans,United States,48,5,675.0,3,2,2,322,Potential Loyalists
+CUST0556,Ava Green,United Kingdom,96,4,666.5,2,2,2,222,At Risk
+CUST0484,Sophia Clark,United Kingdom,25,3,653.5,4,2,2,422,Potential Loyalists
+CUST0374,Ava Taylor,United Kingdom,22,3,640.5,4,2,2,422,Potential Loyalists
+CUST0136,Oscar Lopez,United Kingdom,36,5,625.5,3,2,2,322,Potential Loyalists
+CUST0208,George Davies,United States,40,2,625.0,3,1,2,312,Potential Loyalists
+CUST0059,Samuel Visser,United Kingdom,621,3,612.5,1,2,2,122,Lost
+CUST0160,Leo Hall,Germany,50,3,602.5,3,2,2,322,Potential Loyalists
+CUST0998,Nora Visser,United Kingdom,36,3,600.5,3,2,2,322,Potential Loyalists
+CUST0045,Oscar Wright,France,50,3,589.0,3,2,2,322,Potential Loyalists
+CUST0512,Henry King,France,34,3,587.5,3,2,2,322,Potential Loyalists
+CUST0397,Ethan Walker,France,170,4,583.5,2,2,2,222,At Risk
+CUST0165,Ella Green,United Kingdom,595,3,583.5,1,2,2,122,Lost
+CUST0725,Ella King,United Kingdom,39,3,575.5,3,2,2,322,Potential Loyalists
+CUST0823,Sophia Taylor,United Kingdom,156,4,571.0,2,2,2,222,At Risk
+CUST0362,Felix Bernard,United Kingdom,63,4,569.0,2,2,2,222,At Risk
+CUST0211,Ella Dubois,United States,26,3,558.0,3,2,2,322,Potential Loyalists
+CUST0933,Harper Walker,United Kingdom,115,5,558.0,2,3,2,232,At Risk
+CUST0157,Evelyn Dubois,United Kingdom,627,3,557.5,1,2,2,122,Lost
+CUST0284,Noah Schmidt,United Kingdom,25,3,548.0,4,2,2,422,Potential Loyalists
+CUST0270,Henry Jansen,United Kingdom,37,3,545.0,3,2,2,322,Potential Loyalists
+CUST0739,Henry Davies,United Kingdom,53,3,538.0,3,2,2,322,Potential Loyalists
+CUST0660,Lily Clark,United Kingdom,535,3,538.0,1,2,2,122,Lost
+CUST0606,Clara Bernard,France,17,3,533.5,4,2,2,422,Potential Loyalists
+CUST0461,Charlotte Jansen,United Kingdom,95,4,531.0,2,2,2,222,At Risk
+CUST0203,Ella Hall,United Kingdom,639,3,528.5,1,2,2,122,Lost
+CUST0489,Oliver Lopez,United Kingdom,17,2,525.5,4,1,2,412,Potential Loyalists
+CUST0117,Ava Garcia,Germany,52,3,517.5,3,2,2,322,Potential Loyalists
+CUST0377,Julian Clark,Netherlands,43,2,514.5,3,1,2,312,Potential Loyalists
+CUST0408,Noah Williams,France,219,4,514.0,1,2,2,122,Lost
+CUST0338,Chloe Johnson,Germany,132,4,513.0,2,2,2,222,At Risk
+CUST0074,Hannah Lopez,United Kingdom,272,3,512.5,1,2,2,122,Lost
+CUST0567,Ava Bernard,Germany,21,2,503.0,4,1,2,412,Potential Loyalists
+CUST0189,Clara Thomas,Germany,292,3,502.5,1,2,2,122,Lost
+CUST0019,Ethan Murphy,France,585,3,500.95,1,2,2,122,Lost
+CUST0803,Lily Wilson,Ireland,171,3,498.5,2,2,2,222,At Risk
+CUST0757,Oliver Garcia,United Kingdom,25,3,488.5,4,2,2,422,Potential Loyalists
+CUST0749,Chloe King,France,219,3,480.5,1,2,2,122,Lost
+CUST0712,Ava Bernard,United States,53,3,478.5,3,2,2,322,Potential Loyalists
+CUST0143,Ava Dubois,Netherlands,387,3,478.5,1,2,2,122,Lost
+CUST0830,Ella Visser,United Kingdom,323,3,475.5,1,2,2,122,Lost
+CUST0274,Nora Johnson,United States,542,3,474.5,1,2,2,122,Lost
+CUST0313,Nora Visser,United Kingdom,25,3,472.0,4,2,2,422,Potential Loyalists
+CUST0747,Evelyn Roberts,United Kingdom,243,3,469.5,1,2,2,122,Lost
+CUST0910,Mia Dubois,United Kingdom,27,3,465.0,3,2,2,322,Potential Loyalists
+CUST0921,Samuel Johnson,United Kingdom,33,2,459.5,3,2,2,322,Potential Loyalists
+CUST0070,Amelia Williams,United Kingdom,374,3,458.0,1,2,2,122,Lost
+CUST0464,Samuel Johnson,United Kingdom,42,3,457.5,3,2,2,322,Potential Loyalists
+CUST0845,Nora Dubois,United Kingdom,392,2,457.0,1,1,2,112,Lost
+CUST0666,Samuel Williams,Germany,278,2,449.0,1,1,2,112,Lost
+CUST0219,Mia Williams,Netherlands,358,3,443.0,1,2,2,122,Lost
+CUST0750,Hugo Dubois,France,9,3,435.0,4,2,2,422,Potential Loyalists
+CUST0017,Julian Davies,United Kingdom,438,2,434.0,1,1,2,112,Lost
+CUST0474,Arthur Lewis,United Kingdom,635,3,431.0,1,2,2,122,Lost
+CUST0435,Grace Davies,United Kingdom,304,3,427.0,1,2,2,122,Lost
+CUST0096,Mia Taylor,United States,24,3,422.2,4,2,2,422,Potential Loyalists
+CUST0806,Hugo Brown,United Kingdom,32,3,418.5,3,2,2,322,Potential Loyalists
+CUST0215,Clara Wright,Germany,300,3,416.5,1,2,2,122,Lost
+CUST0223,Hugo Clark,United States,39,3,415.0,3,2,2,322,Potential Loyalists
+CUST0548,Henry Muller,United Kingdom,433,2,413.5,1,1,2,112,Lost
+CUST0073,Liam Taylor,Ireland,336,3,408.5,1,2,2,122,Lost
+CUST0885,George Wilson,United Kingdom,107,4,407.0,2,2,2,222,At Risk
+CUST0036,Ethan Baker,United Kingdom,22,2,404.5,4,1,2,412,Potential Loyalists
+CUST0272,Harper Williams,United Kingdom,45,1,403.0,3,1,2,312,Potential Loyalists
+CUST0020,Lily Bernard,United States,6,3,401.0,4,2,2,422,Potential Loyalists
+CUST0979,Evelyn Garcia,United Kingdom,5,2,399.0,4,2,2,422,Potential Loyalists
+CUST0275,Sophia Muller,United States,54,3,398.5,2,2,2,222,At Risk
+CUST0813,Oscar Smith,Australia,14,3,396.85,4,2,2,422,Potential Loyalists
+CUST0163,Henry Green,United Kingdom,483,3,390.0,1,2,2,122,Lost
+CUST0207,Mason Davies,United Kingdom,25,1,387.5,4,1,2,412,Potential Loyalists
+CUST0225,Leo Bernard,United Kingdom,14,3,387.0,4,2,2,422,Potential Loyalists
+CUST0491,Hugo Walker,Germany,15,3,384.5,4,2,2,422,Potential Loyalists
+CUST0807,Julian Kelly,United States,43,3,383.5,3,2,2,322,Potential Loyalists
+CUST0483,Ava Evans,United States,49,2,383.0,3,1,2,312,Potential Loyalists
+CUST0554,Hugo King,Netherlands,43,2,382.0,3,1,2,312,Potential Loyalists
+CUST0451,Charlotte Bernard,United Kingdom,617,3,381.5,1,2,2,122,Lost
+CUST0470,Henry Williams,United Kingdom,41,2,380.0,3,1,2,312,Potential Loyalists
+CUST0324,Clara White,United Kingdom,28,3,379.5,3,2,2,322,Potential Loyalists
+CUST0847,Lucas Smith,United Kingdom,42,2,378.5,3,1,2,312,Potential Loyalists
+CUST0653,Amelia Wright,United States,10,3,376.0,4,2,2,422,Potential Loyalists
+CUST0329,Samuel Visser,United States,18,3,373.0,4,2,2,422,Potential Loyalists
+CUST0220,Oscar Smith,United Kingdom,45,2,372.5,3,1,2,312,Potential Loyalists
+CUST0585,Nora Visser,Netherlands,398,3,369.0,1,2,2,122,Lost
+CUST0068,Felix Brown,United Kingdom,13,3,368.4,4,2,2,422,Potential Loyalists
+CUST0065,Charlotte Roberts,United States,528,3,366.0,1,2,2,122,Lost
+CUST0934,Noah Thompson,Germany,11,2,358.0,4,2,2,422,Potential Loyalists
+CUST0714,Leo Baker,Netherlands,7,2,357.5,4,1,2,412,Potential Loyalists
+CUST0006,Harper Green,Australia,43,3,353.0,3,2,2,322,Potential Loyalists
+CUST0670,Chloe Roberts,United Kingdom,346,3,352.5,1,2,2,122,Lost
+CUST0053,Evelyn Davies,France,37,3,350.5,3,2,2,322,Potential Loyalists
+CUST0800,Julian Thomas,Germany,54,3,350.0,2,2,2,222,At Risk
+CUST0049,Mia Lopez,United States,610,2,350.0,1,1,2,112,Lost
+CUST0128,Noah Dubois,United Kingdom,345,3,347.0,1,2,2,122,Lost
+CUST0398,Harper Lewis,United Kingdom,10,3,346.0,4,2,2,422,Potential Loyalists
+CUST0056,Amelia Brown,France,48,1,340.5,3,1,2,312,Potential Loyalists
+CUST0346,Amelia Williams,France,622,3,337.5,1,2,2,122,Lost
+CUST0536,Ava Clark,United Kingdom,16,1,336.0,4,1,2,412,Potential Loyalists
+CUST0980,Charlotte Garcia,United Kingdom,429,2,335.0,1,2,2,122,Lost
+CUST0288,Mason Dubois,United Kingdom,615,2,334.5,1,1,2,112,Lost
+CUST0306,Ethan Bernard,United Kingdom,17,2,332.95,4,1,2,412,Potential Loyalists
+CUST0985,Isla Roberts,United Kingdom,429,2,329.5,1,2,2,122,Lost
+CUST0371,Ethan Thomas,Germany,30,2,328.5,3,1,2,312,Potential Loyalists
+CUST0968,Amelia Dubois,United Kingdom,42,3,324.5,3,2,2,322,Potential Loyalists
+CUST0279,Lily White,Ireland,10,2,323.0,4,1,2,412,Potential Loyalists
+CUST0569,Sophia Johnson,United Kingdom,383,3,322.5,1,2,2,122,Lost
+CUST0977,Liam Garcia,United Kingdom,40,3,317.5,3,2,2,322,Potential Loyalists
+CUST0873,Evelyn Evans,Australia,422,3,316.0,1,2,2,122,Lost
+CUST0716,Lily Davies,United Kingdom,38,3,315.5,3,2,2,322,Potential Loyalists
+CUST0761,Mason Brown,Germany,3,3,314.25,4,2,2,422,Potential Loyalists
+CUST0919,Leo Baker,United Kingdom,33,1,314.0,3,1,2,312,Potential Loyalists
+CUST0519,Mia Clark,United Kingdom,624,1,314.0,1,1,2,112,Lost
+CUST0525,Samuel Hall,United Kingdom,630,2,312.0,1,1,2,112,Lost
+CUST0978,Leo Garcia,United Kingdom,425,3,311.5,1,2,2,122,Lost
+CUST0683,Arthur King,United Kingdom,395,3,309.5,1,2,2,122,Lost
+CUST0391,Arthur Taylor,United States,21,3,308.0,4,2,2,422,Potential Loyalists
+CUST0974,Liam Lewis,Netherlands,542,3,298.95,1,2,2,122,Lost
+CUST0041,Isla Taylor,United Kingdom,382,1,297.5,1,1,2,112,Lost
+CUST0665,Ava Thompson,United Kingdom,30,3,297.0,3,2,2,322,Potential Loyalists
+CUST0920,Ethan Jansen,United Kingdom,11,3,295.5,4,2,2,422,Potential Loyalists
+CUST0944,Oscar Davies,United Kingdom,43,2,295.0,3,2,2,322,Potential Loyalists
+CUST0608,Liam Thomas,United Kingdom,26,3,294.5,3,2,2,322,Potential Loyalists
+CUST0579,Lucas Muller,Ireland,16,3,294.0,4,2,2,422,Potential Loyalists
+CUST0322,Liam Clark,United Kingdom,23,3,292.5,4,2,2,422,Potential Loyalists
+CUST0781,Arthur Davies,United Kingdom,54,2,292.5,2,1,2,212,Lost
+CUST0707,Oscar Muller,France,22,2,291.9,4,1,2,412,Potential Loyalists
+CUST0960,Oscar Hall,United Kingdom,575,2,291.5,1,2,2,122,Lost
+CUST0099,Ava Evans,United Kingdom,632,1,290.0,1,1,2,112,Lost
+CUST0570,Charlotte Visser,United Kingdom,15,3,288.0,4,2,2,422,Potential Loyalists
+CUST0655,Mason Williams,Ireland,19,1,288.0,4,1,2,412,Potential Loyalists
+CUST0072,Lily Wright,United Kingdom,30,3,288.0,3,2,2,322,Potential Loyalists
+CUST0486,Chloe Williams,United Kingdom,50,1,288.0,3,1,2,312,Potential Loyalists
+CUST0662,Chloe Schmidt,Ireland,535,3,288.0,1,2,2,122,Lost
+CUST0206,Leo Wilson,United Kingdom,25,3,287.5,4,2,2,422,Potential Loyalists
+CUST0376,Henry Schmidt,United Kingdom,381,3,287.5,1,2,2,122,Lost
+CUST0862,Clara Green,Germany,28,3,287.0,3,2,2,322,Potential Loyalists
+CUST0344,Harper Garcia,United States,308,2,286.5,1,1,2,112,Lost
+CUST0495,Henry King,France,6,3,284.0,4,2,2,422,Potential Loyalists
+CUST0356,George Thomas,United Kingdom,15,3,284.0,4,2,2,422,Potential Loyalists
+CUST0717,Ethan White,United Kingdom,483,2,284.0,1,1,2,112,Lost
+CUST0607,George Taylor,Ireland,39,3,283.5,3,2,2,322,Potential Loyalists
+CUST0526,Samuel Clark,United Kingdom,43,3,282.0,3,2,2,322,Potential Loyalists
+CUST0145,Samuel Thompson,United Kingdom,393,2,282.0,1,1,2,112,Lost
+CUST0229,Lily King,United States,34,2,281.5,3,1,2,312,Potential Loyalists
+CUST0507,Arthur Murphy,United Kingdom,43,3,280.0,3,2,2,322,Potential Loyalists
+CUST0126,Grace Hall,United Kingdom,506,3,280.0,1,2,2,122,Lost
+CUST0372,Ethan Evans,United Kingdom,552,3,278.0,1,2,2,122,Lost
+CUST0087,Isla Smith,Germany,462,2,276.5,1,1,2,112,Lost
+CUST0450,Oliver Jansen,United States,40,3,274.5,3,2,2,322,Potential Loyalists
+CUST0630,Charlotte Evans,France,34,3,272.25,3,2,2,322,Potential Loyalists
+CUST0436,Ella Davies,United Kingdom,29,2,272.0,3,1,2,312,Potential Loyalists
+CUST0234,Mason Schmidt,United States,404,2,272.0,1,1,2,112,Lost
+CUST0357,Ava Visser,Germany,350,3,269.0,1,2,2,122,Lost
+CUST0460,Henry Roberts,United States,455,3,266.0,1,2,2,122,Lost
+CUST0738,Sophia Kelly,United Kingdom,32,2,265.5,3,1,2,312,Potential Loyalists
+CUST0210,Julian Bernard,United Kingdom,538,2,259.5,1,1,2,112,Lost
+CUST0009,Lucas Muller,United Kingdom,47,3,259.0,3,2,2,322,Potential Loyalists
+CUST0588,Julian Evans,United Kingdom,18,2,256.5,4,1,2,412,Potential Loyalists
+CUST0990,Leo Thompson,France,311,2,255.0,1,2,1,121,Lost
+CUST0321,Hannah Smith,Netherlands,53,2,253.0,2,1,1,211,Lost
+CUST0316,Mason Roberts,United Kingdom,24,2,251.5,4,1,1,411,Potential Loyalists
+CUST0305,Arthur Brown,Ireland,604,2,251.0,1,1,1,111,Lost
+CUST0871,Felix Baker,Germany,34,1,249.0,3,1,1,311,Potential Loyalists
+CUST0611,Ethan Baker,United Kingdom,32,3,248.0,3,2,1,321,Potential Loyalists
+CUST0583,Isla Garcia,United Kingdom,549,3,248.0,1,2,1,121,Lost
+CUST0730,Julian Dubois,United Kingdom,628,3,247.0,1,2,1,121,Lost
+CUST0078,Nora Schmidt,United States,632,1,247.0,1,1,1,111,Lost
+CUST0212,Mason Thompson,United States,44,3,243.5,3,2,1,321,Potential Loyalists
+CUST0002,Isla Hall,United Kingdom,44,2,243.0,3,1,1,311,Potential Loyalists
+CUST0310,Felix Bernard,United Kingdom,426,2,243.0,1,1,1,111,Lost
+CUST0916,Amelia Baker,Spain,507,1,241.0,1,1,1,111,Lost
+CUST0352,Charlotte Thompson,United Kingdom,577,1,240.0,1,1,1,111,Lost
+CUST0366,Oscar Wilson,United Kingdom,591,2,239.5,1,1,1,111,Lost
+CUST0986,Hugo Williams,Netherlands,22,2,236.0,4,2,1,421,Potential Loyalists
+CUST0955,Arthur Evans,Spain,39,3,234.0,3,2,1,321,Potential Loyalists
+CUST0966,Liam Evans,United Kingdom,547,2,231.5,1,2,1,121,Lost
+CUST0032,Hugo Garcia,Spain,39,2,230.0,3,1,1,311,Potential Loyalists
+CUST0644,Mia Wright,United Kingdom,42,3,230.0,3,2,1,321,Potential Loyalists
+CUST0931,Ethan Thomas,United Kingdom,9,3,227.5,4,2,1,421,Potential Loyalists
+CUST0942,Arthur Hall,France,415,2,227.5,1,2,1,121,Lost
+CUST0063,Charlotte Visser,United Kingdom,291,2,225.5,1,1,1,111,Lost
+CUST0897,Ella Johnson,United Kingdom,16,2,225.0,4,1,1,411,Potential Loyalists
+CUST0092,Samuel Roberts,United States,32,2,224.0,3,1,1,311,Potential Loyalists
+CUST0790,Hugo Muller,United States,36,1,223.0,3,1,1,311,Potential Loyalists
+CUST0843,Ella Clark,United Kingdom,25,1,221.5,4,1,1,411,Potential Loyalists
+CUST0672,Ella Baker,United Kingdom,50,2,220.5,3,1,1,311,Potential Loyalists
+CUST0624,Isla Roberts,United Kingdom,446,2,217.5,1,1,1,111,Lost
+CUST0972,Noah Brown,United Kingdom,487,1,217.5,1,1,1,111,Lost
+CUST0557,Hannah Green,United Kingdom,319,1,214.5,1,1,1,111,Lost
+CUST0601,Nora Dubois,United Kingdom,11,2,212.5,4,1,1,411,Potential Loyalists
+CUST0726,Oscar Lewis,United Kingdom,50,2,211.5,3,1,1,311,Potential Loyalists
+CUST0951,Samuel Thomas,United Kingdom,564,1,210.5,1,1,1,111,Lost
+CUST0388,Julian Lewis,Spain,14,3,210.0,4,2,1,421,Potential Loyalists
+CUST0033,Lucas Schmidt,United Kingdom,9,1,209.0,4,1,1,411,Potential Loyalists
+CUST0849,Charlotte Brown,United Kingdom,469,1,209.0,1,1,1,111,Lost
+CUST0963,Nora Taylor,United Kingdom,607,2,209.0,1,2,1,121,Lost
+CUST0609,Arthur Thompson,Germany,424,3,207.0,1,2,1,121,Lost
+CUST0810,Liam Kelly,Australia,287,3,206.5,1,2,1,121,Lost
+CUST0110,Harper Baker,Netherlands,430,2,205.85,1,1,1,111,Lost
+CUST0528,Sophia Bernard,Australia,560,2,203.5,1,1,1,111,Lost
+CUST0631,Harper Williams,Netherlands,346,3,203.0,1,2,1,121,Lost
+CUST0169,George Johnson,United Kingdom,26,2,202.0,3,1,1,311,Potential Loyalists
+CUST0900,Ethan Thompson,United Kingdom,335,2,202.0,1,1,1,111,Lost
+CUST0940,Lucas Kelly,United Kingdom,10,2,201.5,4,2,1,421,Potential Loyalists
+CUST0918,Grace Kelly,United Kingdom,448,1,201.5,1,1,1,111,Lost
+CUST0510,Harper Thomas,United Kingdom,18,2,200.5,4,1,1,411,Potential Loyalists
+CUST0633,Arthur King,United Kingdom,450,2,200.5,1,1,1,111,Lost
+CUST0883,Noah Baker,Netherlands,530,3,200.0,1,2,1,121,Lost
+CUST0748,Isla Bernard,United Kingdom,36,2,198.0,3,1,1,311,Potential Loyalists
+CUST0727,Lucas Kelly,United Kingdom,30,1,196.0,3,1,1,311,Potential Loyalists
+CUST0108,Grace Kelly,United Kingdom,600,2,196.0,1,1,1,111,Lost
+CUST0574,Liam Kelly,Germany,52,3,194.0,3,2,1,321,Potential Loyalists
+CUST0992,Mia Roberts,Germany,641,1,194.0,1,1,1,111,Lost
+CUST0596,Lucas Lewis,United Kingdom,36,1,193.0,3,1,1,311,Potential Loyalists
+CUST0647,Ella Evans,United Kingdom,423,2,193.0,1,1,1,111,Lost
+CUST0785,Oscar Wright,Australia,12,2,191.0,4,1,1,411,Potential Loyalists
+CUST0532,Henry Johnson,Germany,312,3,191.0,1,2,1,121,Lost
+CUST0745,Clara Davies,United Kingdom,39,1,190.5,3,1,1,311,Potential Loyalists
+CUST0440,Julian Clark,United States,40,2,190.0,3,1,1,311,Potential Loyalists
+CUST0473,Felix Williams,United Kingdom,40,3,190.0,3,2,1,321,Potential Loyalists
+CUST0687,Mia Thomas,United Kingdom,54,1,190.0,2,1,1,211,Lost
+CUST0685,Samuel Schmidt,United States,474,2,190.0,1,1,1,111,Lost
+CUST0820,Lucas Lewis,United Kingdom,587,2,189.0,1,1,1,111,Lost
+CUST0400,Lucas Johnson,United Kingdom,333,1,187.5,1,1,1,111,Lost
+CUST0898,Lucas Walker,United Kingdom,5,3,187.0,4,2,1,421,Potential Loyalists
+CUST0129,Isla Thompson,United Kingdom,48,2,187.0,3,1,1,311,Potential Loyalists
+CUST0684,Ella White,United Kingdom,26,1,186.0,3,1,1,311,Potential Loyalists
+CUST0875,Oliver Wright,Germany,607,1,185.0,1,1,1,111,Lost
+CUST0828,Ella Davies,United Kingdom,23,1,184.0,4,1,1,411,Potential Loyalists
+CUST0580,Julian Taylor,United Kingdom,19,1,182.0,4,1,1,411,Potential Loyalists
+CUST0066,Charlotte Green,United Kingdom,624,2,181.0,1,1,1,111,Lost
+CUST0448,Leo Wright,United States,463,3,180.5,1,2,1,121,Lost
+CUST0401,Sophia White,United Kingdom,37,3,179.5,3,2,1,321,Potential Loyalists
+CUST0539,Ava Jansen,United Kingdom,10,2,179.0,4,1,1,411,Potential Loyalists
+CUST0840,Harper Williams,United Kingdom,40,1,178.0,3,1,1,311,Potential Loyalists
+CUST0904,Henry King,United Kingdom,420,2,177.5,1,2,1,121,Lost
+CUST0153,Hannah Evans,United Kingdom,17,2,177.0,4,1,1,411,Potential Loyalists
+CUST0191,Lucas Visser,Netherlands,26,2,176.5,3,1,1,311,Potential Loyalists
+CUST0064,Charlotte Kelly,Germany,28,3,176.0,3,2,1,321,Potential Loyalists
+CUST0105,Ava Green,Germany,21,1,175.5,4,1,1,411,Potential Loyalists
+CUST0297,Mia Smith,Australia,22,1,175.0,4,1,1,411,Potential Loyalists
+CUST0639,Evelyn Murphy,Germany,641,2,174.5,1,1,1,111,Lost
+CUST0987,Amelia Visser,United Kingdom,630,2,174.0,1,2,1,121,Lost
+CUST0294,Felix Williams,United Kingdom,260,2,173.5,1,1,1,111,Lost
+CUST0467,Felix Thomas,United States,31,2,173.0,3,1,1,311,Potential Loyalists
+CUST0103,Ava Davies,United Kingdom,357,3,172.5,1,2,1,121,Lost
+CUST0414,Oliver Jansen,Ireland,50,2,171.5,3,1,1,311,Potential Loyalists
+CUST0116,Clara Bernard,Ireland,641,2,171.5,1,1,1,111,Lost
+CUST0804,Ethan Thomas,United States,569,2,168.5,1,1,1,111,Lost
+CUST0703,Ava Williams,United Kingdom,583,2,166.5,1,1,1,111,Lost
+CUST0930,Sophia Roberts,Germany,639,2,166.5,1,2,1,121,Lost
+CUST0734,Oliver Bernard,United Kingdom,273,1,160.5,1,1,1,111,Lost
+CUST0663,Nora Lewis,United Kingdom,614,2,160.0,1,1,1,111,Lost
+CUST0768,Lily Jansen,United Kingdom,29,1,159.0,3,1,1,311,Potential Loyalists
+CUST0253,George Visser,United Kingdom,629,2,157.5,1,1,1,111,Lost
+CUST0858,Isla Baker,Ireland,326,2,155.5,1,1,1,111,Lost
+CUST0094,Harper Davies,United Kingdom,21,1,154.5,4,1,1,411,Potential Loyalists
+CUST0133,Felix Dubois,United States,287,3,154.5,1,2,1,121,Lost
+CUST0076,Mason Schmidt,United Kingdom,629,3,153.0,1,2,1,121,Lost
+CUST0351,Hannah Baker,United States,597,1,152.0,1,1,1,111,Lost
+CUST0382,Clara Thomas,Netherlands,473,3,151.5,1,2,1,121,Lost
+CUST0766,Ella Williams,United Kingdom,30,3,149.0,3,2,1,321,Potential Loyalists
+CUST0740,Mason Jansen,United Kingdom,36,2,149.0,3,1,1,311,Potential Loyalists
+CUST0177,Ella Taylor,United Kingdom,599,2,148.25,1,1,1,111,Lost
+CUST0886,Ava Dubois,United Kingdom,37,2,148.0,3,1,1,311,Potential Loyalists
+CUST0319,Mason Hall,United Kingdom,39,3,145.5,3,2,1,321,Potential Loyalists
+CUST0178,Hugo Bernard,Australia,522,1,144.8,1,1,1,111,Lost
+CUST0399,Hannah Davies,United Kingdom,36,1,144.0,3,1,1,311,Potential Loyalists
+CUST0131,Oscar Johnson,United Kingdom,524,1,144.0,1,1,1,111,Lost
+CUST0487,Isla Davies,United Kingdom,51,1,143.5,3,1,1,311,Potential Loyalists
+CUST0774,Isla Roberts,France,613,1,142.0,1,1,1,111,Lost
+CUST0061,Charlotte Baker,United States,27,1,141.0,3,1,1,311,Potential Loyalists
+CUST0721,Felix Green,United Kingdom,41,1,141.0,3,1,1,311,Potential Loyalists
+CUST0350,Harper Wilson,United Kingdom,275,2,140.5,1,1,1,111,Lost
+CUST0412,Isla Lopez,United States,11,3,139.5,4,2,1,421,Potential Loyalists
+CUST0042,Nora Taylor,France,414,2,138.0,1,1,1,111,Lost
+CUST0124,Oliver Jansen,United Kingdom,638,1,137.5,1,1,1,111,Lost
+CUST0386,Ava Murphy,Australia,48,1,137.0,3,1,1,311,Potential Loyalists
+CUST0671,Charlotte Green,United Kingdom,50,1,135.0,3,1,1,311,Potential Loyalists
+CUST0545,Mia Green,United Kingdom,277,1,133.5,1,1,1,111,Lost
+CUST0547,Ella Thomas,United Kingdom,24,1,133.0,4,1,1,411,Potential Loyalists
+CUST0743,Isla White,Ireland,4,3,132.0,4,2,1,421,Potential Loyalists
+CUST0924,Nora Schmidt,United Kingdom,11,1,130.0,4,1,1,411,Potential Loyalists
+CUST0301,Chloe Garcia,Germany,15,2,129.5,4,1,1,411,Potential Loyalists
+CUST0290,Arthur Thomas,United Kingdom,556,1,129.0,1,1,1,111,Lost
+CUST0906,Felix Garcia,United States,31,3,127.5,3,2,1,321,Potential Loyalists
+CUST0262,Mia Lewis,France,8,2,127.0,4,1,1,411,Potential Loyalists
+CUST0517,Arthur Lewis,United Kingdom,52,1,125.0,3,1,1,311,Potential Loyalists
+CUST0172,Harper Williams,United Kingdom,44,2,124.5,3,1,1,311,Potential Loyalists
+CUST0502,Mason Murphy,Ireland,14,3,123.5,4,2,1,421,Potential Loyalists
+CUST1000,Lucas Lopez,United Kingdom,309,1,123.5,1,1,1,111,Lost
+CUST0772,Harper Smith,United Kingdom,649,1,120.0,1,1,1,111,Lost
+CUST0736,Sophia Smith,United States,20,2,119.0,4,1,1,411,Potential Loyalists
+CUST0913,Evelyn Evans,Netherlands,549,2,118.5,1,2,1,121,Lost
+CUST0657,Chloe Taylor,Ireland,6,2,118.4,4,1,1,411,Potential Loyalists
+CUST0247,Samuel Brown,United States,19,2,117.5,4,1,1,411,Potential Loyalists
+CUST0432,Evelyn Smith,Germany,38,2,117.5,3,1,1,311,Potential Loyalists
+CUST0970,Lily King,United Kingdom,422,1,115.0,1,1,1,111,Lost
+CUST0267,Clara Kelly,United Kingdom,556,1,114.0,1,1,1,111,Lost
+CUST0268,Julian Visser,United Kingdom,7,2,112.0,4,1,1,411,Potential Loyalists
+CUST0132,Lucas Muller,Netherlands,36,1,112.0,3,1,1,311,Potential Loyalists
+CUST0410,Oscar Murphy,Australia,267,1,111.5,1,1,1,111,Lost
+CUST0407,Oscar Wilson,United Kingdom,491,1,109.0,1,1,1,111,Lost
+CUST0890,Amelia Evans,United States,30,1,108.0,3,1,1,311,Potential Loyalists
+CUST0780,Oliver Baker,Ireland,31,1,108.0,3,1,1,311,Potential Loyalists
+CUST0702,Isla Hall,United Kingdom,40,2,107.5,3,1,1,311,Potential Loyalists
+CUST0846,Grace King,Ireland,34,2,107.0,3,1,1,311,Potential Loyalists
+CUST0936,Lily Thomas,United Kingdom,9,1,106.5,4,1,1,411,Potential Loyalists
+CUST0513,Lucas Lewis,United Kingdom,20,2,105.5,4,1,1,411,Potential Loyalists
+CUST0030,Lily Muller,United States,312,1,104.8,1,1,1,111,Lost
+CUST0902,Hannah Garcia,United Kingdom,634,1,104.8,1,1,1,111,Lost
+CUST0431,Arthur Hall,Netherlands,49,1,101.0,3,1,1,311,Potential Loyalists
+CUST0625,Leo Dubois,Australia,441,1,99.5,1,1,1,111,Lost
+CUST0449,Isla Schmidt,United Kingdom,499,1,98.0,1,1,1,111,Lost
+CUST0773,Leo White,United States,473,1,97.0,1,1,1,111,Lost
+CUST0801,Ethan Thomas,Germany,503,1,95.5,1,1,1,111,Lost
+CUST0453,Oliver Dubois,Germany,631,2,95.0,1,1,1,111,Lost
+CUST0988,Noah Baker,United Kingdom,48,1,94.0,3,1,1,311,Potential Loyalists
+CUST0343,Lily Smith,France,36,3,93.0,3,2,1,321,Potential Loyalists
+CUST0521,Grace Muller,Ireland,10,2,91.5,4,1,1,411,Potential Loyalists
+CUST0617,Henry Baker,Germany,575,2,91.5,1,1,1,111,Lost
+CUST0173,Oscar Evans,United Kingdom,282,1,91.0,1,1,1,111,Lost
+CUST0565,Leo Green,United States,44,1,90.0,3,1,1,311,Potential Loyalists
+CUST0196,Ava Johnson,United Kingdom,642,1,90.0,1,1,1,111,Lost
+CUST0754,Liam Smith,United Kingdom,52,1,89.0,3,1,1,311,Potential Loyalists
+CUST0421,Chloe Thompson,United States,426,1,89.0,1,1,1,111,Lost
+CUST0080,Arthur Johnson,France,401,1,84.0,1,1,1,111,Lost
+CUST0341,Harper Davies,United Kingdom,497,1,84.0,1,1,1,111,Lost
+CUST0720,Clara Green,Spain,22,3,83.5,4,2,1,421,Potential Loyalists
+CUST0481,Felix Davies,United Kingdom,38,1,83.5,3,1,1,311,Potential Loyalists
+CUST0161,Nora Wright,United Kingdom,564,2,83.0,1,1,1,111,Lost
+CUST0638,Evelyn Taylor,Germany,32,1,82.5,3,1,1,311,Potential Loyalists
+CUST0782,Evelyn Thomas,Netherlands,465,1,81.5,1,1,1,111,Lost
+CUST0544,George King,Australia,31,1,80.0,3,1,1,311,Potential Loyalists
+CUST0127,Lucas Baker,United Kingdom,34,1,80.0,3,1,1,311,Potential Loyalists
+CUST0194,Ava Green,France,264,1,80.0,1,1,1,111,Lost
+CUST0650,Mia Wilson,United Kingdom,39,1,79.7,3,1,1,311,Potential Loyalists
+CUST0085,Lily Wilson,United Kingdom,588,2,79.0,1,1,1,111,Lost
+CUST0251,Ella Roberts,United States,10,3,77.95,4,2,1,421,Potential Loyalists
+CUST0724,Amelia Jansen,Spain,38,1,76.85,3,1,1,311,Potential Loyalists
+CUST0091,Isla Kelly,United Kingdom,47,1,76.5,3,1,1,311,Potential Loyalists
+CUST0299,Mason Thompson,Germany,416,1,75.5,1,1,1,111,Lost
+CUST0537,Sophia Taylor,United Kingdom,454,1,75.5,1,1,1,111,Lost
+CUST0651,Ethan Murphy,United Kingdom,4,1,75.0,4,1,1,411,Potential Loyalists
+CUST0549,Hugo King,Germany,13,1,75.0,4,1,1,411,Potential Loyalists
+CUST0767,Julian Evans,United Kingdom,21,2,75.0,4,1,1,411,Potential Loyalists
+CUST0814,Oliver Hall,United States,26,1,75.0,3,1,1,311,Potential Loyalists
+CUST0764,Noah Kelly,United Kingdom,553,1,75.0,1,1,1,111,Lost
+CUST0238,Evelyn Schmidt,France,592,1,75.0,1,1,1,111,Lost
+CUST0326,Ava Wright,United States,602,1,75.0,1,1,1,111,Lost
+CUST0762,Mia Green,United Kingdom,34,1,72.0,3,1,1,311,Potential Loyalists
+CUST0332,Felix Lewis,United Kingdom,641,1,71.0,1,1,1,111,Lost
+CUST0379,Noah Thompson,United Kingdom,333,1,70.0,1,1,1,111,Lost
+CUST0335,Noah Walker,United Kingdom,488,1,70.0,1,1,1,111,Lost
+CUST0894,Noah Dubois,United Kingdom,381,1,69.5,1,1,1,111,Lost
+CUST0365,Felix Visser,United States,616,1,69.0,1,1,1,111,Lost
+CUST0303,Sophia Garcia,United Kingdom,658,1,69.0,1,1,1,111,Lost
+CUST0645,Ava Walker,United States,581,1,63.5,1,1,1,111,Lost
+CUST0441,Chloe Bernard,Ireland,416,1,63.0,1,1,1,111,Lost
+CUST0040,Leo Wilson,United States,647,2,62.5,1,1,1,111,Lost
+CUST0783,Sophia Wilson,United Kingdom,46,1,60.0,3,1,1,311,Potential Loyalists
+CUST0922,Oliver Green,France,497,1,60.0,1,1,1,111,Lost
+CUST0325,Clara Roberts,France,322,1,58.5,1,1,1,111,Lost
+CUST0543,Hannah Walker,France,15,1,57.5,4,1,1,411,Potential Loyalists
+CUST0905,Hugo Smith,Spain,41,1,57.0,3,1,1,311,Potential Loyalists
+CUST0232,Arthur Davies,United Kingdom,44,1,57.0,3,1,1,311,Potential Loyalists
+CUST0673,Harper Murphy,Australia,526,1,56.8,1,1,1,111,Lost
+CUST0257,Charlotte Davies,France,422,1,56.75,1,1,1,111,Lost
+CUST0295,Chloe Williams,France,334,1,55.5,1,1,1,111,Lost
+CUST0907,Lucas King,United Kingdom,54,2,55.4,2,2,1,221,At Risk
+CUST0048,Oscar Thomas,United Kingdom,9,2,55.0,4,1,1,411,Potential Loyalists
+CUST0339,Mia Smith,United Kingdom,16,1,54.0,4,1,1,411,Potential Loyalists
+CUST0282,Amelia Taylor,United Kingdom,491,1,54.0,1,1,1,111,Lost
+CUST0079,Evelyn Lewis,United Kingdom,51,1,51.0,3,1,1,311,Potential Loyalists
+CUST0954,Mia Lopez,United Kingdom,26,1,50.0,3,1,1,311,Potential Loyalists
+CUST0245,Ethan Garcia,United States,456,1,49.5,1,1,1,111,Lost
+CUST0620,Leo Murphy,United Kingdom,518,1,49.5,1,1,1,111,Lost
+CUST0342,Liam Brown,Spain,505,1,48.0,1,1,1,111,Lost
+CUST0235,Henry Thompson,Netherlands,384,2,47.0,1,1,1,111,Lost
+CUST0221,Felix Murphy,United Kingdom,456,1,46.5,1,1,1,111,Lost
+CUST0231,Ethan White,United Kingdom,23,1,46.0,4,1,1,411,Potential Loyalists
+CUST0369,Leo Hall,United Kingdom,41,1,46.0,3,1,1,311,Potential Loyalists
+CUST0999,Ava Schmidt,Australia,267,1,46.0,1,1,1,111,Lost
+CUST0383,Ethan Dubois,France,16,1,43.0,4,1,1,411,Potential Loyalists
+CUST0504,Arthur Thompson,United Kingdom,590,2,41.5,1,1,1,111,Lost
+CUST0363,Nora Walker,United Kingdom,12,1,39.0,4,1,1,411,Potential Loyalists
+CUST0149,Leo Brown,United Kingdom,23,1,37.0,4,1,1,411,Potential Loyalists
+CUST0514,George Evans,United Kingdom,323,1,36.0,1,1,1,111,Lost
+CUST0081,Evelyn Lewis,United States,579,1,34.0,1,1,1,111,Lost
+CUST0928,Harper Kelly,Ireland,340,1,33.9,1,1,1,111,Lost
+CUST0857,Clara Lopez,Germany,586,1,31.0,1,1,1,111,Lost
+CUST0227,Arthur Smith,United Kingdom,22,1,28.5,4,1,1,411,Potential Loyalists
+CUST0996,Mia King,United Kingdom,648,1,28.5,1,1,1,111,Lost
+CUST0183,Ethan Hall,United Kingdom,65,1,28.0,2,1,1,211,Lost
+CUST0043,Harper Murphy,Germany,36,1,27.0,3,1,1,311,Potential Loyalists
+CUST0597,Amelia Evans,Germany,306,1,26.0,1,1,1,111,Lost
+CUST0676,Clara Wilson,United Kingdom,22,1,25.0,4,1,1,411,Potential Loyalists
+CUST0283,Julian Walker,United Kingdom,46,1,22.5,3,1,1,311,Potential Loyalists
+CUST0171,Harper Green,United Kingdom,8,1,22.0,4,1,1,411,Potential Loyalists
+CUST0260,Samuel Evans,United States,11,1,22.0,4,1,1,411,Potential Loyalists
+CUST0680,Charlotte Brown,United Kingdom,14,1,20.0,4,1,1,411,Potential Loyalists
+CUST0872,Noah Jansen,United Kingdom,42,1,16.5,3,1,1,311,Potential Loyalists
+CUST0218,Chloe Kelly,United Kingdom,411,1,15.0,1,1,1,111,Lost
+CUST0778,Lily Muller,United Kingdom,278,1,14.0,1,1,1,111,Lost
+CUST0233,Oliver Hall,Spain,10,1,9.0,4,1,1,411,Potential Loyalists
+CUST0816,Julian Dubois,Ireland,106,1,8.0,2,1,1,211,Lost
+CUST0170,Isla Williams,Spain,544,1,4.5,1,1,1,111,Lost

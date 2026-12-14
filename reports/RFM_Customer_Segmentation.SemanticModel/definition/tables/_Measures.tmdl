@@ -1,0 +1,82 @@
+table _Measures
+	lineageTag: 984836b0-6262-56b6-97e5-d4c34667cd1f
+
+	measure 'Total Revenue' = SUM ( Fact_Transactions[TotalAmount] )
+		formatString: \$#,0.00;(\$#,0.00);\$#,0.00
+		lineageTag: a3d06f38-c4e3-526e-804f-661cc9b5ac63
+
+	measure 'Total Orders' = DISTINCTCOUNT ( Fact_Transactions[InvoiceNo] )
+		formatString: #,0
+		lineageTag: 802a1ce8-a189-528b-9e05-e8725d2b31e8
+
+	measure 'Active Customers' = DISTINCTCOUNT ( Fact_Transactions[CustomerID] )
+		formatString: #,0
+		lineageTag: b4e98429-82bc-54f6-96ca-7c723666066d
+
+	measure 'Total Units Sold' = SUM ( Fact_Transactions[Quantity] )
+		formatString: #,0
+		lineageTag: 55a06720-23aa-5747-992a-5628e6d5be87
+
+	measure 'Avg Order Value' = DIVIDE ( [Total Revenue], [Total Orders], 0 )
+		formatString: \$#,0.00;(\$#,0.00);\$#,0.00
+		lineageTag: 0d9dee9c-b4a9-5b8f-bb0c-03d5731bd05f
+
+	measure 'Avg Customer Lifetime Value' = DIVIDE ( [Total Revenue], [Active Customers], 0 )
+		formatString: \$#,0.00;(\$#,0.00);\$#,0.00
+		lineageTag: 9e75b03c-d113-5226-9c0c-001469d3aaf7
+
+	measure 'Repeat Customers' =
+			CALCULATE (
+			    COUNTROWS ( Dim_RFM_Segments ),
+			    Dim_RFM_Segments[frequency] >= 2
+			)
+		formatString: #,0
+		lineageTag: cc645b3d-8161-56ed-a5b3-cd1529158cfd
+
+	measure 'Repeat Customer Rate %' =
+			DIVIDE (
+			    [Repeat Customers],
+			    COUNTROWS ( Dim_RFM_Segments ),
+			    0
+			)
+		formatString: 0.00%
+		lineageTag: e6192bf1-0cbc-5b70-b8b9-e27c64433381
+
+	measure 'Avg Recency Days' = AVERAGE ( Dim_RFM_Segments[recency_days] )
+		formatString: #,0
+		lineageTag: d21e4814-beb5-51ca-91fa-a7e3a2b26fbe
+
+	measure 'Avg Frequency' = AVERAGE ( Dim_RFM_Segments[frequency] )
+		formatString: #,0.00
+		lineageTag: bdc06d7b-e7f7-5731-ba52-574233a047fe
+
+	measure 'Avg Monetary' = AVERAGE ( Dim_RFM_Segments[monetary] )
+		formatString: \$#,0.00;(\$#,0.00);\$#,0.00
+		lineageTag: 1c1faa83-8413-5549-8699-69186445e1b6
+
+	measure 'Revenue Share %' =
+			DIVIDE (
+			    [Total Revenue],
+			    CALCULATE (
+			        [Total Revenue],
+			        ALL ( Dim_RFM_Segments[segment] )
+			    ),
+			    0
+			)
+		formatString: 0.00%
+		lineageTag: 18218616-a211-5de1-a0ab-31e8792ee6b1
+
+	column _Placeholder
+		dataType: string
+		isHidden
+		lineageTag: 07edac18-2197-5d02-97aa-7551b3f1fb6a
+		summarizeBy: none
+		sourceColumn: _Placeholder
+
+	partition _Measures = m
+		mode: import
+		source =
+			let
+				Source = #table(type table [_Placeholder = nullable text], {})
+			in
+				Source

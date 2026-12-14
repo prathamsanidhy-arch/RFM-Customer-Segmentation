@@ -1,0 +1,38 @@
+{
+  "name": "CorporateNavyTeal",
+  "dataColors": [
+    "#0F2942",
+    "#0D9488",
+    "#1D4ED8",
+    "#D97706",
+    "#64748B",
+    "#0F766E",
+    "#334155",
+    "#0284C7"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#0F172A",
+  "tableAccent": "#0D9488",
+  "textClasses": {
+    "callout": {
+      "fontSize": 24,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#0F2942"
+    },
+    "title": {
+      "fontSize": 11,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#0F2942"
+    },
+    "header": {
+      "fontSize": 10,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#0F2942"
+    },
+    "label": {
+      "fontSize": 9,
+      "fontFace": "Segoe UI",
+      "color": "#334155"
+    }
+  }
+}

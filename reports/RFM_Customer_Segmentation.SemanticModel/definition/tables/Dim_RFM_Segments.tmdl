@@ -1,0 +1,85 @@
+table Dim_RFM_Segments
+	lineageTag: 68eaba16-4abc-596c-90da-170a900eb349
+
+	column customer_id
+		dataType: string
+		isKey
+		lineageTag: 3f774244-b889-552e-8131-c8852cbcafeb
+		summarizeBy: none
+		sourceColumn: customer_id
+
+	column customer_name
+		dataType: string
+		lineageTag: 218f4b1b-2fcc-5459-a8ed-886efdfd9211
+		summarizeBy: none
+		sourceColumn: customer_name
+
+	column country
+		dataType: string
+		lineageTag: 14f6f23c-2f30-5fdc-a9da-7e2ee4723b4d
+		summarizeBy: none
+		sourceColumn: country
+
+	column recency_days
+		dataType: int64
+		formatString: #,0
+		lineageTag: 4d41c12c-8b60-5b44-b1ec-7f6eb5fe0e44
+		summarizeBy: average
+		sourceColumn: recency_days
+
+	column frequency
+		dataType: int64
+		formatString: #,0
+		lineageTag: 004ce87b-acd2-58aa-a314-d4246e902b77
+		summarizeBy: average
+		sourceColumn: frequency
+
+	column monetary
+		dataType: double
+		formatString: \$#,0.00;(\$#,0.00);\$#,0.00
+		lineageTag: 4242b014-3518-513d-9491-598026a0bfeb
+		summarizeBy: sum
+		sourceColumn: monetary
+
+	column r_score
+		dataType: int64
+		formatString: 0
+		lineageTag: a6c6f32f-e9e4-5f55-969f-fa9b726ed551
+		summarizeBy: none
+		sourceColumn: r_score
+
+	column f_score
+		dataType: int64
+		formatString: 0
+		lineageTag: 0f0ea799-4645-55f2-b831-d741a90a6edc
+		summarizeBy: none
+		sourceColumn: f_score
+
+	column m_score
+		dataType: int64
+		formatString: 0
+		lineageTag: 68e632d1-40ae-559a-b31a-464c4fbd3952
+		summarizeBy: none
+		sourceColumn: m_score
+
+	column rfm_code
+		dataType: string
+		lineageTag: bde99e87-49df-5128-9f9c-460f9885732a
+		summarizeBy: none
+		sourceColumn: rfm_code
+
+	column segment
+		dataType: string
+		lineageTag: 67a66c03-5fc8-55f1-a928-e42b224a1da5
+		summarizeBy: none
+		sourceColumn: segment
+
+	partition Dim_RFM_Segments = m
+		mode: import
+		source =
+			let
+				Source = Csv.Document(File.Contents("E:\RFM-Customer-Segmentation\reports\sql_outputs\01_customer_rfm_segments.csv"), [Delimiter=",", Columns=11, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				#"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				#"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers", {{"customer_id", type text}, {"customer_name", type text}, {"country", type text}, {"recency_days", Int64.Type}, {"frequency", Int64.Type}, {"monetary", type number}, {"r_score", Int64.Type}, {"f_score", Int64.Type}, {"m_score", Int64.Type}, {"rfm_code", type text}, {"segment", type text}}, "en-US")
+			in
+				#"Changed Type"

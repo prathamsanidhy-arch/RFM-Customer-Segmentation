@@ -1,0 +1,9 @@
+country,customer_count,order_count,total_units,total_revenue,avg_order_value
+United Kingdom,573,3275,61818,1128502.8,344.58
+United States,119,670,12121,227761.05,339.94
+Germany,80,425,7258,132340.75,311.39
+France,73,413,7190,128516.65,311.18
+Ireland,53,299,5905,108230.8,361.98
+Australia,29,159,3125,55182.3,347.06
+Netherlands,42,211,3038,55160.6,261.42
+Spain,27,136,1986,37599.6,276.47

@@ -1,0 +1,19 @@
+# Python / Jupyter / Test caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Power BI local user settings (PBIP)
+*.SemanticModel/.pbi/localSettings.json
+*.Report/.pbi/localSettings.json
+
+# OS / Editor files
+.DS_Store
+Thumbs.db

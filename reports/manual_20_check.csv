@@ -1,0 +1,21 @@
+customer_id,customer_name,country,recency_days_py,recency_days_sql,frequency_py,frequency_sql,monetary_py,monetary_sql,rfm_code_py,rfm_code_sql,segment_py,segment_sql,exact_match
+CUST0479,Ethan Johnson,United States,21,21,16,16,9512.5,9512.5,444,444,Champions,Champions,True
+CUST0634,Charlotte Garcia,United Kingdom,12,12,15,15,9498.5,9498.5,444,444,Champions,Champions,True
+CUST0466,Sophia Smith,United States,17,17,15,15,9026.7,9026.7,444,444,Champions,Champions,True
+CUST0038,Lucas Wright,United Kingdom,2,2,15,15,8913.5,8913.5,444,444,Champions,Champions,True
+CUST0098,Sophia Walker,United Kingdom,31,31,15,15,10306.8,10306.8,344,344,Loyal Customers,Loyal Customers,True
+CUST0008,Grace Green,France,29,29,14,14,9755.8,9755.8,344,344,Loyal Customers,Loyal Customers,True
+CUST0741,Samuel King,United Kingdom,26,26,15,15,9141.0,9141.0,344,344,Loyal Customers,Loyal Customers,True
+CUST0674,Henry Roberts,Germany,31,31,15,15,8584.0,8584.0,344,344,Loyal Customers,Loyal Customers,True
+CUST0463,Charlotte Murphy,Spain,35,35,5,5,1897.5,1897.5,323,323,Potential Loyalists,Potential Loyalists,True
+CUST0522,Charlotte White,United Kingdom,46,46,5,5,1746.0,1746.0,323,323,Potential Loyalists,Potential Loyalists,True
+CUST0246,Leo Williams,Ireland,45,45,5,5,1677.5,1677.5,323,323,Potential Loyalists,Potential Loyalists,True
+CUST0109,Julian Garcia,United Kingdom,49,49,5,5,1531.5,1531.5,323,323,Potential Loyalists,Potential Loyalists,True
+CUST0438,George Bernard,United Kingdom,65,65,9,9,3536.5,3536.5,244,244,At Risk,At Risk,True
+CUST0498,Oliver Williams,United States,56,56,9,9,3530.5,3530.5,244,244,At Risk,At Risk,True
+CUST0874,Clara Johnson,United Kingdom,60,60,9,9,3280.0,3280.0,244,244,At Risk,At Risk,True
+CUST0084,Ethan Johnson,United Kingdom,63,63,9,9,3196.0,3196.0,244,244,At Risk,At Risk,True
+CUST0067,Oscar Bernard,United Kingdom,202,202,8,8,2637.0,2637.0,134,134,Lost,Lost,True
+CUST0312,Henry Wright,United Kingdom,195,195,8,8,2471.0,2471.0,134,134,Lost,Lost,True
+CUST0540,Hugo Bernard,France,233,233,8,8,2382.2,2382.2,144,144,Lost,Lost,True
+CUST0248,Liam Walker,United Kingdom,206,206,8,8,2216.0,2216.0,134,134,Lost,Lost,True

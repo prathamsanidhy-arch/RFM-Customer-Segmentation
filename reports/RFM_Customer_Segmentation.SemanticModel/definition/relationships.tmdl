@@ -1,0 +1,18 @@
+relationship ba4ae54c-9d88-58de-9c5d-58e8bb7083d5
+	fromColumn: Fact_Transactions.CustomerID
+	toColumn: Dim_Customers.CustomerID
+
+relationship 459afd33-25fb-5f26-87f2-d4cb6757087e
+	fromColumn: Fact_Transactions.StockCode
+	toColumn: Dim_Products.StockCode
+
+relationship 7e51da40-13d3-58f2-a436-06999ec4b006
+	fromColumn: Fact_Transactions.OrderDate
+	toColumn: Dim_Date.Date
+
+relationship 7d3be840-122b-5d88-a290-aa59e92f7961
+	fromCardinality: one
+	toCardinality: one
+	crossFilteringBehavior: bothDirections
+	fromColumn: Dim_RFM_Segments.customer_id
+	toColumn: Dim_Customers.CustomerID

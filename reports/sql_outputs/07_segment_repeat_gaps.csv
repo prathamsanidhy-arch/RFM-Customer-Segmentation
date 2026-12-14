@@ -1,0 +1,6 @@
+segment,total_customers,repeat_customers,avg_repeat_gap_days,total_orders,total_revenue
+Champions,153,153,48.93,1729,869092.25
+At Risk,244,244,66.6,1551,400973.8
+Loyal Customers,119,119,55.19,1066,396198.2
+Lost,254,177,58.23,735,136504.6
+Potential Loyalists,226,155,48.59,507,70525.7

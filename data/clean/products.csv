@@ -1,0 +1,121 @@
+StockCode,Description,Category,UnitPrice
+STK1001,Vintage Ceramic Vase,Home Decor,18.5
+STK1002,Linen Cushion Cover,Home Decor,12.0
+STK1003,Wooden Photo Frame,Home Decor,9.95
+STK1004,Scented Soy Candle,Home Decor,14.5
+STK1005,Woven Wall Basket,Home Decor,24.0
+STK1006,Brass Table Clock,Home Decor,32.5
+STK1007,Glass Terrarium Bowl,Home Decor,21.0
+STK1008,Faux Eucalyptus Wreath,Home Decor,27.5
+STK1009,Decorative Lantern,Home Decor,29.0
+STK1010,Marble Coaster Set,Home Decor,16.0
+STK1011,Velvet Throw Pillow,Home Decor,19.5
+STK1012,Wall Mounted Mirror,Home Decor,45.0
+STK1013,Cast Iron Doorstop,Home Decor,15.0
+STK1014,Ceramic Planter Pot,Home Decor,17.5
+STK1015,Cotton Table Runner,Home Decor,22.0
+STK1016,Hanging Macrame Holder,Home Decor,13.5
+STK1017,Antique Jewelry Box,Home Decor,28.0
+STK1018,Minimalist Bookends,Home Decor,25.0
+STK1019,Reed Diffuser Set,Home Decor,18.0
+STK1020,Engraved Wooden Tray,Home Decor,31.0
+STK1021,Stainless Steel Kettle,Kitchenware,38.0
+STK1022,Porcelain Mug Set,Kitchenware,22.5
+STK1023,Bamboo Cutting Board,Kitchenware,16.5
+STK1024,Glass Storage Jars,Kitchenware,19.0
+STK1025,Silicone Baking Mat,Kitchenware,11.5
+STK1026,French Press Coffee Maker,Kitchenware,34.0
+STK1027,Cast Iron Skillet,Kitchenware,48.0
+STK1028,Enamel Mixing Bowl,Kitchenware,15.5
+STK1029,Ceramic Butter Dish,Kitchenware,12.5
+STK1030,Reusable Produce Bags,Kitchenware,9.0
+STK1031,Olive Wood Salad Servers,Kitchenware,14.0
+STK1032,Insulated Travel Tumbler,Kitchenware,21.5
+STK1033,Spice Rack Organizer,Kitchenware,26.0
+STK1034,Stoneware Dinner Plate,Kitchenware,13.0
+STK1035,Measuring Spoon Set,Kitchenware,8.5
+STK1036,Tea Infuser Bottle,Kitchenware,17.0
+STK1037,Cotton Apron Navy,Kitchenware,20.0
+STK1038,Electric Milk Frother,Kitchenware,23.0
+STK1039,Pastry Brush & Spatula,Kitchenware,10.5
+STK1040,Carafe Water Pitcher,Kitchenware,24.5
+STK1041,Hardcover Dotted Notebook,Stationery,11.0
+STK1042,Fountain Pen Classic,Stationery,19.5
+STK1043,Washi Tape Assortment,Stationery,7.5
+STK1044,Weekly Desk Planner,Stationery,13.0
+STK1045,Calligraphy Brush Set,Stationery,16.0
+STK1046,Kraft Gift Tags Pack,Stationery,5.5
+STK1047,Brass Paperclip Tin,Stationery,6.5
+STK1048,Watercolor Sketchpad,Stationery,14.5
+STK1049,Leather Pencil Case,Stationery,18.0
+STK1050,Sticky Notes Pastel Set,Stationery,6.0
+STK1051,Floral Greeting Cards,Stationery,9.5
+STK1052,Desk Calendar Stand,Stationery,12.0
+STK1053,Gel Ink Pen Set,Stationery,10.0
+STK1054,Wax Seal Stamp Kit,Stationery,22.0
+STK1055,Origami Paper Pack,Stationery,8.0
+STK1056,Bookmark Tassel Trio,Stationery,5.0
+STK1057,Magnetic Whiteboard,Stationery,27.0
+STK1058,Document Organizer Folder,Stationery,15.0
+STK1059,Embossed Journal A5,Stationery,17.5
+STK1060,Highlighter Pastel Pack,Stationery,7.0
+STK1061,Birthday Bunting Banner,Gifts & Party,8.5
+STK1062,Rose Gold Balloons Pack,Gifts & Party,7.0
+STK1063,Luxury Gift Wrap Roll,Gifts & Party,6.5
+STK1064,Party Paper Straws,Gifts & Party,4.5
+STK1065,Confetti Popper Set,Gifts & Party,9.0
+STK1066,Artisan Chocolate Box,Gifts & Party,24.0
+STK1067,Spa Bath Bomb Set,Gifts & Party,21.0
+STK1068,Velvet Drawstring Pouches,Gifts & Party,10.0
+STK1069,Champagne Flute Pair,Gifts & Party,26.5
+STK1070,Photo Booth Props Kit,Gifts & Party,11.5
+STK1071,Mini Polaroid Album,Gifts & Party,14.0
+STK1072,Holiday Ornament Set,Gifts & Party,18.5
+STK1073,Satin Ribbon Spools,Gifts & Party,6.0
+STK1074,Cake Topper Acrylic,Gifts & Party,8.0
+STK1075,Tea Sampler Gift Tin,Gifts & Party,23.5
+STK1076,Sparkler Candle Pack,Gifts & Party,5.5
+STK1077,Personalized Tote Bag,Gifts & Party,15.5
+STK1078,Wooden Jigsaw Puzzle,Gifts & Party,29.5
+STK1079,Aromatherapy Gift Box,Gifts & Party,35.0
+STK1080,Confetti Tablecloth,Gifts & Party,12.0
+STK1081,Copper Fairy String Lights,Lighting,12.5
+STK1082,Nordic Desk Lamp,Lighting,42.0
+STK1083,Salt Crystal Night Light,Lighting,19.0
+STK1084,LED Pillar Candle Trio,Lighting,24.0
+STK1085,Paper Star Lantern,Lighting,11.0
+STK1086,Industrial Wall Sconce,Lighting,52.0
+STK1087,Solar Garden Stakes,Lighting,28.5
+STK1088,Neon Desk Sign Cloud,Lighting,25.0
+STK1089,Amber Edison Bulb,Lighting,9.5
+STK1090,Rattan Pendant Shade,Lighting,46.0
+STK1091,Bedside Touch Lamp,Lighting,33.0
+STK1092,Festoon Outdoor Lights,Lighting,39.0
+STK1093,Glass Tea Light Holder,Lighting,7.5
+STK1094,Rechargeable Book Light,Lighting,15.0
+STK1095,Himalayan Candle Holder,Lighting,14.0
+STK1096,Warm Globe Garland,Lighting,18.0
+STK1097,Brass Candlestick Pair,Lighting,27.0
+STK1098,Motion Sensor Closet Light,Lighting,16.5
+STK1099,Ceramic Table Lamp,Lighting,49.0
+STK1100,Twinkle Curtain Lights,Lighting,21.0
+STK1101,Canvas Market Tote,Accessories,14.0
+STK1102,Wool Scarf Herringbone,Accessories,26.0
+STK1103,Leather Cardholder,Accessories,22.0
+STK1104,Enamel Pin Botanical,Accessories,6.5
+STK1105,Compact Travel Umbrella,Accessories,18.5
+STK1106,Brass Keychain Ring,Accessories,9.0
+STK1107,Cotton Cosmetic Pouch,Accessories,12.5
+STK1108,Polarized Sunglasses,Accessories,29.0
+STK1109,Silk Hair Scrunchie Set,Accessories,11.0
+STK1110,Knitted Beanie Hat,Accessories,16.0
+STK1111,Luggage Tag Leather,Accessories,10.5
+STK1112,Stainless Water Bottle,Accessories,23.0
+STK1113,Microfiber Glasses Cloth,Accessories,4.5
+STK1114,Foldable Shopping Bag,Accessories,8.5
+STK1115,Beaded Bracelet Set,Accessories,13.5
+STK1116,Passport Cover Faux Leather,Accessories,15.0
+STK1117,Phone Wrist Strap,Accessories,9.5
+STK1118,Bamboo Hairbrush,Accessories,14.5
+STK1119,Travel Jewelry Case,Accessories,24.5
+STK1120,Patterned Crew Socks,Accessories,7.5

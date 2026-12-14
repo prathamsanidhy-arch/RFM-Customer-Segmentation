@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "RFM_Customer_Segmentation"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "d589ce6d-4968-55fd-826d-e5eddcac1640"
+  }
+}

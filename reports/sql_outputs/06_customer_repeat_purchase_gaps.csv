@@ -1,0 +1,849 @@
+customer_id,customer_name,country,total_orders,repeat_intervals,avg_gap_days,min_gap_days,max_gap_days,total_spend
+CUST0805,Ella Lopez,United Kingdom,16,15,19.2,0,114,8014.4
+CUST0927,Oscar Muller,United Kingdom,16,15,22.07,1,53,6464.5
+CUST0286,George Schmidt,United Kingdom,16,15,22.6,1,71,7791.0
+CUST0614,Liam Visser,Australia,16,15,23.6,3,73,7556.0
+CUST0479,Ethan Johnson,United States,16,15,25.87,0,68,9512.5
+CUST0309,Hugo Bernard,United Kingdom,16,15,27.2,1,79,8556.0
+CUST0848,Chloe Thomas,United States,16,15,27.4,0,88,7256.2
+CUST0167,Isla Taylor,France,16,15,32.87,0,105,7483.0
+CUST0852,Liam Thomas,United Kingdom,16,15,35.8,4,122,7789.9
+CUST0348,Ella Brown,United Kingdom,16,15,38.27,7,105,7002.95
+CUST0111,Leo Dubois,United Kingdom,16,15,38.93,5,140,7445.0
+CUST0265,Charlotte Murphy,Netherlands,16,15,39.53,5,101,7223.0
+CUST0222,Isla Thomas,United Kingdom,16,15,42.53,1,195,8890.5
+CUST0637,Lily Lewis,United States,16,15,45.33,2,184,8433.45
+CUST0195,Lucas Thompson,United Kingdom,16,15,47.0,1,145,8029.1
+CUST0932,Harper Brown,United Kingdom,16,15,47.2,2,137,6988.5
+CUST0466,Sophia Smith,United States,15,14,23.79,0,129,9026.7
+CUST0861,Julian Davies,Germany,15,14,24.36,0,97,8785.5
+CUST0741,Samuel King,United Kingdom,15,14,26.79,0,69,9141.0
+CUST0038,Lucas Wright,United Kingdom,15,14,28.14,1,82,8913.5
+CUST0378,Felix Taylor,United Kingdom,15,14,28.93,1,71,8164.0
+CUST0578,Arthur Green,United States,15,14,29.57,3,75,7531.8
+CUST0634,Charlotte Garcia,United Kingdom,15,14,29.93,3,92,9498.5
+CUST0914,Amelia Clark,Australia,15,14,30.93,5,104,6312.0
+CUST0797,George Muller,United Kingdom,15,14,31.07,3,63,6834.0
+CUST0122,Ethan Brown,United States,15,14,32.14,1,81,7881.0
+CUST0023,Ethan Smith,Australia,15,14,32.86,2,134,6848.35
+CUST0287,Mia Bernard,United Kingdom,15,14,33.07,1,86,8290.75
+CUST0646,Noah Bernard,Ireland,15,14,34.43,0,127,8528.0
+CUST0490,Ava Taylor,United Kingdom,15,14,34.86,1,116,6987.0
+CUST0098,Sophia Walker,United Kingdom,15,14,36.43,11,131,10306.8
+CUST0213,Arthur Schmidt,United Kingdom,15,14,38.86,0,110,7857.0
+CUST0674,Henry Roberts,Germany,15,14,40.93,1,132,8584.0
+CUST0558,Isla Kelly,United Kingdom,15,14,46.79,2,174,8378.0
+CUST0559,Oliver King,United States,14,13,22.46,3,66,8777.0
+CUST0698,Oliver Evans,United States,14,13,23.92,0,67,7839.6
+CUST0701,Hugo Jansen,United Kingdom,14,13,28.85,0,112,7521.5
+CUST0529,George Hall,Germany,14,13,31.69,3,103,6641.5
+CUST0636,Mason Schmidt,United Kingdom,14,13,38.85,5,134,8499.5
+CUST0141,Lucas Williams,United Kingdom,14,13,40.69,0,120,5117.5
+CUST0146,George Taylor,United Kingdom,14,13,41.31,8,187,7528.5
+CUST0542,Lily Davies,United Kingdom,14,13,41.31,1,195,8757.5
+CUST0008,Grace Green,France,14,13,41.46,1,119,9755.8
+CUST0943,Julian Thompson,United Kingdom,14,13,42.69,3,102,6677.0
+CUST0060,Liam Kelly,United Kingdom,14,13,43.46,5,265,5479.0
+CUST0799,Chloe Murphy,Germany,14,13,44.15,8,117,6087.0
+CUST0856,Hugo Lewis,United Kingdom,14,13,45.85,8,120,7956.5
+CUST0447,Charlotte Thomas,Australia,14,13,49.08,9,132,6529.0
+CUST0975,Isla Murphy,United Kingdom,14,13,50.31,4,103,7401.8
+CUST0411,Hugo Green,United States,13,12,24.67,1,85,7522.5
+CUST0426,Grace Green,France,13,12,24.83,1,78,6793.0
+CUST0130,Leo Kelly,United States,13,12,25.17,0,71,8448.1
+CUST0656,Clara Davies,United Kingdom,13,12,26.5,2,72,6308.0
+CUST0488,Nora Bernard,United Kingdom,13,12,26.58,0,70,5813.0
+CUST0404,Oscar Clark,United Kingdom,13,12,27.17,4,46,6906.5
+CUST0808,Hugo Taylor,United Kingdom,13,12,27.42,3,101,6469.0
+CUST0623,Hannah Clark,Australia,13,12,28.75,2,129,4913.0
+CUST0034,Grace Jansen,United Kingdom,13,12,31.25,4,74,5896.35
+CUST0349,Oliver Schmidt,United States,13,12,31.25,3,92,6371.0
+CUST0188,Noah Taylor,United Kingdom,13,12,31.75,1,78,7715.2
+CUST0311,Ella Kelly,United Kingdom,13,12,32.25,2,124,7731.5
+CUST0788,George Jansen,United Kingdom,13,12,36.67,8,74,8346.0
+CUST0952,Sophia Muller,United Kingdom,13,12,36.83,7,98,6829.5
+CUST0868,Hannah Baker,France,13,12,38.67,4,68,5785.35
+CUST0984,Chloe Baker,United Kingdom,13,12,40.75,2,104,6366.5
+CUST0961,Hannah Visser,United Kingdom,13,12,41.5,1,101,6554.0
+CUST0054,Sophia Johnson,United States,13,12,42.25,7,173,5505.7
+CUST0419,Lily Clark,United Kingdom,13,12,43.08,12,147,6462.85
+CUST0941,Nora Wright,United Kingdom,13,12,44.0,1,78,7744.7
+CUST0471,Henry Johnson,United Kingdom,13,12,45.5,6,124,5783.0
+CUST0561,Julian White,United Kingdom,13,12,48.42,4,103,6449.05
+CUST0713,Clara Clark,France,13,12,50.92,0,104,5113.0
+CUST0395,Samuel Schmidt,United Kingdom,13,12,51.08,7,125,7173.5
+CUST0456,Charlotte Baker,United Kingdom,13,12,51.75,0,143,6587.35
+CUST0832,Oscar Wilson,United Kingdom,13,12,52.42,8,103,6841.0
+CUST0050,Noah Dubois,United Kingdom,13,12,54.08,8,179,6440.0
+CUST0494,Julian Dubois,United Kingdom,13,12,54.25,3,145,7018.0
+CUST0706,Nora Brown,United Kingdom,13,12,56.42,1,190,6342.5
+CUST0965,Mason Kelly,Spain,13,12,57.0,1,247,7229.5
+CUST0499,George Johnson,United Kingdom,12,11,27.55,1,66,6232.5
+CUST0405,Samuel Baker,Australia,12,11,28.0,1,85,6974.5
+CUST0152,Sophia Green,Ireland,12,11,30.09,5,88,7144.0
+CUST0705,George Jansen,United Kingdom,12,11,30.36,2,63,6232.5
+CUST0134,Samuel Thomas,United Kingdom,12,11,36.82,2,129,6393.0
+CUST0515,Ethan Garcia,United Kingdom,12,11,37.0,2,107,7677.8
+CUST0562,Lily Kelly,United Kingdom,12,11,38.36,1,229,5902.5
+CUST0478,George Baker,United States,12,11,41.82,0,118,5581.2
+CUST0825,Hugo Walker,France,12,11,42.55,3,126,5401.8
+CUST0001,Julian Johnson,Germany,12,11,48.45,1,145,4979.5
+CUST0427,Henry Dubois,United Kingdom,12,11,50.73,4,137,7020.5
+CUST0817,Harper Evans,Ireland,12,11,51.82,17,131,6305.0
+CUST0859,Evelyn Thomas,United Kingdom,12,11,55.82,8,197,6097.85
+CUST0403,Sophia Wilson,France,12,11,56.82,3,177,3488.5
+CUST0442,Liam Bernard,United Kingdom,12,11,58.27,1,130,5959.0
+CUST0640,Henry Davies,Ireland,12,11,58.55,1,136,6349.5
+CUST0468,Arthur Dubois,Spain,12,11,59.55,10,149,5551.0
+CUST0370,Hannah Garcia,Ireland,12,11,61.73,0,221,5020.0
+CUST0718,Nora Smith,United Kingdom,12,11,62.45,3,314,6864.0
+CUST0610,Lucas Dubois,United Kingdom,11,10,35.8,2,89,4144.5
+CUST0175,Harper Muller,United Kingdom,11,10,36.0,1,89,7549.7
+CUST0769,Mia Dubois,United Kingdom,11,10,48.1,0,160,7300.5
+CUST0255,Evelyn Lopez,United Kingdom,11,10,50.5,5,152,5138.0
+CUST0581,Samuel Hall,United Kingdom,11,10,52.4,9,156,4404.5
+CUST0477,Clara Wilson,United Kingdom,11,10,52.8,0,152,5027.15
+CUST0896,Amelia Visser,Ireland,11,10,54.3,9,129,6028.5
+CUST0809,Samuel Walker,United Kingdom,11,10,54.5,4,162,5558.85
+CUST0895,Clara Clark,Germany,11,10,54.7,3,138,5107.5
+CUST0186,Grace Kelly,United States,11,10,56.2,3,202,6260.0
+CUST0989,Oliver Smith,United Kingdom,11,10,58.2,1,138,5460.5
+CUST0142,Lucas Hall,United Kingdom,11,10,59.4,12,182,7187.0
+CUST0010,Mia Muller,United Kingdom,11,10,64.2,1,327,5908.0
+CUST0258,Oscar Green,United Kingdom,11,10,67.1,16,171,6358.5
+CUST0205,Mia White,United Kingdom,10,9,31.44,2,102,3576.0
+CUST0480,Ethan Johnson,United Kingdom,10,9,35.89,8,98,5486.0
+CUST0509,Oliver Brown,United Kingdom,10,9,38.11,6,149,5672.15
+CUST0775,Evelyn Lewis,United Kingdom,10,9,38.33,11,109,4544.5
+CUST0406,Charlotte Davies,Ireland,10,9,38.67,3,146,4423.5
+CUST0164,Sophia Walker,United Kingdom,10,9,44.44,1,129,3590.5
+CUST0337,Sophia King,United Kingdom,10,9,45.56,2,100,5085.25
+CUST0112,Leo Garcia,United Kingdom,10,9,45.67,4,179,5566.95
+CUST0956,Sophia Bernard,Ireland,10,9,50.11,3,149,7061.3
+CUST0689,Lucas Kelly,Germany,10,9,50.67,3,198,6630.0
+CUST0389,Grace Roberts,United Kingdom,10,9,51.22,6,94,5532.5
+CUST0039,Sophia Clark,United Kingdom,10,9,51.33,2,163,5305.0
+CUST0334,Isla Roberts,Ireland,10,9,51.33,0,93,5524.5
+CUST0699,Julian Murphy,United States,10,9,51.56,4,172,5980.0
+CUST0629,Evelyn Thompson,United Kingdom,10,9,52.78,1,125,5497.5
+CUST0881,Nora Baker,United Kingdom,10,9,54.44,1,128,5379.5
+CUST0214,Henry Roberts,France,10,9,55.67,5,123,3127.5
+CUST0909,Lucas Green,United Kingdom,10,9,57.56,0,148,5086.5
+CUST0923,Chloe Evans,United States,10,9,59.67,3,193,3996.5
+CUST0889,Isla Smith,United Kingdom,10,9,61.56,12,117,5219.0
+CUST0256,Chloe White,Germany,10,9,63.0,1,134,5235.0
+CUST0261,Hannah Taylor,United Kingdom,10,9,64.44,11,198,5637.5
+CUST0200,Harper Garcia,United Kingdom,10,9,66.0,27,119,6244.0
+CUST0577,Grace Muller,Netherlands,10,9,66.22,2,278,3991.5
+CUST0013,Liam Thomas,United States,10,9,66.78,4,237,4651.5
+CUST0075,Isla Brown,United Kingdom,10,9,67.0,2,271,6148.5
+CUST0359,Lucas Johnson,United Kingdom,10,9,78.89,4,231,4106.35
+CUST0659,Harper Wilson,United States,9,8,21.38,3,68,2754.0
+CUST0358,Grace Visser,France,9,8,22.13,1,89,1690.0
+CUST0201,Oliver Walker,Germany,9,8,22.38,10,46,2893.0
+CUST0891,Samuel Bernard,United Kingdom,9,8,22.75,6,60,2845.5
+CUST0995,Chloe Clark,Netherlands,9,8,23.13,1,56,2644.0
+CUST0269,Ella Roberts,United Kingdom,9,8,23.38,3,76,1935.5
+CUST0317,Samuel Thompson,United Kingdom,9,8,27.63,1,72,1937.5
+CUST0967,Noah Garcia,Spain,9,8,29.13,1,73,3065.0
+CUST0021,Mason King,Germany,9,8,29.75,3,72,1466.5
+CUST0697,Harper Baker,Germany,9,8,30.13,3,88,2309.0
+CUST0179,Mia White,Ireland,9,8,34.25,1,94,1695.5
+CUST0926,Hugo White,United Kingdom,9,8,35.0,0,122,1755.5
+CUST0438,George Bernard,United Kingdom,9,8,35.88,4,96,3536.5
+CUST0753,Amelia King,United Kingdom,9,8,36.0,0,111,2683.0
+CUST0071,Noah White,United Kingdom,9,8,37.88,3,132,2433.1
+CUST0093,Harper Schmidt,United Kingdom,9,8,38.25,16,64,6183.5
+CUST0027,Mason Jansen,United Kingdom,9,8,39.25,2,90,1853.5
+CUST0866,Ava Walker,Netherlands,9,8,39.63,4,141,3209.0
+CUST0375,Oliver Lopez,United Kingdom,9,8,40.0,3,156,2550.85
+CUST0787,Arthur Wilson,France,9,8,40.0,3,123,1726.5
+CUST0084,Ethan Johnson,United Kingdom,9,8,40.75,3,139,3196.0
+CUST0498,Oliver Williams,United States,9,8,41.5,5,87,3530.5
+CUST0047,Mason Evans,United Kingdom,9,8,41.63,5,88,2916.5
+CUST0107,Lucas Bernard,United Kingdom,9,8,42.13,4,114,3201.5
+CUST0751,Oliver Visser,United Kingdom,9,8,42.25,4,155,2081.0
+CUST0589,Isla Jansen,United Kingdom,9,8,42.88,9,93,3857.5
+CUST0612,Mason Dubois,United States,9,8,44.38,4,181,3653.5
+CUST0983,Oscar King,Germany,9,8,47.13,6,169,2240.0
+CUST0192,Samuel White,United Kingdom,9,8,47.63,1,109,4724.5
+CUST0394,Sophia Muller,United States,9,8,49.63,5,161,2356.65
+CUST0770,Julian Lopez,United States,9,8,50.13,3,103,4329.3
+CUST0118,Clara Clark,Germany,9,8,51.25,10,95,4670.5
+CUST0792,Ava Jansen,United Kingdom,9,8,51.75,16,109,2743.5
+CUST0090,Ava Davies,United Kingdom,9,8,52.25,4,132,2665.05
+CUST0627,Nora Baker,France,9,8,56.13,3,137,1716.0
+CUST0185,Oliver Clark,Germany,9,8,56.88,7,127,1963.0
+CUST0678,Lily Davies,United Kingdom,9,8,56.88,0,234,1799.5
+CUST0119,George Lewis,United Kingdom,9,8,59.0,20,180,4959.85
+CUST0446,Sophia Lewis,Germany,9,8,61.0,21,123,2797.5
+CUST0204,Noah Brown,United Kingdom,9,8,61.5,14,162,3090.5
+CUST0737,Oliver Brown,United Kingdom,9,8,63.38,2,233,2511.5
+CUST0573,Mia Murphy,United Kingdom,9,8,64.75,15,130,2024.5
+CUST0300,Liam Hall,United States,9,8,66.13,17,211,4125.0
+CUST0643,Liam Wright,United Kingdom,9,8,67.5,29,122,1781.0
+CUST0863,Noah White,France,9,8,67.5,1,252,3778.0
+CUST0156,Chloe Wilson,United States,9,8,68.0,19,158,1986.5
+CUST0648,Mason Thomas,United Kingdom,9,8,68.5,3,169,2970.0
+CUST0715,Felix Green,France,9,8,70.5,1,217,5669.5
+CUST0052,Mia Muller,United Kingdom,9,8,72.25,17,132,2971.0
+CUST0182,Evelyn Brown,Ireland,9,8,74.25,1,137,4728.5
+CUST0874,Clara Johnson,United Kingdom,9,8,75.13,3,160,3280.0
+CUST0423,Harper Evans,United Kingdom,9,8,76.0,23,199,1973.0
+CUST0015,Leo Johnson,United Kingdom,9,8,81.75,8,246,3513.0
+CUST0760,Ella White,United Kingdom,8,7,21.14,3,55,2146.0
+CUST0333,Julian White,United States,8,7,24.0,4,74,1390.0
+CUST0935,Clara Wright,Germany,8,7,26.0,2,67,2022.55
+CUST0876,Oliver Garcia,Ireland,8,7,26.14,0,57,4679.0
+CUST0626,Clara Muller,United Kingdom,8,7,28.43,6,78,1725.6
+CUST0841,Ava Green,United Kingdom,8,7,29.57,0,92,1688.5
+CUST0860,Mason King,United Kingdom,8,7,29.57,12,41,2941.0
+CUST0209,Ella Green,United Kingdom,8,7,30.86,5,93,1260.0
+CUST0664,Sophia King,United Kingdom,8,7,31.71,7,52,1898.0
+CUST0991,Mia Lopez,United States,8,7,32.29,10,71,2031.0
+CUST0598,Ava Bernard,United States,8,7,33.86,1,67,2564.0
+CUST0101,Samuel Hall,Netherlands,8,7,34.0,1,107,1873.0
+CUST0465,Oliver Murphy,United Kingdom,8,7,35.43,0,106,3115.25
+CUST0929,Oscar Williams,United States,8,7,35.57,2,68,2003.0
+CUST0240,Lucas Walker,United Kingdom,8,7,36.0,0,98,1814.0
+CUST0031,Ava Thompson,Germany,8,7,36.29,4,112,2161.5
+CUST0433,Ella Visser,United States,8,7,37.57,21,56,2383.0
+CUST0831,Evelyn Taylor,United States,8,7,37.71,5,78,2637.65
+CUST0452,Harper Dubois,Ireland,8,7,38.71,7,56,2120.5
+CUST0605,Noah Garcia,Spain,8,7,38.71,22,56,1656.0
+CUST0619,Amelia Taylor,United Kingdom,8,7,39.14,3,134,2022.5
+CUST0691,Leo Taylor,United Kingdom,8,7,39.43,3,95,2945.75
+CUST0595,Grace Johnson,United Kingdom,8,7,40.14,10,127,1722.0
+CUST0180,Sophia Johnson,Germany,8,7,40.71,4,72,1902.5
+CUST0711,Henry Jansen,Australia,8,7,40.86,1,121,3763.5
+CUST0540,Hugo Bernard,France,8,7,41.0,1,86,2382.2
+CUST0777,George Visser,United States,8,7,41.0,1,139,2097.0
+CUST0765,Lily Kelly,Netherlands,8,7,41.29,4,93,1974.0
+CUST0424,Clara Jansen,United Kingdom,8,7,42.86,8,121,1359.0
+CUST0327,Amelia Garcia,France,8,7,43.43,9,114,1970.5
+CUST0387,Grace Jansen,Germany,8,7,43.57,2,119,2992.0
+CUST0243,Sophia Thomas,United Kingdom,8,7,43.71,6,114,4881.5
+CUST0159,Samuel Garcia,Germany,8,7,43.86,2,88,2399.5
+CUST0089,Ava Kelly,United Kingdom,8,7,44.29,2,99,1360.75
+CUST0791,Nora Clark,United Kingdom,8,7,44.43,3,126,2366.5
+CUST0870,Amelia Murphy,United Kingdom,8,7,44.57,17,151,4744.1
+CUST0248,Liam Walker,United Kingdom,8,7,45.29,3,117,2216.0
+CUST0497,Amelia Garcia,United Kingdom,8,7,45.86,21,111,2571.4
+CUST0844,Liam Kelly,United Kingdom,8,7,46.14,13,101,3691.0
+CUST0280,Oscar Lopez,Ireland,8,7,47.14,3,93,5259.75
+CUST0062,Isla Lewis,United Kingdom,8,7,47.29,18,74,1837.5
+CUST0402,Liam Jansen,Netherlands,8,7,47.43,4,107,3568.8
+CUST0795,Leo Wright,United Kingdom,8,7,48.43,3,96,2227.2
+CUST0572,Mason Williams,France,8,7,48.57,4,126,1287.5
+CUST0593,Leo King,United Kingdom,8,7,49.0,6,92,2475.5
+CUST0067,Oscar Bernard,United Kingdom,8,7,49.29,2,103,2637.0
+CUST0028,Isla Taylor,United Kingdom,8,7,49.57,1,134,1105.0
+CUST0459,Sophia Wilson,France,8,7,51.14,17,114,2211.5
+CUST0014,Henry Schmidt,France,8,7,51.29,5,190,1728.0
+CUST0336,Liam Visser,United States,8,7,51.29,16,113,1739.5
+CUST0945,Samuel Davies,United Kingdom,8,7,51.86,7,175,1125.0
+CUST0679,Amelia Taylor,United Kingdom,8,7,53.29,4,122,2318.0
+CUST0908,Samuel Davies,United Kingdom,8,7,53.71,16,145,1925.0
+CUST0993,Leo Brown,France,8,7,53.71,3,144,6482.0
+CUST0181,Clara Visser,Ireland,8,7,54.14,36,87,1874.7
+CUST0728,Ava Kelly,United Kingdom,8,7,54.43,21,159,1885.0
+CUST0661,Mia Muller,United Kingdom,8,7,54.71,4,113,1640.65
+CUST0959,Charlotte Williams,United Kingdom,8,7,54.86,4,155,1756.5
+CUST0307,Henry Smith,United Kingdom,8,7,55.43,4,113,2476.5
+CUST0779,Henry King,Germany,8,7,56.57,6,167,3670.0
+CUST0501,Grace Schmidt,Germany,8,7,56.71,10,114,2622.5
+CUST0508,Sophia Walker,France,8,7,57.29,9,135,1393.95
+CUST0454,Mason Lopez,United Kingdom,8,7,57.86,0,182,3831.25
+CUST0485,Mia Visser,United Kingdom,8,7,57.86,18,146,2004.0
+CUST0882,Lily Walker,United States,8,7,58.43,3,133,2273.5
+CUST0443,Mia Williams,Germany,8,7,59.0,4,251,4367.0
+CUST0315,George Evans,United Kingdom,8,7,59.57,1,204,3854.0
+CUST0249,Charlotte Walker,United Kingdom,8,7,61.14,7,135,4433.5
+CUST0312,Henry Wright,United Kingdom,8,7,61.29,8,146,2471.0
+CUST0097,Chloe Murphy,United Kingdom,8,7,62.71,3,210,1681.5
+CUST0957,Arthur Roberts,Germany,8,7,64.0,6,124,1895.0
+CUST0022,Ethan Thompson,United Kingdom,8,7,64.29,8,276,3545.0
+CUST0381,Ava Roberts,United Kingdom,8,7,65.29,17,184,2306.5
+CUST0184,Samuel Thompson,United Kingdom,8,7,66.0,30,125,4736.0
+CUST0784,Mason Muller,United States,8,7,66.0,8,157,4951.25
+CUST0744,Lucas Green,United Kingdom,8,7,66.43,18,145,2663.5
+CUST0603,Ella Visser,Netherlands,8,7,66.86,29,102,1635.1
+CUST0217,Charlotte Lewis,United Kingdom,8,7,67.86,6,160,1883.65
+CUST0367,Charlotte Davies,Germany,8,7,68.14,4,185,2524.0
+CUST0044,Mason Baker,United Kingdom,8,7,69.43,19,156,4228.5
+CUST0422,Evelyn Clark,United Kingdom,8,7,69.43,6,191,2121.5
+CUST0851,George Muller,United Kingdom,8,7,69.71,22,138,4846.5
+CUST0632,Oliver Wilson,France,8,7,69.86,7,155,3775.0
+CUST0250,Oliver Lewis,United Kingdom,8,7,70.71,10,176,2365.5
+CUST0994,Julian Hall,United Kingdom,8,7,70.71,1,118,3758.5
+CUST0824,Julian Visser,United States,8,7,71.14,1,301,2069.0
+CUST0520,Nora Roberts,France,8,7,72.14,6,207,2333.0
+CUST0493,Sophia Walker,United States,8,7,72.29,3,183,1737.0
+CUST0590,Ella Dubois,United Kingdom,8,7,72.71,11,334,1934.0
+CUST0199,Oliver Green,United Kingdom,8,7,73.29,11,135,5014.5
+CUST0011,Chloe Jansen,United Kingdom,8,7,76.57,11,195,1773.0
+CUST0917,Ethan Smith,United Kingdom,8,7,77.0,1,270,1458.35
+CUST0308,Lily Green,United States,8,7,77.57,1,166,2108.0
+CUST0193,Lily Murphy,United Kingdom,8,7,77.71,12,149,1591.5
+CUST0658,Chloe Johnson,United Kingdom,8,7,79.0,1,171,4145.5
+CUST0771,Isla Kelly,United Kingdom,8,7,79.86,27,187,1673.5
+CUST0147,Hannah King,United Kingdom,8,7,81.29,4,187,4724.55
+CUST0114,Ava Wilson,United Kingdom,8,7,81.57,3,296,2181.0
+CUST0635,Arthur Murphy,United Kingdom,8,7,81.71,3,172,2370.0
+CUST0746,Oliver Thomas,United Kingdom,8,7,81.86,5,172,2576.0
+CUST0121,Ava Schmidt,United States,8,7,83.0,0,233,1048.5
+CUST0016,Henry Smith,United Kingdom,8,7,83.14,47,139,2446.0
+CUST0266,Ava Walker,United Kingdom,8,7,84.14,7,286,5029.0
+CUST0385,Ava Hall,United Kingdom,8,7,85.0,33,186,2231.05
+CUST0138,Arthur Wright,United Kingdom,8,7,85.14,11,191,2220.0
+CUST0802,Mia Murphy,United Kingdom,8,7,87.57,7,216,2245.0
+CUST0162,Amelia Green,Netherlands,8,7,89.57,10,312,3071.0
+CUST0148,Nora Jansen,United Kingdom,8,7,91.71,5,220,2110.5
+CUST0821,Arthur Bernard,United Kingdom,8,7,96.0,4,187,4086.1
+CUST0969,Noah Clark,United Kingdom,8,7,96.29,32,234,4226.5
+CUST0418,Lily Clark,Germany,7,6,20.83,0,60,1516.5
+CUST0742,Julian Kelly,United Kingdom,7,6,25.0,8,46,1910.5
+CUST0827,George Green,United States,7,6,26.5,4,74,1753.0
+CUST0458,Clara Baker,United Kingdom,7,6,29.5,0,59,2926.0
+CUST0864,Samuel Wright,United Kingdom,7,6,31.67,5,91,2015.5
+CUST0086,Mia Murphy,United Kingdom,7,6,32.17,0,65,1892.0
+CUST0915,Ella Williams,Australia,7,6,32.83,6,89,1673.0
+CUST0330,Evelyn Bernard,United Kingdom,7,6,34.0,1,108,1170.0
+CUST0007,Mia Bernard,Germany,7,6,34.17,3,98,1258.5
+CUST0113,Oscar Lewis,United Kingdom,7,6,34.33,17,70,2302.0
+CUST0046,Evelyn Johnson,France,7,6,35.17,1,137,2182.1
+CUST0793,Mason Thompson,United Kingdom,7,6,36.17,8,52,1499.0
+CUST0948,Oscar Baker,Ireland,7,6,37.0,2,73,1862.0
+CUST0946,Isla Lopez,United Kingdom,7,6,37.17,3,115,1733.0
+CUST0950,Ethan Walker,United Kingdom,7,6,37.5,4,120,2750.65
+CUST0176,Liam Walker,United Kingdom,7,6,37.83,6,115,2577.5
+CUST0971,George Johnson,United Kingdom,7,6,38.5,14,93,1371.5
+CUST0534,Liam Baker,United States,7,6,39.33,1,132,1819.25
+CUST0396,George Lewis,United Kingdom,7,6,39.5,3,125,2008.5
+CUST0150,Amelia Jansen,United Kingdom,7,6,41.0,24,56,1778.25
+CUST0281,Grace Lopez,United Kingdom,7,6,42.0,9,78,2600.0
+CUST0154,Hugo Walker,United Kingdom,7,6,43.5,5,85,1668.5
+CUST0551,Isla Bernard,United Kingdom,7,6,44.17,11,97,2025.5
+CUST0829,Ethan Wilson,Ireland,7,6,45.17,4,107,2225.5
+CUST0417,Oliver Schmidt,United Kingdom,7,6,46.33,11,106,1901.5
+CUST0677,Felix Visser,Netherlands,7,6,46.67,2,95,1998.5
+CUST0083,Lily Kelly,France,7,6,47.0,10,89,1750.0
+CUST0763,Arthur Schmidt,United Kingdom,7,6,47.5,2,159,969.0
+CUST0390,Amelia Lopez,Ireland,7,6,48.5,22,81,3078.5
+CUST0409,Mia Garcia,United Kingdom,7,6,48.5,8,97,1530.0
+CUST0230,Liam Thomas,United Kingdom,7,6,49.17,11,125,1908.5
+CUST0836,Lily Schmidt,United Kingdom,7,6,49.67,10,103,1559.0
+CUST0756,Grace Taylor,United Kingdom,7,6,50.33,33,99,2000.5
+CUST0976,Oscar Dubois,United States,7,6,50.83,2,93,1622.5
+CUST0347,Henry Wright,Spain,7,6,51.17,3,86,1414.0
+CUST0622,Arthur Muller,United Kingdom,7,6,51.17,12,118,1426.0
+CUST0361,Evelyn King,Netherlands,7,6,51.67,9,93,1409.0
+CUST0982,Amelia Smith,France,7,6,51.83,1,192,2605.0
+CUST0420,Lucas Kelly,Netherlands,7,6,52.0,1,100,1420.0
+CUST0088,Henry Schmidt,United Kingdom,7,6,52.67,8,133,1560.0
+CUST0613,Clara Garcia,Spain,7,6,53.5,1,159,2151.0
+CUST0796,Julian Wilson,United Kingdom,7,6,53.5,2,250,1973.5
+CUST0652,Clara Johnson,Ireland,7,6,53.67,9,98,1804.0
+CUST0695,Mason Clark,Netherlands,7,6,55.0,3,101,1127.0
+CUST0318,Oliver Wilson,United States,7,6,55.33,13,115,1743.05
+CUST0755,Mia Evans,United States,7,6,56.0,18,114,1451.0
+CUST0475,Isla Johnson,United Kingdom,7,6,57.0,6,110,1627.55
+CUST0563,Liam Walker,France,7,6,58.5,5,186,1196.0
+CUST0587,Noah Wilson,United Kingdom,7,6,58.5,1,125,1175.0
+CUST0190,Sophia Smith,United Kingdom,7,6,58.83,20,93,1923.85
+CUST0482,Arthur Taylor,United Kingdom,7,6,58.83,5,120,1826.0
+CUST0865,Lily Wright,United Kingdom,7,6,58.83,7,172,1711.0
+CUST0523,Amelia Walker,United Kingdom,7,6,59.33,15,161,1745.0
+CUST0811,Amelia Brown,United Kingdom,7,6,59.67,4,121,1945.0
+CUST0834,George Bernard,United States,7,6,61.0,5,202,1569.85
+CUST0835,Ella Visser,Germany,7,6,61.5,5,118,1748.0
+CUST0618,Lucas Thomas,United Kingdom,7,6,63.0,10,182,1336.5
+CUST0292,Charlotte Kelly,United Kingdom,7,6,63.33,6,156,1287.5
+CUST0973,Oscar Wilson,United Kingdom,7,6,64.17,5,158,1808.5
+CUST0340,Evelyn Garcia,Netherlands,7,6,65.0,29,172,2087.0
+CUST0106,George Hall,Germany,7,6,65.67,5,198,1957.5
+CUST0552,Lily Lewis,United Kingdom,7,6,66.33,2,174,1794.0
+CUST0669,Ella Dubois,United Kingdom,7,6,66.83,0,150,1752.5
+CUST0345,Hugo King,France,7,6,68.83,18,145,1928.8
+CUST0202,Noah Davies,Australia,7,6,69.33,2,125,1391.5
+CUST0354,Isla Taylor,United Kingdom,7,6,71.0,24,91,2137.5
+CUST0444,Liam White,United Kingdom,7,6,71.67,1,152,1284.0
+CUST0368,Oscar Lewis,United States,7,6,72.67,15,167,1249.0
+CUST0560,Felix Taylor,United Kingdom,7,6,73.17,14,202,2804.0
+CUST0373,Sophia Wright,United Kingdom,7,6,74.5,19,192,1624.0
+CUST0938,Isla Baker,United Kingdom,7,6,75.0,21,259,1846.5
+CUST0667,Noah Thompson,France,7,6,75.67,8,190,1500.0
+CUST0546,Hugo Thompson,United Kingdom,7,6,78.83,8,184,1417.0
+CUST0892,Arthur Thompson,Spain,7,6,78.83,13,198,1408.5
+CUST0276,Hugo Clark,United Kingdom,7,6,80.0,16,200,1100.0
+CUST0535,Arthur Jansen,United Kingdom,7,6,82.0,8,193,1328.0
+CUST0937,Sophia Johnson,Spain,7,6,84.33,4,272,1555.0
+CUST0472,Charlotte White,United Kingdom,7,6,87.17,37,217,1622.0
+CUST0115,Felix Taylor,United Kingdom,7,6,87.83,18,185,1497.5
+CUST0100,Nora King,Spain,7,6,90.67,21,143,2277.0
+CUST0298,Hannah Thompson,France,7,6,90.67,22,309,2051.0
+CUST0884,Harper Lopez,United Kingdom,7,6,93.17,2,283,2126.5
+CUST0144,Felix Brown,United Kingdom,7,6,93.67,7,210,2745.0
+CUST0694,Sophia Williams,United Kingdom,7,6,93.83,37,225,972.5
+CUST0254,Liam Baker,United Kingdom,7,6,95.83,14,271,1671.5
+CUST0198,Oliver Johnson,Ireland,7,6,97.17,10,335,1624.0
+CUST0415,Henry Smith,United Kingdom,7,6,102.0,4,341,1654.0
+CUST0242,Ella Clark,France,7,6,105.67,29,160,2616.0
+CUST0018,Clara Hall,United Kingdom,7,6,107.67,0,295,1098.0
+CUST0289,Leo Kelly,United Kingdom,6,5,30.0,17,46,1635.5
+CUST0476,Ella Brown,United Kingdom,6,5,32.4,2,89,1121.0
+CUST0621,Henry Schmidt,Germany,6,5,34.0,1,91,1346.35
+CUST0675,Lucas Garcia,United States,6,5,34.4,24,48,1998.55
+CUST0155,Arthur Kelly,United Kingdom,6,5,39.2,0,128,2034.0
+CUST0102,Mia Dubois,United States,6,5,40.2,9,102,1148.0
+CUST0887,Charlotte Lopez,United Kingdom,6,5,41.4,15,115,1461.0
+CUST0296,Oliver Schmidt,Netherlands,6,5,43.2,12,106,1156.0
+CUST0428,Chloe Smith,France,6,5,43.2,16,76,899.5
+CUST0434,Ethan Roberts,France,6,5,43.2,25,69,1978.5
+CUST0228,Ethan Williams,United Kingdom,6,5,43.4,4,157,1335.0
+CUST0140,Oscar Muller,United Kingdom,6,5,43.6,2,111,1686.7
+CUST0880,Leo Evans,United States,6,5,45.2,3,88,1859.5
+CUST0568,Grace Wright,United Kingdom,6,5,46.8,2,130,1891.5
+CUST0384,Lily Williams,United Kingdom,6,5,47.0,8,150,1027.5
+CUST0236,Evelyn Jansen,France,6,5,48.2,1,184,1681.5
+CUST0538,Grace Lewis,United Kingdom,6,5,50.0,7,165,1323.5
+CUST0259,Sophia Dubois,United Kingdom,6,5,50.4,6,147,2108.5
+CUST0729,Oliver Davies,United Kingdom,6,5,51.4,6,113,1284.0
+CUST0241,Harper Johnson,France,6,5,52.0,11,94,1757.0
+CUST0503,Amelia Thomas,Netherlands,6,5,53.0,5,130,2247.5
+CUST0393,Arthur Williams,United States,6,5,54.2,23,83,1371.5
+CUST0550,Samuel Lopez,United Kingdom,6,5,54.2,9,117,1547.0
+CUST0273,Oscar Lopez,United Kingdom,6,5,55.2,7,148,1430.0
+CUST0323,Grace Jansen,United Kingdom,6,5,55.4,7,119,1205.0
+CUST0700,Lily Brown,United Kingdom,6,5,55.6,13,117,783.0
+CUST0500,Oscar Murphy,United Kingdom,6,5,56.2,1,164,2046.5
+CUST0789,Mia Garcia,France,6,5,56.4,10,119,1346.1
+CUST0125,Leo Green,United Kingdom,6,5,57.0,6,167,1449.0
+CUST0869,Evelyn Davies,United Kingdom,6,5,58.4,14,99,1471.0
+CUST0901,Nora Visser,United Kingdom,6,5,59.2,14,144,1729.0
+CUST0616,Hugo Roberts,Germany,6,5,59.6,9,116,1754.0
+CUST0850,Hannah Williams,Spain,6,5,59.6,0,110,1978.5
+CUST0949,George King,Ireland,6,5,60.2,5,187,1490.5
+CUST0139,Charlotte Clark,France,6,5,60.6,15,116,1248.5
+CUST0794,Ella Roberts,United Kingdom,6,5,65.0,6,114,1285.5
+CUST0615,Evelyn Green,United Kingdom,6,5,67.0,2,123,2124.0
+CUST0004,Grace Green,United States,6,5,69.0,6,239,1297.5
+CUST0293,Felix Lewis,Netherlands,6,5,69.4,2,159,1967.0
+CUST0704,George King,Ireland,6,5,69.8,37,113,1212.5
+CUST0025,Charlotte Murphy,Germany,6,5,72.0,3,243,1721.5
+CUST0566,Ava Dubois,United States,6,5,74.4,1,183,1331.0
+CUST0912,Mia Hall,Ireland,6,5,76.2,29,176,1496.75
+CUST0174,Mia Jansen,Netherlands,6,5,78.2,1,280,1373.5
+CUST0693,Amelia Wright,United Kingdom,6,5,78.2,8,187,2566.0
+CUST0654,Isla Visser,United Kingdom,6,5,78.6,34,132,998.5
+CUST0051,Nora Murphy,United Kingdom,6,5,84.6,9,268,1609.0
+CUST0842,Evelyn Smith,France,6,5,90.8,1,219,1316.0
+CUST0837,Hugo Bernard,Germany,6,5,93.4,10,346,1042.0
+CUST0533,Noah Schmidt,United Kingdom,6,5,93.6,51,164,1379.5
+CUST0271,Clara Lewis,United Kingdom,6,5,94.2,10,265,2199.0
+CUST0925,Noah Muller,United Kingdom,6,5,94.6,9,304,1426.5
+CUST0355,Noah Roberts,United Kingdom,6,5,94.8,8,197,1802.0
+CUST0758,Felix Garcia,Netherlands,6,5,95.4,3,166,1326.5
+CUST0818,Harper Davies,United Kingdom,6,5,96.0,16,220,858.5
+CUST0682,Grace Lopez,United Kingdom,6,5,97.0,8,247,2158.5
+CUST0291,Nora Smith,France,6,5,97.4,1,195,2015.5
+CUST0437,Ava King,United Kingdom,6,5,99.2,33,227,1910.5
+CUST0252,Oscar Davies,Ireland,6,5,101.2,38,201,1012.0
+CUST0168,Ella Garcia,France,6,5,105.2,7,284,1967.5
+CUST0688,Nora Schmidt,Spain,6,5,107.0,20,194,984.5
+CUST0302,Lucas Roberts,United Kingdom,6,5,109.6,15,210,1487.0
+CUST0135,Sophia Muller,United States,6,5,112.2,10,285,1872.5
+CUST0786,Oliver Thomas,United Kingdom,6,5,113.4,59,199,1222.0
+CUST0855,Liam Clark,United Kingdom,5,4,15.25,7,31,1282.5
+CUST0692,Evelyn Davies,Ireland,5,4,16.0,3,34,1895.5
+CUST0854,Harper Green,Netherlands,5,4,19.25,9,38,849.5
+CUST0584,Sophia Wright,United Kingdom,5,4,32.0,5,46,1173.0
+CUST0939,Grace Jansen,Ireland,5,4,34.5,1,65,1526.0
+CUST0722,George Wilson,United Kingdom,5,4,37.25,3,116,1583.0
+CUST0530,Nora Johnson,United Kingdom,5,4,37.5,16,67,798.5
+CUST0314,Arthur Visser,United Kingdom,5,4,37.75,0,84,1230.5
+CUST0522,Charlotte White,United Kingdom,5,4,38.75,8,65,1746.0
+CUST0516,Charlotte Taylor,United Kingdom,5,4,39.0,7,60,1251.0
+CUST0320,Leo Schmidt,Spain,5,4,39.25,1,117,1350.0
+CUST0058,Noah Thompson,United Kingdom,5,4,40.0,29,63,1301.0
+CUST0463,Charlotte Murphy,Spain,5,4,40.0,2,110,1897.5
+CUST0151,Oscar King,France,5,4,41.5,11,104,1175.5
+CUST0812,Samuel Johnson,United Kingdom,5,4,42.75,3,107,939.0
+CUST0055,Sophia Garcia,Germany,5,4,43.5,19,81,1254.0
+CUST0822,Hannah Walker,United States,5,4,43.5,9,101,1089.0
+CUST0005,Hugo Kelly,United Kingdom,5,4,45.0,4,124,1561.5
+CUST0641,Isla Wright,Germany,5,4,47.0,7,102,1276.0
+CUST0576,Ava Wright,United Kingdom,5,4,48.25,23,69,677.0
+CUST0759,Liam Thomas,United Kingdom,5,4,48.25,11,81,991.0
+CUST0012,Hannah Visser,Netherlands,5,4,49.25,23,95,1444.0
+CUST0082,Ava Thompson,United Kingdom,5,4,50.25,35,77,1749.5
+CUST0839,Nora Taylor,United Kingdom,5,4,50.25,11,96,944.5
+CUST0877,Lucas Thompson,United Kingdom,5,4,51.75,16,131,1479.5
+CUST0137,Julian Johnson,Spain,5,4,52.5,21,83,988.0
+CUST0496,Lucas Thomas,United Kingdom,5,4,56.0,10,92,2154.15
+CUST0123,Mia Clark,United Kingdom,5,4,56.75,21,77,1109.0
+CUST0216,George Wilson,Germany,5,4,57.0,14,99,1398.5
+CUST0575,Evelyn Taylor,Ireland,5,4,58.0,46,66,1031.5
+CUST0158,Lily Evans,United States,5,4,58.25,29,118,1360.5
+CUST0686,Ella King,United Kingdom,5,4,59.25,7,187,1138.0
+CUST0879,Sophia Roberts,United States,5,4,61.5,24,116,1551.5
+CUST0776,Leo Bernard,Ireland,5,4,62.0,26,101,1741.5
+CUST0599,Oscar Wright,Australia,5,4,63.75,48,82,1102.5
+CUST0628,Leo Wright,United Kingdom,5,4,64.25,21,139,1109.0
+CUST0867,Evelyn Bernard,Ireland,5,4,64.75,9,133,1239.5
+CUST0893,Lily Taylor,United Kingdom,5,4,66.25,20,98,1213.0
+CUST0586,Mia Jansen,United States,5,4,68.0,25,116,1501.3
+CUST0709,Isla Williams,United Kingdom,5,4,68.0,3,185,1017.5
+CUST0731,Felix White,United Kingdom,5,4,68.25,17,122,1566.5
+CUST0455,Arthur Evans,United Kingdom,5,4,69.5,10,181,1756.0
+CUST0819,Hannah White,United States,5,4,70.0,18,114,1137.5
+CUST0903,Harper Walker,United Kingdom,5,4,72.5,7,126,1045.5
+CUST0690,Evelyn Visser,United Kingdom,5,4,72.75,20,129,1056.5
+CUST0838,Lily Davies,Australia,5,4,74.0,44,146,804.0
+CUST0035,Evelyn Johnson,United Kingdom,5,4,74.25,54,102,1304.0
+CUST0518,Charlotte Green,Germany,5,4,74.25,4,136,1591.5
+CUST0226,Sophia Bernard,Netherlands,5,4,75.25,3,131,1309.5
+CUST0981,Oscar Evans,Australia,5,4,76.75,15,145,1259.5
+CUST0733,Henry Garcia,United Kingdom,5,4,77.25,15,156,1290.0
+CUST0285,Liam Lewis,United Kingdom,5,4,79.75,13,222,897.5
+CUST0120,Liam Evans,United States,5,4,81.0,49,127,675.0
+CUST0591,Mia Jansen,Netherlands,5,4,81.75,15,213,1526.9
+CUST0353,Samuel Green,United Kingdom,5,4,82.25,40,183,1654.5
+CUST0555,Julian Bernard,United Kingdom,5,4,82.25,11,234,1137.0
+CUST0380,Sophia Walker,Germany,5,4,83.5,23,127,1193.5
+CUST0413,Oscar King,United Kingdom,5,4,83.5,56,152,1124.85
+CUST0953,George Visser,United Kingdom,5,4,85.75,5,207,1331.0
+CUST0735,Ella Roberts,United Kingdom,5,4,86.25,18,209,1714.5
+CUST0003,Clara White,Ireland,5,4,86.75,47,122,841.5
+CUST0531,Julian Green,United States,5,4,87.25,53,134,876.5
+CUST0964,Julian Wright,United Kingdom,5,4,90.0,7,150,1574.5
+CUST0136,Oscar Lopez,United Kingdom,5,4,93.75,66,122,625.5
+CUST0681,Oliver King,United Kingdom,5,4,94.0,28,181,1168.5
+CUST0604,Samuel Dubois,Germany,5,4,94.25,52,130,1240.55
+CUST0933,Harper Walker,United Kingdom,5,4,94.75,29,163,558.0
+CUST0392,Henry Green,United Kingdom,5,4,95.0,66,171,861.0
+CUST0524,Chloe Visser,United States,5,4,95.0,18,174,1692.5
+CUST0723,Grace Schmidt,United Kingdom,5,4,96.25,16,285,1484.0
+CUST0962,Grace Thomas,United Kingdom,5,4,98.5,39,152,2135.5
+CUST0668,Hugo Baker,Australia,5,4,99.25,45,235,1302.0
+CUST0430,Oliver Murphy,France,5,4,101.25,37,289,1429.0
+CUST0364,George Kelly,United Kingdom,5,4,102.25,28,178,1290.5
+CUST0911,Harper Green,Germany,5,4,102.75,16,263,1120.0
+CUST0853,Grace Thomas,Ireland,5,4,103.75,51,169,1123.5
+CUST0037,Ava Thomas,United Kingdom,5,4,105.0,49,236,716.0
+CUST0602,Isla Bernard,Germany,5,4,108.25,15,183,1007.0
+CUST0815,Clara Wright,United Kingdom,5,4,108.25,42,269,974.5
+CUST0237,Lucas Lopez,United Kingdom,5,4,109.75,21,289,952.5
+CUST0416,Mason Clark,United Kingdom,5,4,111.25,6,334,928.3
+CUST0429,Noah Baker,United Kingdom,5,4,111.25,16,180,981.0
+CUST0029,Hannah Baker,United Kingdom,5,4,118.0,16,253,1779.0
+CUST0833,Chloe Smith,United Kingdom,5,4,120.0,2,319,1665.5
+CUST0439,Henry King,Germany,5,4,121.75,2,329,1528.5
+CUST0104,Ella Davies,Spain,5,4,123.25,5,306,927.0
+CUST0166,Harper Smith,United Kingdom,5,4,123.5,18,307,1052.0
+CUST0958,Julian Walker,United Kingdom,5,4,124.0,3,227,1083.5
+CUST0026,Liam Kelly,United Kingdom,5,4,124.5,12,310,1003.6
+CUST0224,Harper Thomas,Spain,5,4,127.0,54,237,1132.5
+CUST0246,Leo Williams,Ireland,5,4,127.25,19,341,1677.5
+CUST0469,Ava King,United Kingdom,5,4,137.25,95,202,1150.0
+CUST0527,Harper Wright,Spain,5,4,137.5,55,254,840.75
+CUST0360,Felix Jansen,United States,5,4,139.0,29,334,1037.5
+CUST0582,Felix Green,United Kingdom,5,4,143.5,26,258,861.0
+CUST0278,Clara Thompson,United Kingdom,5,4,144.25,38,380,772.5
+CUST0109,Julian Garcia,United Kingdom,5,4,159.0,8,389,1531.5
+CUST0571,Charlotte Wright,United Kingdom,4,3,32.0,2,51,766.0
+CUST0888,Leo Dubois,United Kingdom,4,3,33.0,29,40,918.0
+CUST0277,Charlotte Thomas,United Kingdom,4,3,38.0,10,66,679.1
+CUST0541,Felix Baker,Australia,4,3,39.0,5,96,1140.5
+CUST0553,Oscar Hall,United Kingdom,4,3,40.0,3,62,891.5
+CUST0024,Hannah Muller,Ireland,4,3,45.67,10,95,688.0
+CUST0425,Ava Lewis,United States,4,3,48.0,11,74,1246.5
+CUST0710,Lily Roberts,United Kingdom,4,3,54.0,5,114,695.0
+CUST0304,Lily Lopez,United Kingdom,4,3,61.33,22,115,716.5
+CUST0331,Leo Muller,Germany,4,3,64.0,23,92,1638.0
+CUST0408,Noah Williams,France,4,3,64.33,9,99,514.0
+CUST0461,Charlotte Jansen,United Kingdom,4,3,65.0,26,89,531.0
+CUST0600,Arthur Baker,United States,4,3,65.67,56,74,1493.5
+CUST0492,Ethan Williams,United States,4,3,66.0,4,121,852.0
+CUST0592,Clara Hall,United Kingdom,4,3,66.0,32,96,977.0
+CUST0511,Hannah Roberts,United Kingdom,4,3,66.67,41,108,786.5
+CUST0397,Ethan Walker,France,4,3,67.0,19,102,583.5
+CUST0263,Ella Wright,United Kingdom,4,3,72.67,54,86,1140.0
+CUST0752,Oscar Taylor,United Kingdom,4,3,72.67,3,200,684.5
+CUST0328,Hannah Visser,United Kingdom,4,3,73.67,19,139,1127.5
+CUST0187,Mia Thompson,United Kingdom,4,3,82.33,66,110,1495.5
+CUST0264,Grace Green,United Kingdom,4,3,85.33,7,184,1236.0
+CUST0649,Ella Davies,United States,4,3,88.33,62,125,1362.0
+CUST0095,George Davies,United Kingdom,4,3,89.33,7,253,942.0
+CUST0885,George Wilson,United Kingdom,4,3,91.0,6,201,407.0
+CUST0947,Henry Lopez,Germany,4,3,93.0,47,130,972.55
+CUST0239,Charlotte White,United Kingdom,4,3,94.33,82,115,1689.5
+CUST0696,Mason Thompson,United Kingdom,4,3,104.33,75,150,836.5
+CUST0505,Clara Lewis,United Kingdom,4,3,104.67,80,138,1090.5
+CUST0798,Mia Hall,United Kingdom,4,3,107.0,54,171,1193.5
+CUST0826,Harper Dubois,United Kingdom,4,3,107.67,61,189,1567.0
+CUST0564,Liam Clark,United States,4,3,108.33,11,217,1442.5
+CUST0462,Nora Visser,United Kingdom,4,3,111.67,24,239,1223.75
+CUST0445,Sophia Williams,United Kingdom,4,3,114.0,40,228,719.8
+CUST0338,Chloe Johnson,Germany,4,3,116.67,51,204,513.0
+CUST0556,Ava Green,United Kingdom,4,3,118.33,67,205,666.5
+CUST0069,Samuel Visser,United Kingdom,4,3,119.33,21,299,1161.0
+CUST0823,Sophia Taylor,United Kingdom,4,3,128.0,61,204,571.0
+CUST0457,Evelyn Murphy,Australia,4,3,131.0,60,265,1095.5
+CUST0708,Sophia Walker,France,4,3,136.67,55,290,1186.0
+CUST0732,Oscar Wright,United Kingdom,4,3,139.33,45,206,1094.0
+CUST0362,Felix Bernard,United Kingdom,4,3,160.67,32,297,569.0
+CUST0244,Lucas Schmidt,United Kingdom,4,3,165.0,127,228,1243.5
+CUST0642,Felix Muller,France,4,3,168.33,45,357,1237.2
+CUST0324,Clara White,United Kingdom,3,2,2.0,1,3,379.5
+CUST0223,Hugo Clark,United States,3,2,2.5,1,4,415.0
+CUST0955,Arthur Evans,Spain,3,2,2.5,1,4,234.0
+CUST0607,George Taylor,Ireland,3,2,3.0,1,5,283.5
+CUST0270,Henry Jansen,United Kingdom,3,2,3.5,1,6,545.0
+CUST0313,Nora Visser,United Kingdom,3,2,3.5,1,6,472.0
+CUST0059,Samuel Visser,United Kingdom,3,2,4.0,1,7,612.5
+CUST0630,Charlotte Evans,France,3,2,4.0,2,6,272.25
+CUST0096,Mia Taylor,United States,3,2,4.5,2,7,422.2
+CUST0862,Clara Green,Germany,3,2,5.0,2,8,287.0
+CUST0068,Felix Brown,United Kingdom,3,2,5.5,3,8,368.4
+CUST0076,Mason Schmidt,United Kingdom,3,2,6.5,3,10,153.0
+CUST0512,Henry King,France,3,2,6.5,1,12,587.5
+CUST0878,Noah Brown,United Kingdom,3,2,7.0,6,8,709.5
+CUST0045,Oscar Wright,France,3,2,7.5,3,12,589.0
+CUST0412,Isla Lopez,United States,3,2,7.5,2,13,139.5
+CUST0569,Sophia Johnson,United Kingdom,3,2,7.5,1,14,322.5
+CUST0743,Isla White,Ireland,3,2,7.5,3,12,132.0
+CUST0761,Mason Brown,Germany,3,2,8.5,6,11,314.25
+CUST0388,Julian Lewis,Spain,3,2,9.0,2,16,210.0
+CUST0117,Ava Garcia,Germany,3,2,9.5,7,12,517.5
+CUST0372,Ethan Evans,United Kingdom,3,2,9.5,3,16,278.0
+CUST0526,Samuel Clark,United Kingdom,3,2,9.5,7,12,282.0
+CUST0750,Hugo Dubois,France,3,2,10.0,8,12,435.0
+CUST0009,Lucas Muller,United Kingdom,3,2,10.5,10,11,259.0
+CUST0473,Felix Williams,United Kingdom,3,2,11.0,7,15,190.0
+CUST0594,Amelia Dubois,United States,3,2,11.5,5,18,919.5
+CUST0683,Arthur King,United Kingdom,3,2,11.5,2,21,309.5
+CUST0053,Evelyn Davies,France,3,2,12.0,1,23,350.5
+CUST0275,Sophia Muller,United States,3,2,13.0,8,18,398.5
+CUST0507,Arthur Murphy,United Kingdom,3,2,13.0,6,20,280.0
+CUST0883,Noah Baker,Netherlands,3,2,13.5,4,23,200.0
+CUST0019,Ethan Murphy,France,3,2,14.0,3,25,500.95
+CUST0474,Arthur Lewis,United Kingdom,3,2,14.5,6,23,431.0
+CUST0219,Mia Williams,Netherlands,3,2,15.5,10,21,443.0
+CUST0716,Lily Davies,United Kingdom,3,2,15.5,4,27,315.5
+CUST0343,Lily Smith,France,3,2,16.0,8,24,93.0
+CUST0356,George Thomas,United Kingdom,3,2,17.5,15,20,284.0
+CUST0910,Mia Dubois,United Kingdom,3,2,17.5,12,23,465.0
+CUST0977,Liam Garcia,United Kingdom,3,2,17.5,6,29,317.5
+CUST0322,Liam Clark,United Kingdom,3,2,18.5,10,27,292.5
+CUST0830,Ella Visser,United Kingdom,3,2,18.5,8,29,475.5
+CUST0608,Liam Thomas,United Kingdom,3,2,19.5,16,23,294.5
+CUST0329,Samuel Visser,United States,3,2,21.0,8,34,373.0
+CUST0574,Liam Kelly,Germany,3,2,21.5,12,31,194.0
+CUST0157,Evelyn Dubois,United Kingdom,3,2,22.0,11,33,557.5
+CUST0203,Ella Hall,United Kingdom,3,2,22.5,22,23,528.5
+CUST0225,Leo Bernard,United Kingdom,3,2,22.5,2,43,387.0
+CUST0319,Mason Hall,United Kingdom,3,2,22.5,4,41,145.5
+CUST0920,Ethan Jansen,United Kingdom,3,2,22.5,22,23,295.5
+CUST0968,Amelia Dubois,United Kingdom,3,2,23.0,18,28,324.5
+CUST0197,Lily Roberts,United States,3,2,23.5,14,33,863.0
+CUST0464,Samuel Johnson,United Kingdom,3,2,23.5,9,38,457.5
+CUST0064,Charlotte Kelly,Germany,3,2,24.0,4,44,176.0
+CUST0160,Leo Hall,Germany,3,2,24.0,4,44,602.5
+CUST0974,Liam Lewis,Netherlands,3,2,24.0,1,47,298.95
+CUST0346,Amelia Williams,France,3,2,26.5,25,28,337.5
+CUST0807,Julian Kelly,United States,3,2,26.5,18,35,383.5
+CUST0211,Ella Dubois,United States,3,2,27.0,5,49,558.0
+CUST0401,Sophia White,United Kingdom,3,2,27.0,20,34,179.5
+CUST0609,Arthur Thompson,Germany,3,2,27.0,15,39,207.0
+CUST0800,Julian Thomas,Germany,3,2,28.0,13,43,350.0
+CUST0662,Chloe Schmidt,Ireland,3,2,28.5,19,38,288.0
+CUST0460,Henry Roberts,United States,3,2,29.5,15,44,266.0
+CUST0660,Lily Clark,United Kingdom,3,2,30.0,23,37,538.0
+CUST0739,Henry Davies,United Kingdom,3,2,30.0,17,43,538.0
+CUST0720,Clara Green,Spain,3,2,31.0,0,62,83.5
+CUST0451,Charlotte Bernard,United Kingdom,3,2,32.5,13,52,381.5
+CUST0644,Mia Wright,United Kingdom,3,2,34.0,14,54,230.0
+CUST0730,Julian Dubois,United Kingdom,3,2,34.0,4,64,247.0
+CUST0398,Harper Lewis,United Kingdom,3,2,35.0,2,68,346.0
+CUST0631,Harper Williams,Netherlands,3,2,36.5,28,45,203.0
+CUST0126,Grace Hall,United Kingdom,3,2,37.0,24,50,280.0
+CUST0495,Henry King,France,3,2,37.0,22,52,284.0
+CUST0006,Harper Green,Australia,3,2,38.0,20,56,353.0
+CUST0712,Ava Bernard,United States,3,2,39.5,19,60,478.5
+CUST0906,Felix Garcia,United States,3,2,39.5,9,70,127.5
+CUST0998,Nora Visser,United Kingdom,3,2,39.5,38,41,600.5
+CUST0374,Ava Taylor,United Kingdom,3,2,41.0,22,60,640.5
+CUST0766,Ella Williams,United Kingdom,3,2,43.0,12,74,149.0
+CUST0997,Arthur Thomas,United States,3,2,44.0,43,45,731.5
+CUST0491,Hugo Walker,Germany,3,2,45.0,38,52,384.5
+CUST0165,Ella Green,United Kingdom,3,2,46.5,27,66,583.5
+CUST0376,Henry Schmidt,United Kingdom,3,2,47.5,7,88,287.5
+CUST0665,Ava Thompson,United Kingdom,3,2,48.0,8,88,297.0
+CUST0070,Amelia Williams,United Kingdom,3,2,48.5,19,78,458.0
+CUST0450,Oliver Jansen,United States,3,2,48.5,43,54,274.5
+CUST0163,Henry Green,United Kingdom,3,2,49.0,28,70,390.0
+CUST0215,Clara Wright,Germany,3,2,49.0,26,72,416.5
+CUST0873,Evelyn Evans,Australia,3,2,51.5,25,78,316.0
+CUST0670,Chloe Roberts,United Kingdom,3,2,52.5,28,77,352.5
+CUST0806,Hugo Brown,United Kingdom,3,2,53.5,10,97,418.5
+CUST0484,Sophia Clark,United Kingdom,3,2,54.0,51,57,653.5
+CUST0583,Isla Garcia,United Kingdom,3,2,54.0,10,98,248.0
+CUST0898,Lucas Walker,United Kingdom,3,2,54.0,14,94,187.0
+CUST0020,Lily Bernard,United States,3,2,55.0,51,59,401.0
+CUST0725,Ella King,United Kingdom,3,2,56.5,44,69,575.5
+CUST0585,Nora Visser,Netherlands,3,2,57.0,48,66,369.0
+CUST0813,Oscar Smith,Australia,3,2,58.0,50,66,396.85
+CUST0128,Noah Dubois,United Kingdom,3,2,58.5,32,85,347.0
+CUST0747,Evelyn Roberts,United Kingdom,3,2,58.5,6,111,469.5
+CUST0502,Mason Murphy,Ireland,3,2,60.0,52,68,123.5
+CUST0611,Ethan Baker,United Kingdom,3,2,60.0,11,109,248.0
+CUST0189,Clara Thomas,Germany,3,2,60.5,25,96,502.5
+CUST0072,Lily Wright,United Kingdom,3,2,62.5,48,77,288.0
+CUST0143,Ava Dubois,Netherlands,3,2,62.5,3,122,478.5
+CUST0391,Arthur Taylor,United States,3,2,63.0,45,81,308.0
+CUST0284,Noah Schmidt,United Kingdom,3,2,64.0,10,118,548.0
+CUST0212,Mason Thompson,United States,3,2,66.0,11,121,243.5
+CUST0757,Oliver Garcia,United Kingdom,3,2,66.5,28,105,488.5
+CUST0570,Charlotte Visser,United Kingdom,3,2,68.5,31,106,288.0
+CUST0206,Leo Wilson,United Kingdom,3,2,69.0,20,118,287.5
+CUST0653,Amelia Wright,United States,3,2,69.5,34,105,376.0
+CUST0606,Clara Bernard,France,3,2,71.5,69,74,533.5
+CUST0506,Mason Murphy,France,3,2,74.0,53,95,705.0
+CUST0579,Lucas Muller,Ireland,3,2,79.0,13,145,294.0
+CUST0274,Nora Johnson,United States,3,2,79.5,37,122,474.5
+CUST0357,Ava Visser,Germany,3,2,81.5,29,134,269.0
+CUST0065,Charlotte Roberts,United States,3,2,82.5,26,139,366.0
+CUST0931,Ethan Thomas,United Kingdom,3,2,83.0,68,98,227.5
+CUST0251,Ella Roberts,United States,3,2,83.5,16,151,77.95
+CUST0382,Clara Thomas,Netherlands,3,2,83.5,72,95,151.5
+CUST0103,Ava Davies,United Kingdom,3,2,92.0,87,97,172.5
+CUST0978,Leo Garcia,United Kingdom,3,2,97.0,87,107,311.5
+CUST0448,Leo Wright,United States,3,2,106.0,88,124,180.5
+CUST0810,Liam Kelly,Australia,3,2,106.0,89,123,206.5
+CUST0074,Hannah Lopez,United Kingdom,3,2,107.0,41,173,512.5
+CUST0532,Henry Johnson,Germany,3,2,122.5,99,146,191.0
+CUST0803,Lily Wilson,Ireland,3,2,135.0,40,230,498.5
+CUST0435,Grace Davies,United Kingdom,3,2,146.0,96,196,427.0
+CUST0133,Felix Dubois,United States,3,2,169.5,92,247,154.5
+CUST0073,Liam Taylor,Ireland,3,2,181.0,146,216,408.5
+CUST0749,Chloe King,France,3,2,189.0,164,214,480.5
+CUST0820,Lucas Lewis,United Kingdom,2,1,1.0,1,1,189.0
+CUST0294,Felix Williams,United Kingdom,2,1,2.0,2,2,173.5
+CUST0624,Isla Roberts,United Kingdom,2,1,2.0,2,2,217.5
+CUST0647,Ella Evans,United Kingdom,2,1,2.0,2,2,193.0
+CUST0986,Hugo Williams,Netherlands,2,1,2.0,2,2,236.0
+CUST0470,Henry Williams,United Kingdom,2,1,3.0,3,3,380.0
+CUST0539,Ava Jansen,United Kingdom,2,1,3.0,3,3,179.0
+CUST0305,Arthur Brown,Ireland,2,1,5.0,5,5,251.0
+CUST0350,Harper Wilson,United Kingdom,2,1,5.0,5,5,140.5
+CUST0366,Oscar Wilson,United Kingdom,2,1,5.0,5,5,239.5
+CUST0617,Henry Baker,Germany,2,1,5.0,5,5,91.5
+CUST0685,Samuel Schmidt,United States,2,1,5.0,5,5,190.0
+CUST0717,Ethan White,United Kingdom,2,1,5.0,5,5,284.0
+CUST0904,Henry King,United Kingdom,2,1,5.0,5,5,177.5
+CUST0208,George Davies,United States,2,1,6.0,6,6,625.0
+CUST0288,Mason Dubois,United Kingdom,2,1,6.0,6,6,334.5
+CUST0040,Leo Wilson,United States,2,1,8.0,8,8,62.5
+CUST0191,Lucas Visser,Netherlands,2,1,8.0,8,8,176.5
+CUST0253,George Visser,United Kingdom,2,1,8.0,8,8,157.5
+CUST0066,Charlotte Green,United Kingdom,2,1,9.0,9,9,181.0
+CUST0301,Chloe Garcia,Germany,2,1,9.0,9,9,129.5
+CUST0588,Julian Evans,United Kingdom,2,1,9.0,9,9,256.5
+CUST0639,Evelyn Murphy,Germany,2,1,9.0,9,9,174.5
+CUST0987,Amelia Visser,United Kingdom,2,1,9.0,9,9,174.0
+CUST0781,Arthur Davies,United Kingdom,2,1,10.0,10,10,292.5
+CUST0032,Hugo Garcia,Spain,2,1,14.0,14,14,230.0
+CUST0234,Mason Schmidt,United States,2,1,14.0,14,14,272.0
+CUST0279,Lily White,Ireland,2,1,15.0,15,15,323.0
+CUST0002,Isla Hall,United Kingdom,2,1,17.0,17,17,243.0
+CUST0262,Mia Lewis,France,2,1,17.0,17,17,127.0
+CUST0736,Sophia Smith,United States,2,1,18.0,18,18,119.0
+CUST0116,Clara Bernard,Ireland,2,1,19.0,19,19,171.5
+CUST0907,Lucas King,United Kingdom,2,1,20.0,20,20,55.4
+CUST0554,Hugo King,Netherlands,2,1,21.0,21,21,382.0
+CUST0886,Ava Dubois,United Kingdom,2,1,22.0,22,22,148.0
+CUST0528,Sophia Bernard,Australia,2,1,23.0,23,23,203.5
+CUST0601,Nora Dubois,United Kingdom,2,1,23.0,23,23,212.5
+CUST0049,Mia Lopez,United States,2,1,25.0,25,25,350.0
+CUST0085,Lily Wilson,United Kingdom,2,1,25.0,25,25,79.0
+CUST0247,Samuel Brown,United States,2,1,25.0,25,25,117.5
+CUST0703,Ava Williams,United Kingdom,2,1,25.0,25,25,166.5
+CUST0567,Ava Bernard,Germany,2,1,26.0,26,26,503.0
+CUST0930,Sophia Roberts,Germany,2,1,27.0,27,27,166.5
+CUST0453,Oliver Dubois,Germany,2,1,28.0,28,28,95.0
+CUST0657,Chloe Taylor,Ireland,2,1,28.0,28,28,118.4
+CUST0663,Nora Lewis,United Kingdom,2,1,28.0,28,28,160.0
+CUST0934,Noah Thompson,Germany,2,1,29.0,29,29,358.0
+CUST0440,Julian Clark,United States,2,1,31.0,31,31,190.0
+CUST0845,Nora Dubois,United Kingdom,2,1,31.0,31,31,457.0
+CUST0913,Evelyn Evans,Netherlands,2,1,31.0,31,31,118.5
+CUST0985,Isla Roberts,United Kingdom,2,1,31.0,31,31,329.5
+CUST0306,Ethan Bernard,United Kingdom,2,1,32.0,32,32,332.95
+CUST0377,Julian Clark,Netherlands,2,1,33.0,33,33,514.5
+CUST0521,Grace Muller,Ireland,2,1,34.0,34,34,91.5
+CUST0940,Lucas Kelly,United Kingdom,2,1,34.0,34,34,201.5
+CUST0210,Julian Bernard,United Kingdom,2,1,35.0,35,35,259.5
+CUST0897,Ella Johnson,United Kingdom,2,1,37.0,37,37,225.0
+CUST0108,Grace Kelly,United Kingdom,2,1,38.0,38,38,196.0
+CUST0371,Ethan Thomas,Germany,2,1,38.0,38,38,328.5
+CUST0432,Evelyn Smith,Germany,2,1,38.0,38,38,117.5
+CUST0740,Mason Jansen,United Kingdom,2,1,39.0,39,39,149.0
+CUST0942,Arthur Hall,France,2,1,39.0,39,39,227.5
+CUST0092,Samuel Roberts,United States,2,1,42.0,42,42,224.0
+CUST0310,Felix Bernard,United Kingdom,2,1,42.0,42,42,243.0
+CUST0666,Samuel Williams,Germany,2,1,45.0,45,45,449.0
+CUST0489,Oliver Lopez,United Kingdom,2,1,46.0,46,46,525.5
+CUST0467,Felix Thomas,United States,2,1,47.0,47,47,173.0
+CUST0268,Julian Visser,United Kingdom,2,1,50.0,50,50,112.0
+CUST0858,Isla Baker,Ireland,2,1,50.0,50,50,155.5
+CUST0633,Arthur King,United Kingdom,2,1,51.0,51,51,200.5
+CUST0504,Arthur Thompson,United Kingdom,2,1,52.0,52,52,41.5
+CUST0042,Nora Taylor,France,2,1,53.0,53,53,138.0
+CUST0110,Harper Baker,Netherlands,2,1,53.0,53,53,205.85
+CUST0767,Julian Evans,United Kingdom,2,1,56.0,56,56,75.0
+CUST0414,Oliver Jansen,Ireland,2,1,58.0,58,58,171.5
+CUST0145,Samuel Thompson,United Kingdom,2,1,59.0,59,59,282.0
+CUST0702,Isla Hall,United Kingdom,2,1,63.0,63,63,107.5
+CUST0316,Mason Roberts,United Kingdom,2,1,64.0,64,64,251.5
+CUST0804,Ethan Thomas,United States,2,1,65.0,65,65,168.5
+CUST0483,Ava Evans,United States,2,1,68.0,68,68,383.0
+CUST0847,Lucas Smith,United Kingdom,2,1,68.0,68,68,378.5
+CUST0153,Hannah Evans,United Kingdom,2,1,71.0,71,71,177.0
+CUST0966,Liam Evans,United Kingdom,2,1,71.0,71,71,231.5
+CUST0963,Nora Taylor,United Kingdom,2,1,74.0,74,74,209.0
+CUST0944,Oscar Davies,United Kingdom,2,1,78.0,78,78,295.0
+CUST0846,Grace King,Ireland,2,1,79.0,79,79,107.0
+CUST0510,Harper Thomas,United Kingdom,2,1,82.0,82,82,200.5
+CUST0177,Ella Taylor,United Kingdom,2,1,83.0,83,83,148.25
+CUST0036,Ethan Baker,United Kingdom,2,1,85.0,85,85,404.5
+CUST0525,Samuel Hall,United Kingdom,2,1,90.0,90,90,312.0
+CUST0726,Oscar Lewis,United Kingdom,2,1,90.0,90,90,211.5
+CUST0921,Samuel Johnson,United Kingdom,2,1,90.0,90,90,459.5
+CUST0513,Lucas Lewis,United Kingdom,2,1,93.0,93,93,105.5
+CUST0748,Isla Bernard,United Kingdom,2,1,93.0,93,93,198.0
+CUST0707,Oscar Muller,France,2,1,94.0,94,94,291.9
+CUST0321,Hannah Smith,Netherlands,2,1,97.0,97,97,253.0
+CUST0017,Julian Davies,United Kingdom,2,1,100.0,100,100,434.0
+CUST0672,Ella Baker,United Kingdom,2,1,100.0,100,100,220.5
+CUST0960,Oscar Hall,United Kingdom,2,1,100.0,100,100,291.5
+CUST0738,Sophia Kelly,United Kingdom,2,1,103.0,103,103,265.5
+CUST0990,Leo Thompson,France,2,1,105.0,105,105,255.0
+CUST0979,Evelyn Garcia,United Kingdom,2,1,109.0,109,109,399.0
+CUST0714,Leo Baker,Netherlands,2,1,110.0,110,110,357.5
+CUST0048,Oscar Thomas,United Kingdom,2,1,118.0,118,118,55.0
+CUST0785,Oscar Wright,Australia,2,1,127.0,127,127,191.0
+CUST0129,Isla Thompson,United Kingdom,2,1,133.0,133,133,187.0
+CUST0220,Oscar Smith,United Kingdom,2,1,133.0,133,133,372.5
+CUST0229,Lily King,United States,2,1,133.0,133,133,281.5
+CUST0169,George Johnson,United Kingdom,2,1,137.0,137,137,202.0
+CUST0172,Harper Williams,United Kingdom,2,1,137.0,137,137,124.5
+CUST0900,Ethan Thompson,United Kingdom,2,1,138.0,138,138,202.0
+CUST0161,Nora Wright,United Kingdom,2,1,151.0,151,151,83.0
+CUST0980,Charlotte Garcia,United Kingdom,2,1,152.0,152,152,335.0
+CUST0235,Henry Thompson,Netherlands,2,1,163.0,163,163,47.0
+CUST0436,Ella Davies,United Kingdom,2,1,167.0,167,167,272.0
+CUST0087,Isla Smith,Germany,2,1,176.0,176,176,276.5
+CUST0548,Henry Muller,United Kingdom,2,1,194.0,194,194,413.5
+CUST0063,Charlotte Visser,United Kingdom,2,1,317.0,317,317,225.5
+CUST0344,Harper Garcia,United States,2,1,337.0,337,337,286.5

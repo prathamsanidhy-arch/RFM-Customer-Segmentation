@@ -1,0 +1,6 @@
+segment,customer_count,customer_share_pct,total_revenue,revenue_share_pct,avg_recency_days,avg_frequency,avg_monetary
+Champions,153,15.36,869092.25,46.39,12.69,11.3,5680.34
+At Risk,244,24.5,400973.8,21.4,107.93,6.36,1643.34
+Loyal Customers,119,11.95,396198.2,21.15,36.35,8.96,3329.4
+Lost,254,25.5,136504.6,7.29,397.42,2.89,537.42
+Potential Loyalists,226,22.69,70525.7,3.76,29.2,2.24,312.06

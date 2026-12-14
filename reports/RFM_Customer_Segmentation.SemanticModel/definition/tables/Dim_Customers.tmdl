@@ -1,0 +1,45 @@
+table Dim_Customers
+	lineageTag: 36549e0a-133b-5b6e-9ff0-b4a277046660
+
+	column CustomerID
+		dataType: string
+		isKey
+		lineageTag: 5586088e-4db2-571b-888e-8f52796d7dfc
+		summarizeBy: none
+		sourceColumn: CustomerID
+
+	column CustomerName
+		dataType: string
+		lineageTag: 3717326e-d6f3-5f91-b466-769eca0b9362
+		summarizeBy: none
+		sourceColumn: CustomerName
+
+	column Email
+		dataType: string
+		lineageTag: e9788992-835d-557c-ad2d-bc2441454a35
+		summarizeBy: none
+		sourceColumn: Email
+
+	column Country
+		dataType: string
+		dataCategory: Country
+		lineageTag: 2c26edf1-b417-5b00-a9a4-c3ae366534dc
+		summarizeBy: none
+		sourceColumn: Country
+
+	column SignupDate
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 6a2493b3-4fee-5567-8b7f-211fe51e3517
+		summarizeBy: none
+		sourceColumn: SignupDate
+
+	partition Dim_Customers = m
+		mode: import
+		source =
+			let
+				Source = Csv.Document(File.Contents("E:\RFM-Customer-Segmentation\data\clean\customers.csv"), [Delimiter=",", Columns=5, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				#"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				#"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers", {{"CustomerID", type text}, {"CustomerName", type text}, {"Email", type text}, {"Country", type text}, {"SignupDate", type date}}, "en-US")
+			in
+				#"Changed Type"

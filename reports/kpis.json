@@ -1,0 +1,108 @@
+{
+  "snapshot_date": "2025-12-31",
+  "date_range": {
+    "min_date": "2024-01-08",
+    "max_date": "2025-12-30",
+    "months_covered": 24
+  },
+  "overview": {
+    "total_customers_master": 1000,
+    "active_rfm_customers": 996,
+    "total_orders": 5588,
+    "total_line_items": 15028,
+    "total_units_sold": 102441,
+    "total_revenue": 1873294.55,
+    "avg_order_value": 335.24,
+    "avg_customer_lifetime_value": 1880.82,
+    "repeat_customers": 848,
+    "repeat_customer_rate_pct": 85.14,
+    "overall_avg_repeat_gap_days": 56.77
+  },
+  "refunds": {
+    "raw_refund_rows": 320,
+    "raw_refund_units": 1978,
+    "raw_refund_value_abs": 36456.85
+  },
+  "top_performers": {
+    "top_country": "United Kingdom",
+    "top_country_revenue": 1128502.8,
+    "top_category": "Lighting",
+    "top_category_revenue": 444698.5,
+    "peak_month": "2025-12",
+    "peak_month_revenue": 148041.0
+  },
+  "segments": [
+    {
+      "segment": "Champions",
+      "customer_count": 153,
+      "customer_share_pct": 15.36,
+      "total_revenue": 869092.25,
+      "revenue_share_pct": 46.39,
+      "avg_recency_days": 12.69,
+      "avg_frequency": 11.3,
+      "avg_monetary": 5680.34,
+      "repeat_customers": 153,
+      "avg_repeat_gap_days": 48.93
+    },
+    {
+      "segment": "At Risk",
+      "customer_count": 244,
+      "customer_share_pct": 24.5,
+      "total_revenue": 400973.8,
+      "revenue_share_pct": 21.4,
+      "avg_recency_days": 107.93,
+      "avg_frequency": 6.36,
+      "avg_monetary": 1643.34,
+      "repeat_customers": 244,
+      "avg_repeat_gap_days": 66.6
+    },
+    {
+      "segment": "Loyal Customers",
+      "customer_count": 119,
+      "customer_share_pct": 11.95,
+      "total_revenue": 396198.2,
+      "revenue_share_pct": 21.15,
+      "avg_recency_days": 36.35,
+      "avg_frequency": 8.96,
+      "avg_monetary": 3329.4,
+      "repeat_customers": 119,
+      "avg_repeat_gap_days": 55.19
+    },
+    {
+      "segment": "Lost",
+      "customer_count": 254,
+      "customer_share_pct": 25.5,
+      "total_revenue": 136504.6,
+      "revenue_share_pct": 7.29,
+      "avg_recency_days": 397.42,
+      "avg_frequency": 2.89,
+      "avg_monetary": 537.42,
+      "repeat_customers": 177,
+      "avg_repeat_gap_days": 58.23
+    },
+    {
+      "segment": "Potential Loyalists",
+      "customer_count": 226,
+      "customer_share_pct": 22.69,
+      "total_revenue": 70525.7,
+      "revenue_share_pct": 3.76,
+      "avg_recency_days": 29.2,
+      "avg_frequency": 2.24,
+      "avg_monetary": 312.06,
+      "repeat_customers": 155,
+      "avg_repeat_gap_days": 48.59
+    }
+  ],
+  "sql_verification": {
+    "verified_files": [
+      "01_customer_rfm_segments.csv",
+      "02_rfm_segment_summary.csv",
+      "03_country_revenue_performance.csv",
+      "04_category_product_performance.csv",
+      "05_monthly_revenue_trends.csv",
+      "06_customer_repeat_purchase_gaps.csv",
+      "07_segment_repeat_gaps.csv"
+    ],
+    "all_matched": true
+  }
+}

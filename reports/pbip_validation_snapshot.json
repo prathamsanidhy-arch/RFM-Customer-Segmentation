@@ -1,0 +1,139 @@
+{
+  "tables": [
+    "_Measures",
+    "Dim_Customers",
+    "Dim_Date",
+    "Dim_Products",
+    "Dim_RFM_Segments",
+    "Fact_Transactions"
+  ],
+  "relationships": [
+    {
+      "from": "Fact_Transactions[CustomerID]",
+      "to": "Dim_Customers[CustomerID]",
+      "cardinality": "many:one",
+      "crossFilter": "oneDirection"
+    },
+    {
+      "from": "Fact_Transactions[StockCode]",
+      "to": "Dim_Products[StockCode]",
+      "cardinality": "many:one",
+      "crossFilter": "oneDirection"
+    },
+    {
+      "from": "Fact_Transactions[OrderDate]",
+      "to": "Dim_Date[Date]",
+      "cardinality": "many:one",
+      "crossFilter": "oneDirection"
+    },
+    {
+      "from": "Dim_RFM_Segments[customer_id]",
+      "to": "Dim_Customers[CustomerID]",
+      "cardinality": "one:one",
+      "crossFilter": "bothDirections"
+    }
+  ],
+  "measures": [
+    "Active Customers",
+    "Avg Customer Lifetime Value",
+    "Avg Frequency",
+    "Avg Monetary",
+    "Avg Order Value",
+    "Avg Recency Days",
+    "Repeat Customer Rate %",
+    "Repeat Customers",
+    "Revenue Share %",
+    "Total Orders",
+    "Total Revenue",
+    "Total Units Sold"
+  ],
+  "pbir": {
+    "pages": [
+      {
+        "page_id": "24f2a544e155e5a16058",
+        "displayName": "Executive Overview",
+        "visual_count": 11,
+        "visual_types": [
+          "lineChart",
+          "card",
+          "slicer",
+          "clusteredBarChart",
+          "card",
+          "textbox",
+          "donutChart",
+          "card",
+          "slicer",
+          "slicer",
+          "card"
+        ]
+      },
+      {
+        "page_id": "a409d116692044d457fb",
+        "displayName": "RFM Analysis",
+        "visual_count": 8,
+        "visual_types": [
+          "pivotTable",
+          "clusteredBarChart",
+          "clusteredBarChart",
+          "slicer",
+          "textbox",
+          "slicer",
+          "scatterChart",
+          "donutChart"
+        ]
+      },
+      {
+        "page_id": "9d856bcecc0510324f10",
+        "displayName": "Customer Detail",
+        "visual_count": 8,
+        "visual_types": [
+          "multiRowCard",
+          "card",
+          "textbox",
+          "card",
+          "actionButton",
+          "tableEx",
+          "card",
+          "card"
+        ]
+      }
+    ],
+    "total_visuals": 27
+  },
+  "kpi_parity": {
+    "total_revenue": 1873294.55,
+    "total_orders": 5588,
+    "active_customers": 996,
+    "aov": 335.24,
+    "clv": 1880.82,
+    "repeat_customers": 848,
+    "repeat_rate": 85.14,
+    "segments": [
+      {
+        "segment": "Champions",
+        "customers": 153,
+        "revenue": 869092.25
+      },
+      {
+        "segment": "At Risk",
+        "customers": 244,
+        "revenue": 400973.8
+      },
+      {
+        "segment": "Loyal Customers",
+        "customers": 119,
+        "revenue": 396198.2
+      },
+      {
+        "segment": "Lost",
+        "customers": 254,
+        "revenue": 136504.6
+      },
+      {
+        "segment": "Potential Loyalists",
+        "customers": 226,
+        "revenue": 70525.7
+      }
+    ]
+  }
+}

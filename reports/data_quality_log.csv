@@ -1,0 +1,11 @@
+issue,rule_applied,rows_affected
+customers.csv: Duplicate customer rows,Drop exact duplicates and duplicate CustomerID keeping first,15
+customers.csv: Inconsistent country names,"Normalize country aliases (UK/U.K., USA/U.S.A., DE, EIRE, etc.) to canonical names",209
+customers.csv: Mixed signup date formats,Standardize non-ISO valid dates to YYYY-MM-DD,114
+products.csv: Duplicate product rows,Drop exact duplicates and duplicate StockCode keeping first,5
+transactions.csv: Exact duplicate rows,Drop exact duplicate transaction line items,280
+transactions.csv: Missing CustomerID,Drop transactions without a valid CustomerID,450
+transactions.csv: Negative quantities / refunds,Exclude rows with Quantity <= 0 or C-prefixed cancellation invoices,320
+transactions.csv: Non-ISO valid date formats,"Standardize DD/MM/YYYY, YYYY/MM/DD, and MM-DD-YYYY formats to YYYY-MM-DD HH:MM:SS",500
+transactions.csv: Unparseable bad InvoiceDate values,Drop rows where InvoiceDate cannot be parsed into a valid datetime,85
+transactions.csv: Inconsistent country names,"Normalize country aliases (UK/U.K., USA/U.S.A., DE, EIRE, etc.) to canonical names",2837

@@ -1,0 +1,73 @@
+table Dim_Date
+	lineageTag: c2c35bb4-3cc3-5a0d-9500-7e23abe352fa
+	dataCategory: Time
+
+	column Date
+		dataType: dateTime
+		isKey
+		formatString: yyyy-mm-dd
+		lineageTag: 507fb6a5-73a4-50ee-977a-df04491e55a5
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Date]
+
+	column Year
+		dataType: int64
+		formatString: 0
+		lineageTag: 6601c3bb-7db4-52c8-a8cd-fb6b2c204c46
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Year]
+
+	column Quarter
+		dataType: string
+		lineageTag: 5c892e5f-6be9-55a1-9d7c-3dde5cf9f4ca
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Quarter]
+
+	column MonthNumber
+		dataType: int64
+		formatString: 0
+		lineageTag: 6cc3f393-b020-5d62-8819-78a0d37fbf85
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [MonthNumber]
+
+	column MonthName
+		dataType: string
+		lineageTag: 1576893b-02d3-54ac-9fe2-8cf2754d7bdf
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [MonthName]
+		sortByColumn: MonthNumber
+
+	column YearMonth
+		dataType: string
+		lineageTag: de5b3d45-7c56-5c1c-aa8a-6487aa1e7d80
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [YearMonth]
+
+	column DayOfWeek
+		dataType: string
+		lineageTag: 95974e23-3591-59b0-b12c-fdfd547fc4c1
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [DayOfWeek]
+
+	partition Dim_Date = calculated
+		mode: import
+		source =
+			ADDCOLUMNS (
+			    CALENDAR (
+			        MIN ( Fact_Transactions[OrderDate] ),
+			        MAX ( Fact_Transactions[OrderDate] )
+			    ),
+			    "Year", YEAR ( [Date] ),
+			    "Quarter", "Q" & FORMAT ( [Date], "Q" ),
+			    "MonthNumber", MONTH ( [Date] ),
+			    "MonthName", FORMAT ( [Date], "MMMM" ),
+			    "YearMonth", FORMAT ( [Date], "yyyy-MM" ),
+			    "DayOfWeek", FORMAT ( [Date], "ddd" )
+			)
