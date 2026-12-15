@@ -6,9 +6,21 @@ model Model
 		legacyRedirects
 		returnErrorValuesAsNull
 
+annotation PBI_QueryOrder = ["Dim_Customers","Dim_Products","Fact_Transactions","Dim_RFM_Segments","_Measures"]
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_ProTooling = ["DevMode"]
+
 ref table Dim_Customers
 ref table Dim_Products
 ref table Fact_Transactions
 ref table Dim_RFM_Segments
 ref table Dim_Date
 ref table _Measures
+ref table DateTableTemplate_7da5c88b-4041-4675-90a2-1bb5960603e9
+ref table LocalDateTable_a56adcb3-3ace-4edd-8fc9-8350e848853d
+ref table LocalDateTable_bc869cd1-aec1-4d3a-bcec-82912208db67
+
+ref cultureInfo en-US
+

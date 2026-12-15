@@ -1,5 +1,10 @@
 # Software Requirements Specification (SRS): Customer Segmentation Using RFM Analysis
 
+**GitHub Repository:** https://github.com/prathamsanidhy-arch/RFM-Customer-Segmentation  
+**Submitted By:** Pratham Agarwal (B.Tech 2nd Year CSE, ABES Engineering College)  
+
+---
+
 ## 1. Introduction
 
 ### 1.1 Purpose
@@ -46,7 +51,7 @@ The system ingests raw retail transaction records from `data/raw/`, validates an
 | **FR1** | **Raw Data Ingestion** | The system shall read raw transaction files from `data/raw/` and verify that required columns (customer ID, invoice/order ID, date, quantity, unit price) are present. | High |
 | **FR2** | **Data Cleaning & Quality Logging** | The system shall handle missing customer IDs, duplicate rows, cancelled/return transactions, and non-positive quantities or unit prices, write cleaned data to `data/clean/`, and record row counts per rule in `reports/data_quality_log.csv`. | High |
 | **FR3** | **RFM Metric Calculation** | The system shall aggregate cleaned transactions by customer ID to compute Recency (days since last purchase), Frequency (distinct invoice/order count), and Monetary (total spend). | High |
-| **FR4** | **RFM Scoring & Segmentation** | The system shall score R, F, and M on a 1–5 scale (where 5 represents best recency, highest frequency, and highest spend) and assign each customer a clearly defined segment label (e.g., Champions, Loyal Customers, Potential Loyalists, At Risk, Lost). | High |
+| **FR4** | **RFM Scoring & Segmentation** | The system shall score R, F, and M on a 1–4 scale (where 4 represents best recency, highest frequency, and highest spend) and assign each customer a clearly defined segment label (e.g., Champions, Loyal Customers, Potential Loyalists, At Risk, Lost). | High |
 | **FR5** | **SQLite Storage & SQL Queries** | The system shall load cleaned transactions and RFM customer tables into a local SQLite database (`sqlite3`), execute analytical queries stored in `sql/` (annotated with Oracle SQL compatibility comments), and export results as CSVs to `reports/sql_outputs/`. | High |
 | **FR6** | **Dynamic KPI Export** | The system shall compute summary KPIs (such as customer counts, total revenue, segment shares, and RFM averages) directly from processed data and write them to `reports/kpis.json`. | High |
 | **FR7** | **Static Visualizations** | The system shall generate clear `matplotlib`/`seaborn` charts (e.g., segment distribution, revenue share by segment, RFM heatmaps/scatter plots) saved under `reports/`. | Medium |
@@ -75,7 +80,7 @@ The project is accepted when all of the following conditions are verified:
 
 1. **Folder & File Structure:** All required directories (`data/raw`, `data/clean`, `src`, `sql`, `reports/sql_outputs`, `notebooks`, `app`, `tests`, `docs`) exist and contain their respective deliverables.
 2. **Data Quality Transparency:** `reports/data_quality_log.csv` is generated and accurately reflects raw row counts, excluded/flagged counts per cleaning rule, and final clean row counts.
-3. **Complete RFM Coverage:** Every valid customer in the cleaned dataset receives non-null R, F, and M values, valid 1–5 scores, and a valid RFM segment assignment.
+3. **Complete RFM Coverage:** Every valid customer in the cleaned dataset receives non-null R, F, and M values, valid 1–4 scores, and a valid RFM segment assignment.
 4. **SQL Verification:** All SQL files in `sql/` execute cleanly against SQLite, produce non-empty CSV files in `reports/sql_outputs/`, and contain Oracle SQL compatibility comments.
 5. **KPI Accuracy:** `reports/kpis.json` is generated programmatically from the final dataset, and both the Streamlit app and documentation reference these exact values without hardcoding.
 6. **Dashboard Functionality:** The Streamlit app (`app/`) launches cleanly with no errors, renders charts and tables accurately, and filters customer segments interactively; the Power BI `.pbix` file opens cleanly with connected data tables.

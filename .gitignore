@@ -10,9 +10,8 @@ __pycache__/
 venv/
 env/
 
-# Power BI local user settings (PBIP)
-*.SemanticModel/.pbi/localSettings.json
-*.Report/.pbi/localSettings.json
+# Power BI local user settings & cache (PBIP)
+**/.pbi/
 
 # OS / Editor files
 .DS_Store

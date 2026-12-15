@@ -76,7 +76,8 @@ table _Measures
 	partition _Measures = m
 		mode: import
 		source =
-			let
-				Source = #table(type table [_Placeholder = nullable text], {})
-			in
-				Source
+				let
+					Source = #table(type table [_Placeholder = nullable text], {})
+				in
+					Source
+

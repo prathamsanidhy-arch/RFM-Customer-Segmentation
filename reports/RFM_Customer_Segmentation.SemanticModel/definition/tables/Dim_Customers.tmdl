@@ -22,8 +22,8 @@ table Dim_Customers
 
 	column Country
 		dataType: string
-		dataCategory: Country
 		lineageTag: 2c26edf1-b417-5b00-a9a4-c3ae366534dc
+		dataCategory: Country
 		summarizeBy: none
 		sourceColumn: Country
 
@@ -34,12 +34,20 @@ table Dim_Customers
 		summarizeBy: none
 		sourceColumn: SignupDate
 
+		variation Variation
+			isDefault
+			relationship: 1eb8a1a4-f120-40c7-b8c8-e2f64fa61606
+			defaultHierarchy: LocalDateTable_a56adcb3-3ace-4edd-8fc9-8350e848853d.'Date Hierarchy'
+
+		annotation UnderlyingDateTimeDataType = Date
+
 	partition Dim_Customers = m
 		mode: import
 		source =
-			let
-				Source = Csv.Document(File.Contents("E:\RFM-Customer-Segmentation\data\clean\customers.csv"), [Delimiter=",", Columns=5, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
-				#"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
-				#"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers", {{"CustomerID", type text}, {"CustomerName", type text}, {"Email", type text}, {"Country", type text}, {"SignupDate", type date}}, "en-US")
-			in
-				#"Changed Type"
+				let
+					Source = Csv.Document(File.Contents("E:\RFM-Customer-Segmentation\data\clean\customers.csv"), [Delimiter=",", Columns=5, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+					#"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+					#"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers", {{"CustomerID", type text}, {"CustomerName", type text}, {"Email", type text}, {"Country", type text}, {"SignupDate", type date}}, "en-US")
+				in
+					#"Changed Type"
+

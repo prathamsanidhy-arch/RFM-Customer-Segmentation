@@ -59,15 +59,16 @@ table Dim_Date
 	partition Dim_Date = calculated
 		mode: import
 		source =
-			ADDCOLUMNS (
-			    CALENDAR (
-			        MIN ( Fact_Transactions[OrderDate] ),
-			        MAX ( Fact_Transactions[OrderDate] )
-			    ),
-			    "Year", YEAR ( [Date] ),
-			    "Quarter", "Q" & FORMAT ( [Date], "Q" ),
-			    "MonthNumber", MONTH ( [Date] ),
-			    "MonthName", FORMAT ( [Date], "MMMM" ),
-			    "YearMonth", FORMAT ( [Date], "yyyy-MM" ),
-			    "DayOfWeek", FORMAT ( [Date], "ddd" )
-			)
+				ADDCOLUMNS (
+				    CALENDAR (
+				        MIN ( Fact_Transactions[OrderDate] ),
+				        MAX ( Fact_Transactions[OrderDate] )
+				    ),
+				    "Year", YEAR ( [Date] ),
+				    "Quarter", "Q" & FORMAT ( [Date], "Q" ),
+				    "MonthNumber", MONTH ( [Date] ),
+				    "MonthName", FORMAT ( [Date], "MMMM" ),
+				    "YearMonth", FORMAT ( [Date], "yyyy-MM" ),
+				    "DayOfWeek", FORMAT ( [Date], "ddd" )
+				)
+

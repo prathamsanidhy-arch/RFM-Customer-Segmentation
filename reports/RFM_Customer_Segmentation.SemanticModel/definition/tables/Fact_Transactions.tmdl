@@ -33,12 +33,19 @@ table Fact_Transactions
 		summarizeBy: none
 		sourceColumn: InvoiceDate
 
+		variation Variation
+			isDefault
+			relationship: c896bf14-98e5-4ea5-a0e8-165090f06f4a
+			defaultHierarchy: LocalDateTable_bc869cd1-aec1-4d3a-bcec-82912208db67.'Date Hierarchy'
+
 	column UnitPrice
 		dataType: double
 		formatString: \$#,0.00;(\$#,0.00);\$#,0.00
 		lineageTag: 6fcd3851-fc42-5f78-998f-163060dd1223
-		summarizeBy: average
+		summarizeBy: sum
 		sourceColumn: UnitPrice
+
+		annotation SummarizationSetBy = Automatic
 
 	column CustomerID
 		dataType: string
@@ -66,13 +73,16 @@ table Fact_Transactions
 		summarizeBy: none
 		sourceColumn: OrderDate
 
+		annotation UnderlyingDateTimeDataType = Date
+
 	partition Fact_Transactions = m
 		mode: import
 		source =
-			let
-				Source = Csv.Document(File.Contents("E:\RFM-Customer-Segmentation\data\clean\transactions.csv"), [Delimiter=",", Columns=9, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
-				#"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
-				#"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers", {{"InvoiceNo", type text}, {"StockCode", type text}, {"Description", type text}, {"Quantity", Int64.Type}, {"InvoiceDate", type datetime}, {"UnitPrice", type number}, {"CustomerID", type text}, {"Country", type text}, {"TotalAmount", type number}}, "en-US"),
-				#"Added OrderDate" = Table.AddColumn(#"Changed Type", "OrderDate", each DateTime.Date([InvoiceDate]), type date)
-			in
-				#"Added OrderDate"
+				let
+					Source = Csv.Document(File.Contents("E:\RFM-Customer-Segmentation\data\clean\transactions.csv"), [Delimiter=",", Columns=9, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+					#"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+					#"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers", {{"InvoiceNo", type text}, {"StockCode", type text}, {"Description", type text}, {"Quantity", Int64.Type}, {"InvoiceDate", type datetime}, {"UnitPrice", type number}, {"CustomerID", type text}, {"Country", type text}, {"TotalAmount", type number}}, "en-US"),
+					#"Added OrderDate" = Table.AddColumn(#"Changed Type", "OrderDate", each DateTime.Date([InvoiceDate]), type date)
+				in
+					#"Added OrderDate"
+

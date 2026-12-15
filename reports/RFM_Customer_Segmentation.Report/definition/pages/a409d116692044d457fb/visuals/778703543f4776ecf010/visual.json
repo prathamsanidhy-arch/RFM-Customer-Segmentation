@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "778703543f4776ecf010",
   "position": {
     "x": 20,
@@ -51,6 +51,24 @@
             }
           ]
         },
+        "Size": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Avg Frequency"
+                }
+              },
+              "queryRef": "_Measures.Avg Frequency",
+              "nativeQueryRef": "Avg Frequency"
+            }
+          ]
+        },
         "X": {
           "projections": [
             {
@@ -65,7 +83,8 @@
                 }
               },
               "queryRef": "_Measures.Avg Recency Days",
-              "nativeQueryRef": "Avg Recency Days"
+              "nativeQueryRef": "Avg Recency Days",
+              "active": true
             }
           ]
         },
@@ -84,24 +103,6 @@
               },
               "queryRef": "_Measures.Avg Monetary",
               "nativeQueryRef": "Avg Monetary"
-            }
-          ]
-        },
-        "Size": {
-          "projections": [
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "_Measures"
-                    }
-                  },
-                  "Property": "Avg Frequency"
-                }
-              },
-              "queryRef": "_Measures.Avg Frequency",
-              "nativeQueryRef": "Avg Frequency"
             }
           ]
         }

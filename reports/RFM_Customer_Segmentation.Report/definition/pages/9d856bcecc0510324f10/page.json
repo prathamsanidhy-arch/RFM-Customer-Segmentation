@@ -1,36 +1,10 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.0.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
   "name": "9d856bcecc0510324f10",
   "displayName": "Customer Detail",
   "displayOption": "FitToPage",
-  "width": 1280,
   "height": 720,
-  "objects": {
-    "background": [
-      {
-        "properties": {
-          "color": {
-            "solid": {
-              "color": {
-                "expr": {
-                  "Literal": {
-                    "Value": "'#F1F5F9'"
-                  }
-                }
-              }
-            }
-          },
-          "transparency": {
-            "expr": {
-              "Literal": {
-                "Value": "0D"
-              }
-            }
-          }
-        }
-      }
-    ]
-  },
+  "width": 1280,
   "filterConfig": {
     "filters": [
       {
@@ -56,7 +30,43 @@
     "parameters": [
       {
         "name": "8f4091651ec9f7512fe5",
-        "boundFilter": "d3b83a154bb6ef01417f"
+        "boundFilter": "d3b83a154bb6ef01417f",
+        "fieldExpr": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Dim_RFM_Segments"
+              }
+            },
+            "Property": "customer_id"
+          }
+        }
+      }
+    ]
+  },
+  "objects": {
+    "background": [
+      {
+        "properties": {
+          "color": {
+            "solid": {
+              "color": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'#F1F5F9'"
+                  }
+                }
+              }
+            }
+          },
+          "transparency": {
+            "expr": {
+              "Literal": {
+                "Value": "0D"
+              }
+            }
+          }
+        }
       }
     ]
   }

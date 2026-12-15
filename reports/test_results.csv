@@ -1,7 +1,7 @@
 test_name,status,details,executed_at
-test_no_duplicate_keys,PASS,"Unique PKs verified (customers=1000, products=120, rfm=996)",2026-12-15 00:30:00
-test_no_missing_required_fields,PASS,Zero nulls/blanks across 28 required columns,2026-12-15 00:30:01
-test_valid_ranges,PASS,"All domain ranges valid (tx=15028, rfm=996, segments=5)",2026-12-15 00:30:01
-test_python_revenue_equals_sql_revenue,PASS,"Exact revenue parity confirmed across Python, SQLite, SQL CSVs, and kpis.json ($1,873,294.55)",2026-12-15 00:30:01
-test_referential_integrity,PASS,"Zero FK violations across CSVs and SQLite star schema (customers, products, date)",2026-12-15 00:30:01
-test_reports_and_artifacts_exist,PASS,Verified 7 report artifacts and 20/20 manual_20_check matches,2026-12-15 00:30:01
+test_no_duplicate_keys,PASS,"Unique PKs verified (customers=1000, products=120, rfm=996)",2026-12-15 11:54:34
+test_no_missing_required_fields,PASS,Zero nulls/blanks across 28 required columns,2026-12-15 11:54:34
+test_valid_ranges,PASS,"All domain ranges valid (tx=15028, rfm=996, segments=5)",2026-12-15 11:54:35
+test_python_revenue_equals_sql_revenue,PASS,"Exact revenue parity confirmed across Python, SQLite, SQL CSVs, and kpis.json ($1,873,294.55)",2026-12-15 11:54:35
+test_referential_integrity,PASS,"Zero FK violations across CSVs and SQLite star schema (customers, products, date)",2026-12-15 11:54:35
+test_reports_and_artifacts_exist,PASS,Verified 7 report artifacts and 20/20 manual_20_check matches,2026-12-15 11:54:35

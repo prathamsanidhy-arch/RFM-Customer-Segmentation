@@ -11,8 +11,18 @@ relationship 7e51da40-13d3-58f2-a436-06999ec4b006
 	toColumn: Dim_Date.Date
 
 relationship 7d3be840-122b-5d88-a290-aa59e92f7961
-	fromCardinality: one
-	toCardinality: one
 	crossFilteringBehavior: bothDirections
+	fromCardinality: one
 	fromColumn: Dim_RFM_Segments.customer_id
 	toColumn: Dim_Customers.CustomerID
+
+relationship 1eb8a1a4-f120-40c7-b8c8-e2f64fa61606
+	joinOnDateBehavior: datePartOnly
+	fromColumn: Dim_Customers.SignupDate
+	toColumn: LocalDateTable_a56adcb3-3ace-4edd-8fc9-8350e848853d.Date
+
+relationship c896bf14-98e5-4ea5-a0e8-165090f06f4a
+	joinOnDateBehavior: datePartOnly
+	fromColumn: Fact_Transactions.InvoiceDate
+	toColumn: LocalDateTable_bc869cd1-aec1-4d3a-bcec-82912208db67.Date
+
