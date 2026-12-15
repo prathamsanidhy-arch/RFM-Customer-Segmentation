@@ -15,7 +15,7 @@ The system ingests raw retail transaction records from `data/raw/`, validates an
 
 ### 1.3 Intended Audience
 - **Data Analysts / Engineers:** Implementing the Python pipeline, SQL queries, and tests.
-- **Marketing & Business Stakeholders:** Reviewing customer segments, KPIs, and retention recommendations.
+- **Marketing & Business Stakeholders:** Reviewing customer segments, KPIs, and retention recommendations.[]
 - **Reviewers / Evaluators:** Verifying requirements coverage, data quality logs, and test results.
 
 ### 1.4 Definitions & Acronyms
